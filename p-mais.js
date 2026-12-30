@@ -26,7 +26,7 @@ NAT|0|Que mamífero tem veneno num esporão nas patas traseiras?|Ornitorrinco ma
 NAT|1|Como se orientam os golfinhos em águas turvas?|Por ecos de sons|Pelo cheiro|Pela temperatura|Pelo sabor|Chama-se ecolocalização.
 NAT|1|Que inseto consegue levantar muitas vezes o próprio peso?|Formiga|Borboleta|Mosca|Libélula|Os músculos pequenos são proporcionalmente muito fortes.
 NAT|1|Qual é o animal terrestre mais pesado?|Elefante-africano|Rinoceronte|Hipopótamo|Girafa|Um macho pode passar as 6 toneladas.
-NAT|0|Que animal é responsável por muitas mortes humanas todos os anos?|Mosquito|Tubarão|Lobo|Urso|Transmite doenças como a malária.
+NAT|0|Que animal causa mais mortes humanas todos os anos?|Mosquito|Tubarão|Lobo|Urso|Transmite doenças como a malária.
 NAT|1|Que animal sua um líquido avermelhado que o protege do sol?|Hipopótamo|Elefante|Porco|Camelo|Não é sangue, apesar do aspeto.
 NAT|0|Que árvore é a mais alta do mundo?|Sequoia-vermelha|Embondeiro|Eucalipto-comum|Cedro|Há exemplares com mais de 110 metros.
 NAT|1|Que árvore guarda água no tronco enorme?|Embondeiro|Salgueiro|Cipreste|Bétula|Alguns têm mais de mil anos.
@@ -36,23 +36,20 @@ NAT|1|Como se reproduzem os fungos, na maior parte das vezes?|Por esporos|Por se
 NAT|1|Que pedra é resina de árvore fossilizada?|Âmbar|Quartzo|Jade|Obsidiana|Às vezes guarda insetos com milhões de anos.
 CIE|1|Qual é a maior lua do Sistema Solar?|Ganimedes|Titã|A nossa Lua|Europa|É maior do que o planeta Mercúrio.
 CIE|1|Como se chamam as duas luas de Marte?|Fobos e Deimos|Io e Europa|Titã e Reia|Ariel e Oberon|Os nomes significam medo e terror.
-CIE|0|Quantos anos demora Úrano a dar uma volta ao Sol?|Cerca de 84|Cerca de 12|Cerca de 29|Cerca de 165|Desde a sua descoberta só completou pouco mais de duas.
+CIE|0|Quantos anos demora Úrano a dar uma volta ao Sol?|Cerca de 84|Cerca de 12|Cerca de 29|Cerca de 165|Desde que foi descoberto, em 1781, ainda não completou três voltas.
 CIE|1|De quantos em quantos anos, aproximadamente, nos visita o cometa Halley?|76|10|200|1000|A próxima passagem é esperada por volta de 2061.
 CIE|1|Como se chamava o módulo de comando da Apollo 11?|Columbia|Eagle|Challenger|Endeavour|O módulo que aterrou era o Eagle.
 CIE|0|Como se chama a maior falha nos anéis de Saturno?|Divisão de Cassini|Vala de Galileu|Anel de Newton|Fenda de Kepler|Foi observada no século XVII.
 CIE|1|Que tipo de sangue é chamado "recetor universal"?|AB positivo|O negativo|A positivo|B negativo|O dador universal é o O negativo.
 CIE|1|Que vitamina falta a quem tem raquitismo?|Vitamina D|Vitamina C|Vitamina A|Vitamina K|O corpo produz-a com a ajuda do sol.
 CIE|0|Que doença afligia os marinheiros por falta de vitamina C?|Escorbuto|Beribéri|Pelagra|Gota|Os citrinos resolveram o problema.
-CIE|1|Como se chamam os primeiros dentes das crianças?|Dentes de leite ou decíduos|Sisos|Molares|Caninos definitivos|São vinte ao todo.
 CIE|0|Que órgão pode voltar a crescer depois de parte ser removida?|Fígado|Coração|Rim|Pulmão|É por isso possível doar parte dele em vida.
 CIE|1|Qual é o maior órgão dentro do corpo humano?|Fígado|Estômago|Coração|Baço|A pele é maior, mas está por fora.
 CIE|0|Que parte do olho transforma a luz em sinais elétricos?|Retina|Íris|Córnea|Cristalino|O cérebro recebe a imagem invertida e endireita-a.
 CIE|1|Que nome tem o médico especialista dos rins?|Nefrologista|Neurologista|Pneumologista|Dermatologista|"Nephros" é rim em grego.
 CIE|1|Qual é o símbolo químico do cobre?|Cu|Co|Cr|C|Vem do latim "cuprum", ligado à ilha de Chipre.
-CIE|0|O que define o número atómico de um elemento?|O número de protões|O número de neutrões|O peso do átomo|A sua cor|Muda um protão e muda o elemento.
 CIE|0|O que produziu o CERN, pela primeira vez, em 1995-1996?|Átomos de antimatéria|Um buraco negro|Um elemento sem protões|Luz sólida|Eram átomos de anti-hidrogénio.
 CIE|0|Quem deu nome à genética, em 1905?|William Bateson|Gregor Mendel|Charles Darwin|Louis Pasteur|Mendel tinha feito as experiências décadas antes.
-CIE|0|Como se chama o processo de copiar ADN para ARN?|Transcrição|Tradução|Mitose|Osmose|Depois o ARN é "traduzido" em proteínas.
 CIE|1|Quantos pares de cromossomas tem, em regra, uma pessoa?|23|12|46|32|Alguns animais têm muito mais do que nós.
 CIE|1|Qual é a probabilidade de sair "cara" três vezes seguidas?|1 em 8|1 em 3|1 em 6|1 em 2|Cada lançamento não se lembra do anterior.
 CIE|0|Que matemático criou a teoria dos grupos e morreu num duelo aos 20 anos?|Évariste Galois|Gauss|Euler|Cantor|Escreveu as suas ideias à pressa na véspera.
@@ -61,12 +58,11 @@ CIE|0|Que instrumento de cálculo com contas ainda se usa na Ásia?|Ábaco|Sexta
 CIE|1|Que forma têm as antenas que concentram sinais num só ponto?|Parabólica|Triangular|Cúbica|Espiral quadrada|A mesma forma é usada em microfones de longo alcance.
 CIE|0|Em que ano foi enviado o primeiro e-mail em rede?|1971|1958|1985|1991|Ray Tomlinson escolheu o símbolo @.
 CIE|0|Qual foi o primeiro navegador gráfico a popularizar a Web?|Mosaic|Chrome|Firefox|Safari|Surgiu em 1993.
-CIE|1|O que significa "PC"?|Computador pessoal|Processador central|Placa de circuitos|Programa de controlo|A IBM popularizou o termo em 1981.
 CIE|0|Que país usa o domínio .ie?|Irlanda|Islândia|Índia|Israel|A Islândia usa .is.
 CIE|1|De que é feito o corante vermelho carmim?|De um inseto|De uma pedra|De uma alga|De ferrugem|A cochonilha ainda é usada em alimentos.
 CIE|0|Que aldeia deu nome a quatro elementos químicos?|Ytterby, na Suécia|Delos, na Grécia|Davos, na Suíça|Essen, na Alemanha|Ítrio, itérbio, térbio e érbio.
-CIE|1|O que é o sal de cozinha, quimicamente?|Cloreto de sódio|Carbonato de cálcio|Sulfato de ferro|Nitrato de potássio|Já serviu como forma de pagamento e deu origem a "salário".
-CIE|1|A que se deve o cheiro depois da chuva?|A substâncias de bactérias do solo|Ao ozono apenas|Ao sal das nuvens|À água evaporada|O cheiro chama-se "petrichor".
+CIE|1|O que é o sal de cozinha, quimicamente?|Cloreto de sódio|Carbonato de cálcio|Sulfato de ferro|Nitrato de potássio|A palavra "salário" vem da palavra latina para sal.
+CIE|1|A que se deve o cheiro depois da chuva?|A substâncias de bactérias do solo|Ao ozono apenas|Ao sal das nuvens|À água evaporada|O cheiro chama-se "petricor".
 CIE|0|Que cor de estrela é, em geral, a mais quente?|Azul|Vermelha|Amarela|Laranja|Ao contrário das torneiras.
 CIE|1|O que é um eclipse solar?|A Lua passa à frente do Sol|A Terra passa à frente do Sol|O Sol apaga-se|A Lua entra na sombra da Terra|Por coincidência, Lua e Sol parecem ter o mesmo tamanho.
 HIS|1|Em que ano ardeu o Grande Incêndio de Londres?|1666|1566|1766|1866|Começou numa padaria.
@@ -116,7 +112,6 @@ GEO|1|Que país é famoso pelos fiordes?|Noruega|Holanda|Grécia|Polónia|Foram 
 GEO|0|Como se chama a cordilheira mais alta da Jamaica, famosa pelo café?|Montanhas Azuis|Montanhas Verdes|Serra do Rum|Montes Reggae|O café de lá é dos mais caros do mundo.
 GEO|1|Que cidade italiana é construída sobre a água?|Veneza|Florença|Turim|Bolonha|Tem mais de 400 pontes.
 GEO|0|Qual é o ponto mais profundo dos oceanos?|Fossa das Marianas|Fossa de Porto Rico|Mar Morto|Fossa de Java|O Evereste caberia lá dentro.
-GEO|1|Qual é o maior arquipélago português no Atlântico, em número de ilhas?|Açores|Madeira|Berlengas|Farilhões|São nove ilhas.
 GEO|0|Onde fica o ponto mais alto de Portugal?|Na ilha do Pico|Na Serra da Estrela|Na Madeira|No Gerês|A montanha do Pico tem 2351 metros.
 ART|0|Em que peça de Shakespeare aparece o vilão Iago?|Otelo|Hamlet|Macbeth|Rei Lear|Iago tem mais falas do que o próprio Otelo.
 ART|0|Em que peça se diz "Ser ou não ser"?|Hamlet|Romeu e Julieta|Macbeth|A Tempestade|É dito por um príncipe da Dinamarca.
@@ -141,7 +136,7 @@ ECR|0|Quem venceu a Eurovisão de 2017 por Portugal?|Salvador Sobral|Luísa Sobr
 ECR|0|Que fadista foi conhecida como a Rainha do Fado?|Amália Rodrigues|Mariza|Ana Moura|Carminho|Está sepultada no Panteão Nacional.
 ECR|1|Quantas teclas tem um piano moderno normal?|88|64|100|76|São 52 brancas e 36 pretas.
 ECR|0|Como se chamam os irmãos que fizeram as primeiras sessões de cinema?|Lumière|Wright|Warner|Marx|Diz-se que o público se assustou com um comboio.
-ECR|0|Quem realizou o filme mais antigo de Portugal a chegar até nós?|Aurélio da Paz dos Reis|Manoel de Oliveira|António Silva|Leitão de Barros|Filmou em 1896 a saída de operárias de uma fábrica.
+ECR|0|Quem é considerado o pioneiro do cinema português, com filmes feitos em 1896?|Aurélio da Paz dos Reis|Manoel de Oliveira|António Silva|Leitão de Barros|Um dos filmes mostra a saída do pessoal de uma fábrica no Porto.
 DES|0|Que cores são as oficiais do torneio de Wimbledon?|Roxo e verde|Azul e amarelo|Vermelho e branco|Preto e dourado|Os jogadores têm de vestir branco.
 DES|1|Como se chama quem pratica karaté?|Karateca|Judoca|Samurai|Ninja|O karaté nasceu em Okinawa.
 DES|0|Em que desporto se disputa a Taça Davis?|Ténis|Golfe|Vela|Críquete|É uma competição por países.
@@ -158,14 +153,14 @@ COM|0|De que país é originário o croissant, na sua forma antepassada?|Áustri
 COM|1|De que é feito o tofu?|Soja|Leite de vaca|Arroz|Grão-de-bico|Faz-se como um queijo, coalhando o leite de soja.
 COM|1|Qual é o ingrediente principal do húmus?|Grão-de-bico|Lentilha|Feijão-branco|Ervilha|"Húmus" é a palavra árabe para grão.
 COM|0|Que fruto cheira tão mal que é proibido em alguns transportes da Ásia?|Durião|Lichia|Papaia|Pitaia|Há quem o adore e quem não o suporte.
-COM|1|De que planta se obtém o açúcar, além da beterraba?|Cana-de-açúcar|Bambu|Milho-painço|Agave apenas|Portugal espalhou a cultura na Madeira e no Brasil.
+COM|1|De que planta se obtém o açúcar, além da beterraba?|Cana-de-açúcar|Bambu|Milho-painço|Trigo|Portugal espalhou a cultura na Madeira e no Brasil.
 COM|0|Que legado gastronómico os portugueses deixaram no Japão?|A tempura|O sushi|O ramen|O miso|A técnica de fritar chegou no século XVI.
 COM|1|Qual é o doce de Belém mais famoso?|Pastel de nata|Travesseiro|Ovos moles|Queijada|A receita original é guardada em segredo.
 COM|0|De que cidade são famosos os ovos moles?|Aveiro|Évora|Braga|Sintra|Começaram nos conventos.
 COM|0|Porque há tantos doces conventuais com gemas?|Sobravam gemas depois de usar as claras|As galinhas só davam gemas|Era proibido comer claras|O açúcar era de borla|As claras serviam para engomar e clarificar vinhos.
 COM|1|Que especiaria vem da casca de uma árvore?|Canela|Cravinho|Noz-moscada|Pimenta|Foi um dos motores das viagens marítimas.
 COM|0|Que especiaria é o botão seco de uma flor?|Cravinho|Canela|Gengibre|Cominho|A forma parece um prego, daí o nome "cravo".
-COM|1|De que país vem originalmente a batata?|Peru e Andes|Irlanda|Alemanha|China|Há milhares de variedades andinas.
+COM|1|De onde vem originalmente a batata?|Dos Andes|Da Irlanda|Da Alemanha|Da China|Há milhares de variedades andinas.
 COM|0|De que continente é originário o tomate?|América|Europa|Ásia|África|A cozinha italiana viveu séculos sem ele.
 NAT|1|Que animal tem a língua quase tão comprida como o corpo, ou mais?|Camaleão|Sapo|Lagartixa|Cobra|A ponta funciona como uma ventosa pegajosa.
 NAT|1|Que ave consegue rodar a cabeça cerca de 270 graus?|Coruja|Águia|Papagaio|Pelicano|Os vasos sanguíneos têm adaptações para não serem esmagados.
@@ -176,13 +171,12 @@ NAT|1|Que ave põe o maior ovo?|Avestruz|Pinguim|Cisne|Condor|Um ovo equivale a 
 NAT|1|Que mamífero marinho usa pedras para abrir conchas?|Lontra-marinha|Foca|Morsa|Golfinho|Guarda a pedra preferida numa bolsa de pele.
 NAT|0|Que animal marinho muda de forma e imita outros animais?|Polvo-mímico|Caranguejo-eremita|Estrela-do-mar|Raia|Imita peixes-leão e cobras-do-mar.
 NAT|1|Que animal fabrica a própria casa com seda?|Aranha|Formiga|Escaravelho|Caracol|Alguns fios são muito resistentes para o seu peso.
-NAT|1|Quantas pernas tem um inseto adulto?|Seis|Oito|Dez|Quatro|As aranhas têm oito e não são insetos.
 NAT|1|Que inseto produz luz no escuro?|Pirilampo|Grilo|Joaninha|Cigarra|Cada espécie pisca com o seu próprio código.
-NAT|1|Como se chama a transformação de lagarta em borboleta?|Metamorfose|Fotossíntese|Hibernação|Polinização|Dentro do casulo o corpo é quase todo reconstruído.
+NAT|1|Como se chama a transformação de lagarta em borboleta?|Metamorfose|Fotossíntese|Hibernação|Polinização|Dentro da crisálida o corpo é quase todo reconstruído.
 NAT|1|Que animal hiberna e pode passar meses sem comer?|Urso|Lobo|Veado|Raposa|Vive das reservas de gordura.
-NAT|0|Que animal consegue baixar a temperatura do corpo abaixo de zero?|Esquilo-terrestre do Ártico|Pinguim|Foca|Lobo-árctico|Os fluidos não chegam a congelar.
+NAT|0|Que animal consegue baixar a temperatura do corpo abaixo de zero?|Esquilo-terrestre do Ártico|Pinguim|Foca|Lobo-ártico|Os fluidos não chegam a congelar.
 NAT|1|Que animal dorme com um lado do cérebro de cada vez?|Golfinho|Cão|Cavalo|Coelho|Assim continua a vir à superfície respirar.
-NAT|1|Qual é o mamífero mais pequeno em peso entre estes?|Morcego-nariz-de-porco|Rato|Toupeira|Esquilo|Pesa cerca de 2 gramas.
+NAT|1|Qual destes mamíferos é o mais leve?|Morcego-nariz-de-porco|Rato|Toupeira|Esquilo|Pesa cerca de 2 gramas.
 NAT|1|Que animal usa as orelhas enormes para libertar calor?|Elefante-africano|Coelho-anão|Hipopótamo|Rinoceronte|O sangue arrefece ao passar nas orelhas.
 NAT|0|Que árvore dá a cortiça?|Sobreiro|Azinheira|Carvalho-roble|Pinheiro-manso|Portugal é o maior produtor mundial.
 NAT|1|De quantos em quantos anos, no mínimo, se tira a cortiça de um sobreiro?|9|1|3|25|Os números pintados no tronco marcam o ano da tiragem.
@@ -195,12 +189,10 @@ CIE|0|Quem foi a primeira mulher no espaço?|Valentina Tereshkova|Sally Ride|Mar
 CIE|1|Porque vemos sempre a mesma face da Lua?|Roda ao mesmo ritmo que orbita|Não roda|É plana|A Terra não a deixa mexer|A face "oculta" também recebe luz do Sol.
 CIE|0|O que mede a escala de Richter?|Sismos|Ventos|Temperaturas|Ruído|Cada grau significa muito mais energia libertada.
 CIE|0|O que mede a escala de Beaufort?|A força do vento|A dureza de minerais|A acidez|O picante|Foi criada a pensar nos navios à vela.
-CIE|0|O que mede a escala de Scoville?|O picante|A doçura|O brilho|A humidade|O pimento doce vale zero.
 CIE|1|Qual é o mineral mais duro na escala de Mohs?|Diamante|Quartzo|Topázio|Talco|O talco é o mais mole.
-CIE|1|Qual é o planeta com mais anéis visíveis?|Saturno|Marte|Vénus|Mercúrio|Júpiter, Úrano e Neptuno também têm anéis, mais discretos.
+CIE|1|Que planeta é famoso pelos seus anéis bem visíveis?|Saturno|Marte|Vénus|Mercúrio|Júpiter, Úrano e Neptuno também têm anéis, mais discretos.
 CIE|0|Qual é a velocidade aproximada da luz?|300 mil km por segundo|300 km por segundo|3 mil km por hora|1 milhão de km por hora|Daria mais de sete voltas à Terra num segundo.
 CIE|1|O que vemos primeiro numa trovoada?|O relâmpago|O trovão|Chegam juntos|Depende da chuva|A luz é muito mais rápida do que o som.
-CIE|1|Que aparelho mede a temperatura?|Termómetro|Barómetro|Higrómetro|Anemómetro|O barómetro mede a pressão.
 CIE|0|Que aparelho mede a velocidade do vento?|Anemómetro|Altímetro|Sismógrafo|Pluviómetro|"Anemos" é vento em grego.
 CIE|1|Qual é o gás que dá bolhas aos refrigerantes?|Dióxido de carbono|Oxigénio|Hélio|Azoto|Ao abrir, a pressão baixa e o gás escapa.
 CIE|1|Que gás faz a voz ficar fininha?|Hélio|Oxigénio|Azoto|Néon|O som viaja mais depressa no hélio; inalá-lo é arriscado.
@@ -258,10 +250,6 @@ DES|0|Que cor é a camisola do líder na Volta a Itália?|Rosa|Amarela|Verde|Ver
 DES|1|Quantos pontos vale um cesto de longa distância no basquetebol?|3|2|4|1|A linha só chegou à NBA em 1979.
 DES|1|Que peça do xadrez só se move na diagonal?|Bispo|Torre|Cavalo|Rei|Cada bispo fica sempre na mesma cor.
 DES|1|Que peça do xadrez salta por cima das outras?|Cavalo|Bispo|Torre|Peão|Anda em "L".
-COM|1|Qual é o principal ingrediente do pão?|Farinha|Açúcar|Leite|Ovos|Há pães achatados com milhares de anos.
-COM|1|O que faz o pão crescer?|Fermento|Sal|Farinha|Azeite|As leveduras libertam gás.
-COM|1|De que fruto se faz o azeite?|Azeitona|Uva|Amêndoa|Abacate|Há oliveiras com mais de mil anos.
-COM|0|Que país é conhecido pelo xarope de ácer?|Canadá|Suécia|Japão|Chile|São precisos muitos litros de seiva para um de xarope.
 COM|0|Que queijo italiano entra no tiramisu?|Mascarpone|Parmesão|Mozarela|Gorgonzola|O nome do doce quer dizer "puxa-me para cima".
 COM|1|Que prato espanhol leva arroz e açafrão numa frigideira larga?|Paella|Gaspacho|Tortilha|Churros|O nome vem da própria frigideira.
 COM|0|Que prato coreano é feito de legumes fermentados?|Kimchi|Sushi|Pho|Dim sum|Há frigoríficos próprios para o guardar.

@@ -11,13 +11,13 @@ NAT|1|Que ave consegue voar para trás?|Beija-flor|Andorinha|Falcão|Gaivota|As 
 NAT|0|Qual destes animais põe ovos e amamenta as crias?|Ornitorrinco|Morcego|Golfinho|Pinguim|Não tem mamilos: o leite sai por poros na pele.
 NAT|1|Quantas vértebras tem o pescoço de uma girafa?|7|14|21|32|É o mesmo número que nós temos; são é muito maiores.
 NAT|1|Que destes animais consegue dormir de pé?|Cavalo|Gato|Coelho|Golfinho|Um mecanismo nas patas tranca as articulações enquanto descansa.
-NAT|0|Qual é o ser vivo conhecido com a maior área?|Um fungo|Uma baleia|Uma sequoia|Um recife de anémonas|Um cogumelo do género Armillaria, no Oregon, ocupa cerca de 9 km².
+NAT|0|No Oregon há um único ser vivo que ocupa cerca de 9 km². O que é?|Um fungo|Uma baleia|Uma sequoia|Um recife de anémonas|É do género Armillaria: à vista só há cogumelos, o resto está escondido no solo e nas árvores.
 NAT|1|O que é, botanicamente, uma banana?|Uma baga|Uma noz|Uma raiz|Uma flor|O morango, curiosamente, não é uma baga em termos botânicos.
 NAT|1|Que parte do coala é tão parecida com a nossa que confunde peritos?|Impressões digitais|Dentes|Orelhas|Joelhos|Vistas ao microscópio, são quase indistinguíveis das humanas.
 NAT|0|Que animal marinho consegue voltar a uma fase jovem depois de adulto?|Uma medusa|Uma estrela-do-mar|Um tubarão|Uma lagosta|A Turritopsis dohrnii é conhecida como a "medusa imortal".
 NAT|1|Qual é o animal mais alto do mundo?|Girafa|Elefante|Avestruz|Camelo|Só a língua pode medir perto de meio metro.
 NAT|1|Que peixe tem um macho que fica "grávido"?|Cavalo-marinho|Peixe-palhaço|Atum|Peixe-balão|A fêmea deposita os ovos numa bolsa na barriga do macho.
-NAT|0|Que árvore pode viver mais de 4000 anos?|Pinheiro-bristlecone|Eucalipto|Choupo|Palmeira|Alguns destes pinheiros da Califórnia já eram velhos quando Roma nasceu.
+NAT|0|Que árvore pode viver mais de 4000 anos?|Pinheiro-bristlecone|Eucalipto|Bétula|Palmeira|Alguns destes pinheiros da Califórnia já eram velhos quando Roma nasceu.
 NAT|1|Para onde apontam, em geral, os olhos da coruja?|Para a frente, sem rodar nas órbitas|Para os lados, rodando muito|Um para cima e outro para baixo|Para trás|Por isso roda o pescoço, até cerca de 270 graus.
 NAT|1|O que fazem as vacas para digerir bem a erva?|Voltam a mastigá-la|Engolem pedras|Dormem de barriga para cima|Bebem lama|O estômago da vaca tem quatro compartimentos.
 NAT|0|Que animal usa a própria língua para limpar os olhos e as orelhas?|Girafa|Elefante|Crocodilo|Coruja|A língua escura ajuda a proteger do sol.
@@ -44,7 +44,7 @@ CIE|1|O que acontece às pegadas deixadas na Lua?|Podem durar milhões de anos|D
 CIE|0|Quantas vezes, em média, bate o coração humano num dia?|Cerca de 100 mil|Cerca de 10 mil|Cerca de 1 milhão|Cerca de 5 mil|São perto de 7 mil litros de sangue bombeados por dia.
 CIE|0|Onde é produzida a maior parte das células do sangue?|Na medula óssea|No coração|No fígado|Nos pulmões|Os nossos ossos são uma fábrica: milhões de glóbulos por segundo.
 HIS|0|Quanto durou a guerra entre o Reino Unido e Zanzibar, em 1896?|Menos de uma hora|Seis dias|Três meses|Cem anos|É considerada a guerra mais curta da história.
-HIS|1|O que está mais perto de Cleópatra no tempo?|A chegada à Lua|A construção da Grande Pirâmide|A extinção dos mamutes|A invenção da roda|A Grande Pirâmide já tinha uns 2500 anos quando ela viveu.
+HIS|1|O que está mais perto de Cleópatra no tempo?|A chegada à Lua|A construção da Grande Pirâmide|O domínio do fogo|A invenção da roda|A Grande Pirâmide já tinha uns 2500 anos quando ela viveu.
 HIS|0|O que é mais antigo: a Universidade de Oxford ou a capital asteca Tenochtitlán?|Oxford|Tenochtitlán|São do mesmo ano|Nenhuma existiu antes de 1500|Já se ensinava em Oxford antes de 1100; Tenochtitlán é de 1325.
 HIS|0|Os romanos usavam que líquido para lavar a roupa?|Urina|Vinagre|Leite|Azeite|A urina liberta amoníaco, um bom desengordurante.
 HIS|1|Que animal chegou a ser enviado ao espaço antes de qualquer pessoa?|Uma cadela|Um panda|Um cavalo|Um golfinho|A Laika viajou em 1957; antes dela já tinham subido moscas e macacos.
@@ -58,11 +58,11 @@ HIS|0|Que povo é creditado com a primeira escrita conhecida?|Sumérios|Romanos|
 HIS|1|Os capacetes dos vikings tinham…|Nenhum corno, que se saiba|Dois cornos grandes|Um corno ao centro|Asas de águia|Os cornos foram popularizados pela ópera do século XIX.
 HIS|0|Qual é o tratado de aliança em vigor mais antigo do mundo?|Entre Portugal e Inglaterra|Entre França e Espanha|Entre China e Japão|Entre Suécia e Noruega|A aliança luso-britânica remonta a 1373.
 HIS|0|Que rei português ficou conhecido como "o Desejado"?|D. Sebastião|D. Dinis|D. Manuel I|D. João V|Desapareceu em Alcácer-Quibir e muitos esperaram o seu regresso.
-HIS|0|Que cidade foi capital do Império Português fora da Europa?|Rio de Janeiro|Goa|Luanda|Macau|A corte mudou-se para o Brasil em 1808.
+HIS|0|Que cidade fora da Europa chegou a ser a capital de todo o Império Português?|Rio de Janeiro|Goa|Luanda|Macau|A corte mudou-se para o Brasil em 1808.
 GEO|1|Que país tem mais pirâmides do que o Egito?|Sudão|México|Peru|Grécia|O antigo reino de Cuxe construiu mais de duzentas.
-GEO|1|Que país tem mais lagos?|Canadá|Brasil|Índia|Suíça|Tem mais lagos do que o resto do mundo junto, segundo várias estimativas.
+GEO|1|Que país tem mais lagos?|Canadá|Brasil|Índia|Suíça|É o país com mais lagos do mundo: há várias centenas de milhares de bom tamanho.
 GEO|0|Que país tem mais fusos horários, contando territórios?|França|Rússia|Estados Unidos|China|Graças aos territórios ultramarinos, chega aos 12 ou 13.
-GEO|1|Qual é o país mais pequeno do mundo?|Vaticano|Mónaco|São Marino|Malta|Tem menos de meio quilómetro quadrado.
+GEO|1|Qual é o país mais pequeno do mundo?|Vaticano|Mónaco|São Marinho|Malta|Tem menos de meio quilómetro quadrado.
 GEO|0|Que continente tem o maior deserto do mundo?|Antártida|África|Ásia|Oceânia|Deserto é falta de chuva, não calor.
 GEO|1|Que país tem a forma de uma bota?|Itália|Portugal|Chile|Japão|E a Sicília parece a bola que vai chutar.
 GEO|1|Que cidade famosa se divide entre a Europa e a Ásia?|Istambul|Atenas|Cairo|Dubai|O estreito do Bósforo separa as duas margens; a capital turca é Ancara.
@@ -75,7 +75,7 @@ GEO|1|Qual é a montanha mais alta acima do nível do mar?|Evereste|Kilimanjaro|
 GEO|0|Que país tem mais ilhas?|Suécia|Indonésia|Filipinas|Grécia|Conta mais de 200 mil, muitas minúsculas.
 ART|0|Que pintor só vendeu pouquíssimos quadros em vida?|Van Gogh|Picasso|Dalí|Rubens|Hoje os seus quadros valem dezenas de milhões.
 ART|1|O que faltou à "Mona Lisa" durante dois anos?|Ela própria: foi roubada|A moldura|O sorriso|A assinatura|O roubo de 1911 ajudou a torná-la mundialmente famosa.
-ART|0|De que pintor se diz "o relógio derretido"?|Dalí|Monet|Miró|Klimt|O quadro chama-se "A Persistência da Memória" e é surpreendentemente pequeno.
+ART|0|Que pintor ficou famoso pelos seus relógios a derreter?|Dalí|Monet|Miró|Klimt|O quadro chama-se "A Persistência da Memória" e é surpreendentemente pequeno.
 ART|0|Que escritor português usava vários heterónimos?|Fernando Pessoa|Eça de Queirós|Camões|Saramago|Cada heterónimo tinha biografia e estilo próprios.
 ART|1|Quantos dedos costumam ter as personagens dos Simpsons em cada mão?|Quatro|Cinco|Três|Seis|É uma tradição da animação: desenha-se mais depressa.
 ART|0|Que compositor continuou a compor depois de ficar surdo?|Beethoven|Mozart|Bach|Vivaldi|A Nona Sinfonia foi estreada quando já quase nada ouvia.
@@ -84,7 +84,7 @@ ART|0|Quem escreveu "Dom Quixote"?|Cervantes|Shakespeare|Dante|Molière|É um do
 ART|0|Em que museu está a "Mona Lisa"?|Louvre|Prado|Uffizi|Hermitage|Tem uma sala e um vidro só para ela.
 ART|1|Que artista é famoso por pintar girassóis?|Van Gogh|Leonardo|Warhol|Miró|Pintou várias versões para decorar o quarto de um amigo.
 ECR|1|Que filme de animação foi o primeiro feito totalmente em computador?|Toy Story|Shrek|À Procura de Nemo|Monstros e Companhia|Estreou em 1995.
-ECR|1|Que animal é o Sebastião de "A Pequena Sereia"?|Um caranguejo|Um peixe|Uma lagosta|Um polvo|A canção "Aqui no Mar" ganhou um Óscar na versão original.
+ECR|1|Que animal é o Sebastião de "A Pequena Sereia"?|Um caranguejo|Um peixe|Uma lagosta|Um polvo|A canção "Under the Sea" ganhou um Óscar.
 ECR|0|Que filme teve um tubarão mecânico que avariava constantemente?|Tubarão|Piranha|Titanic|Jurassic Park|As avarias obrigaram a mostrar pouco o monstro, e o suspense melhorou.
 ECR|0|De que se fazia o "sangue" no filme "Psico"?|Xarope de chocolate|Sumo de beterraba|Tinta vermelha|Ketchup|A preto e branco, o chocolate parecia perfeito.
 ECR|1|Qual é o nome do boneco de neve em "Frozen"?|Olaf|Sven|Kristoff|Marshmallow|O seu sonho é conhecer o verão.
@@ -92,12 +92,12 @@ ECR|0|Que banda atravessava a passadeira na capa de "Abbey Road"?|The Beatles|Qu
 ECR|0|Que instrumento se toca sem lhe tocar?|Teremim|Harpa|Oboé|Cravo|Controla-se movendo as mãos perto de duas antenas.
 ECR|1|Em "O Rei Leão", que animal é o Pumba?|Um facochero|Um suricata|Um javali-anão|Um urso-formigueiro|O suricata é o Timon.
 ECR|0|Que canção é muitas vezes apontada como a mais cantada em inglês?|Parabéns a Você|Yesterday|Imagine|Jingle Bells|Durante décadas houve disputa sobre os seus direitos de autor.
-DES|0|De que era feito o interior das primeiras bolas de golfe populares?|Penas|Areia|Cortiça|Lã de aço|Enchiam-se penas molhadas em couro, que endurecia ao secar.
-DES|1|Em que desporto há um "strike" quando caem todos os pinos?|Bowling|Basebol|Críquete|Curling|No basebol, "strike" é quase o contrário: um lançamento falhado.
+DES|0|De que era feito o interior das antigas bolas de golfe de couro?|Penas|Areia|Cortiça|Lã de aço|Enchiam-se penas molhadas em couro, que endurecia ao secar.
+DES|1|Em que desporto há um "strike" quando caem todos os pinos?|Bowling|Basebol|Críquete|Curling|No basebol, "strike" é uma má notícia para quem bate: ao terceiro, é eliminado.
 DES|0|Que desporto se jogou na Lua?|Golfe|Ténis|Futebol|Basquetebol|Alan Shepard deu umas tacadas em 1971.
 DES|0|Quanto mede uma maratona?|42,195 km|40 km|50 km|36,5 km|A distância fixou-se depois dos Jogos de Londres de 1908.
 DES|1|Quantos anéis tem o símbolo olímpico?|Cinco|Quatro|Seis|Sete|Representam os continentes unidos.
-DES|0|Que modalidade olímpica já premiou pintura e poesia?|Competições de arte|Ginástica rítmica|Xadrez|Pentatlo|Entre 1912 e 1948 houve medalhas para artistas.
+DES|0|O que também valeu medalhas olímpicas entre 1912 e 1948?|Pintura e poesia|Xadrez|Pesca|Bilhar|Chamavam-se competições de arte e as obras tinham de se inspirar no desporto.
 DES|1|Em que desporto se varre o gelo?|Curling|Hóquei|Patinagem|Bobsleigh|Varrer aquece o gelo e faz a pedra deslizar mais.
 DES|0|Em que Mundial de futebol se estrearam os cartões amarelo e vermelho?|México 1970|Inglaterra 1966|Suécia 1958|Alemanha 1974|A ideia inspirou-se nos semáforos.
 DES|1|Qual é o desporto em que se anda para trás para ganhar?|Jogo da corda|Ciclismo|Esgrima|Salto em altura|E já foi modalidade olímpica.
@@ -133,7 +133,7 @@ CIE|1|Quantas pessoas já caminharam na Lua?|12|2|24|50|Todas entre 1969 e 1972.
 CIE|0|Que parte do corpo não recebe sangue diretamente?|A córnea|A língua|A orelha|O fígado|Recebe o oxigénio sobretudo do ar.
 CIE|1|Qual é o músculo que nunca tira férias?|Coração|Bíceps|Gémeo|Abdominal|Bate milhares de milhões de vezes numa vida.
 CIE|1|O que é uma estrela cadente?|Um fragmento a arder na atmosfera|Uma estrela a cair|Um satélite apagado|Um planeta pequeno|Muitos são do tamanho de um grão de areia.
-CIE|0|Que substância natural é das mais duras do corpo humano?|Esmalte dos dentes|Osso|Unha|Cartilagem|Mas não se regenera.
+CIE|0|Qual é a substância mais dura do corpo humano?|Esmalte dos dentes|Osso|Unha|Cartilagem|Mas não se regenera.
 CIE|1|O que acontece à água quando congela?|Ocupa mais espaço|Ocupa menos espaço|Fica mais pesada|Perde oxigénio|Por isso o gelo flutua.
 CIE|0|Que gás é o mais abundante no ar que respiramos?|Azoto|Oxigénio|Dióxido de carbono|Hidrogénio|É cerca de 78%.
 CIE|1|Quantos dentes tem, em regra, um adulto com os do siso?|32|28|36|24|Há quem nunca chegue a ter sisos.
@@ -147,7 +147,7 @@ HIS|0|Em que cidade nasceram os Jogos Olímpicos antigos?|Olímpia|Atenas|Espart
 HIS|0|O que se usava como "despertador humano" em Inglaterra?|Pessoas que batiam nas janelas|Galos alugados|Sinos nas camas|Tambores na rua|Usavam varas compridas ou zarabatanas com ervilhas.
 HIS|1|Quem chegou primeiro ao cume do Evereste, em 1953?|Hillary e Tenzing Norgay|Amundsen e Scott|Armstrong e Aldrin|Cook e Peary|Nenhum quis dizer logo quem pisou primeiro.
 HIS|0|Que navegador dobrou primeiro o Cabo da Boa Esperança?|Bartolomeu Dias|Vasco da Gama|Diogo Cão|Gil Eanes|Chamou-lhe Cabo das Tormentas.
-HIS|0|Que terramoto destruiu grande parte de Lisboa?|O de 1755|O de 1531|O de 1909|O de 1969|Deu origem à baixa pombalina, pensada para resistir a sismos.
+HIS|0|Em que ano foi o grande terramoto de Lisboa, no Dia de Todos os Santos?|1755|1531|1909|1969|Deu origem à baixa pombalina, pensada para resistir a sismos.
 HIS|0|O que foi a "Tulipomania"?|Uma febre especulativa com bolbos|Uma dança holandesa|Uma praga de jardins|Uma guerra de flores|Alguns bolbos valiam tanto como uma casa.
 HIS|1|Que muro dividiu uma cidade até 1989?|O de Berlim|O de Londres|O de Viena|O de Praga|Há pedaços dele espalhados pelo mundo, incluindo em Fátima.
 HIS|1|Quem inventou o telefone, segundo a patente mais famosa?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi|A autoria ainda hoje é discutida.
@@ -185,8 +185,8 @@ GEO|1|Em que país fica o monte Kilimanjaro?|Tanzânia|Quénia|Etiópia|Uganda|�
 GEO|0|Que estreito separa a Ásia da América do Norte?|Estreito de Bering|Estreito de Malaca|Estreito de Ormuz|Estreito de Magalhães|No meio há duas ilhas com quase um dia de diferença horária.
 GEO|0|Que mar interior encolheu drasticamente por causa da rega de algodão?|Mar de Aral|Mar Cáspio|Mar Negro|Mar de Azov|Há barcos encalhados no que hoje é deserto.
 GEO|1|Que país tem forma comprida e estreita, ao longo do Pacífico sul-americano?|Chile|Peru|Equador|Colômbia|Tem mais de 4000 km de comprimento.
-GEO|0|Só dois países estão a dois países do mar: o Usbequistão e qual?|Listenstaine|Andorra|Áustria|Mongólia|São os dois únicos países duplamente sem mar.
-GEO|1|Que país europeu é famoso por ter milhares de géiseres e vulcões no meio do gelo?|Islândia|Dinamarca|Finlândia|Irlanda|A palavra "géiser" vem de Geysir, um lugar islandês.
+GEO|0|Só dois países precisam de atravessar pelo menos duas fronteiras para chegar ao mar: o Usbequistão e qual?|Listenstaine|Andorra|Áustria|Mongólia|São os dois únicos países duplamente sem mar.
+GEO|1|Que país europeu é famoso pelos géiseres e vulcões no meio do gelo?|Islândia|Dinamarca|Finlândia|Irlanda|A palavra "géiser" vem de Geysir, um lugar islandês.
 GEO|0|Em que país fica a cidade de Samarcanda?|Usbequistão|Irão|Turquemenistão|Tajiquistão|Foi uma paragem célebre da Rota da Seda.
 GEO|0|Que ilha é partilhada entre o Haiti e a República Dominicana?|Hispaniola|Cuba|Jamaica|Porto Rico|Foi uma das primeiras ilhas onde Colombo desembarcou.
 GEO|1|Que país asiático tem um dragão na bandeira?|Butão|Nepal|Mongólia|Camboja|O Butão chama-se a si próprio "Terra do Dragão do Trovão".
@@ -206,18 +206,14 @@ GEO|0|Que país do Índico é o mais plano e baixo do mundo?|Maldivas|Seicheles|
 GEO|1|Que cidade tem uma estátua do Cristo Redentor no alto do Corcovado?|Rio de Janeiro|São Paulo|Salvador|Brasília|A estátua é revestida de pequenos triângulos de pedra-sabão.
 GEO|0|Que microestado fica no alto de uma montanha, rodeado por Itália?|São Marinho|Mónaco|Malta|Andorra|Diz-se ser a república mais antiga que ainda existe.
 CIE|0|Qual é a maior célula do corpo humano?|O óvulo|O glóbulo vermelho|O espermatozoide|O glóbulo branco|Quase se consegue ver a olho nu.
-CIE|0|Que elemento tem o símbolo Fe?|Ferro|Flúor|Fósforo|Frâncio|Vem do latim "ferrum".
 CIE|0|Que elemento tem o símbolo Au?|Ouro|Prata|Alumínio|Argónio|Au vem de "aurum", em latim.
 CIE|0|Que elemento tem o símbolo Na?|Sódio|Níquel|Néon|Azoto|A letra vem do latim "natrium".
 CIE|1|Quantos ossos tem, em regra, um adulto?|206|106|306|506|Os bebés nascem com cerca de 300, que depois se fundem.
 CIE|0|Que cientista propôs as três leis do movimento?|Isaac Newton|Galileu|Kepler|Descartes|Publicou-as nos "Principia", em 1687.
 CIE|0|Quem chegou à seleção natural na mesma época que Darwin?|Alfred Russel Wallace|Gregor Mendel|Lamarck|Thomas Huxley|Wallace e Darwin apresentaram a ideia juntos em 1858.
 CIE|0|Que monge estudou ervilhas e fundou a genética?|Gregor Mendel|Louis Pasteur|Robert Hooke|Carl Lineu|O seu trabalho foi ignorado durante mais de 30 anos.
-CIE|1|O que faz a fotossíntese nas plantas?|Produz alimento com luz|Absorve sal do solo|Aquece as raízes|Liberta azoto|E liberta o oxigénio que respiramos.
-CIE|1|Como se chama o pigmento verde das folhas?|Clorofila|Melanina|Hemoglobina|Caroteno|Absorve sobretudo luz vermelha e azul.
 CIE|0|Que cientista descobriu a radioatividade em 1896?|Henri Becquerel|Ernest Rutherford|Wilhelm Röntgen|Niels Bohr|Descobriu-a por acaso, com sais de urânio numa gaveta.
 CIE|0|Quem descobriu os raios X?|Wilhelm Röntgen|Marie Curie|Nikola Tesla|Max Planck|A primeira radiografia famosa foi a mão da sua mulher.
-CIE|1|Que aparelho usamos para ver estrelas distantes?|Telescópio|Microscópio|Periscópio|Estetoscópio|Galileu usou um para descobrir luas de Júpiter.
 CIE|0|Quantas luas principais de Júpiter descobriu Galileu em 1610?|Quatro|Duas|Sete|Dez|São Io, Europa, Ganimedes e Calisto.
 CIE|0|Que lua de Júpiter tem vulcões muito ativos?|Io|Europa|Calisto|Ganimedes|É o corpo com mais atividade vulcânica do Sistema Solar.
 CIE|0|Que lua de Saturno tem lagos de metano líquido?|Titã|Encélado|Reia|Mimas|Tem também chuva de metano.
@@ -235,7 +231,6 @@ CIE|1|Que órgão filtra o sangue e produz a urina?|Rim|Fígado|Baço|Bexiga|Os 
 CIE|0|Que hormona baixa o açúcar no sangue?|Insulina|Adrenalina|Melatonina|Testosterona|Foi isolada no Canadá, em 1921.
 CIE|0|Que hormona ajuda o corpo a preparar-se para dormir?|Melatonina|Dopamina|Cortisol|Oxitocina|A luz à noite reduz a sua produção.
 CIE|0|Que número não tem representação em numeração romana?|Zero|Mil|Quinhentos|Cem|Os romanos não tinham símbolo para o zero.
-CIE|1|Qual é o único número primo par?|2|4|6|8|Todos os outros pares dividem-se por 2.
 CIE|1|Como se chama quem estuda os fósseis?|Paleontólogo|Arqueólogo|Geógrafo|Antropólogo|Os arqueólogos estudam os vestígios humanos, não os dinossauros.
 HIS|0|Em que ano chegou Vasco da Gama à Índia por mar?|1498|1492|1500|1522|Chegou a Calecute após quase um ano de viagem.
 HIS|1|Quem comandou a primeira frota portuguesa a chegar ao Brasil, em 1500?|Pedro Álvares Cabral|Vasco da Gama|Bartolomeu Dias|Fernão de Magalhães|A carta de Pero Vaz de Caminha descreveu o que viu.
@@ -266,7 +261,7 @@ HIS|0|Qual foi o primeiro país a dar o voto às mulheres a nível nacional, em 
 HIS|0|Quem foi a primeira mulher a votar em Portugal, em 1911?|Carolina Beatriz Ângelo|Adelaide Cabete|Maria Veleda|Ana de Castro Osório|Era médica e viúva, e aproveitou uma falha da lei.
 HIS|0|Que cônsul português salvou milhares de pessoas em Bordéus em 1940?|Aristides de Sousa Mendes|Sampaio Garrido|Carlos Teixeira Branquinho|Veiga Simões|Passou vistos contra as ordens do governo.
 HIS|0|Que português recebeu o Nobel da Medicina em 1949?|Egas Moniz|Sousa Martins|Ricardo Jorge|Câmara Pestana|Foi também o primeiro Nobel português.
-HIS|1|Que animal ilustrava, segundo a lenda, a fundação de Roma?|Loba|Águia|Ursa|Leoa|A loba teria amamentado os gémeos Rómulo e Remo.
+HIS|1|Segundo a lenda, que animal amamentou os fundadores de Roma?|Loba|Águia|Ursa|Leoa|Os gémeos chamavam-se Rómulo e Remo.
 HIS|0|Que cidade-estado grega era famosa pela disciplina militar?|Esparta|Corinto|Tebas|Mileto|Daí vem o adjetivo "espartano".
 NAT|1|Que raça de cão é famosa pela língua azul-escura?|Chow-chow|Labrador|Galgo|Pastor-alemão|Os cachorros nascem com a língua rosada.
 NAT|1|Que ave macho choca o ovo sobre as patas no inverno antártico?|Pinguim-imperador|Albatroz|Pelicano|Gaivota|Enquanto choca, aguenta meses sem comer.
@@ -280,10 +275,9 @@ NAT|1|Que primata é conhecido pelo nariz enorme?|Násico|Mandril|Lémure|Saguim
 NAT|1|Onde vivem os lémures em liberdade?|Madagáscar|Brasil|Índia|Austrália|A ilha separou-se de África há dezenas de milhões de anos.
 NAT|0|Que animal tem três pálpebras, uma delas transparente?|Camelo|Humano|Lula|Minhoca|A terceira pálpebra ajuda contra a areia.
 NAT|1|Como se chama um grupo de lobos?|Alcateia|Cáfila|Vara|Cardume|Uma alcateia é geralmente uma família.
-NAT|1|Como se chama um grupo de peixes que nadam juntos?|Cardume|Enxame|Bando|Vara|Nadar em cardume confunde os predadores.
 NAT|0|Como se chama um grupo de porcos?|Vara|Récua|Cáfila|Fato|Uma "cáfila" é um grupo de camelos.
 NAT|0|Como se chama um grupo de camelos?|Cáfila|Vara|Récua|Alcateia|Daí a imagem das caravanas no deserto.
-NAT|1|Como se chama a cria da rã?|Girino|Larva|Alevim|Borracho|Os girinos respiram por guelras.
+NAT|1|Como se chama a cria da rã?|Girino|Cachorro|Alevim|Borracho|Os girinos respiram por guelras.
 NAT|1|Como se chama a cria do pombo?|Borracho|Pinto|Pato|Potro|Os pombos alimentam as crias com "leite de papo".
 NAT|0|Que mamífero produz o leite mais rico em gordura?|Foca|Vaca|Cabra|Cavalo|O leite de algumas focas tem cerca de 60% de gordura.
 NAT|1|Que animal faz uma "bolha" para dormir nos recifes?|Peixe-papagaio|Peixe-palhaço|Cavalo-marinho|Raia|O casulo de muco afasta parasitas.
@@ -300,7 +294,7 @@ NAT|1|Que planta carnívora tem jarros cheios de líquido?|Nepentes|Dioneia|Cato
 NAT|0|Que árvore tem folhas em forma de leque e é um "fóssil vivo"?|Ginkgo|Carvalho|Plátano|Salgueiro|Algumas ginkgos sobreviveram à bomba de Hiroxima.
 NAT|0|Qual é a maior semente do mundo?|Coco-do-mar|Coco comum|Abacate|Manga|Cresce só nas Seicheles e pode pesar mais de 20 kg.
 ART|0|Que escritor russo escreveu "Guerra e Paz"?|Tolstói|Dostoiévski|Tchékhov|Gogol|O romance tem centenas de personagens.
-ART|0|Quem escreveu "Crime e Castigo"?|Dostoiévski|Tolstói|Turguéniev|Pushkin|Dostoiévski foi condenado à morte e perdoado à última hora.
+ART|0|Quem escreveu "Crime e Castigo"?|Dostoiévski|Tolstói|Turguéniev|Pushkin|Dostoiévski foi condenado à morte e a pena foi comutada à última hora.
 ART|0|Quem escreveu "Os Miseráveis"?|Victor Hugo|Balzac|Zola|Flaubert|Victor Hugo escreveu também "Nossa Senhora de Paris".
 ART|0|Quem escreveu "O Velho e o Mar"?|Hemingway|Steinbeck|Melville|Faulkner|Ajudou Hemingway a receber o Nobel em 1954.
 ART|1|Que escritor dinamarquês escreveu "O Patinho Feio"?|Andersen|Grimm|Perrault|Collodi|Andersen escreveu também "A Pequena Sereia".
@@ -335,7 +329,7 @@ ECR|1|Que peixe perdido procuram em "À Procura de Nemo"?|Um peixe-palhaço|Um p
 ECR|1|Como se chama o robô que limpa a Terra num filme da Pixar?|WALL-E|R2-D2|Baymax|Eva|O robô quase não fala no filme.
 ECR|1|Como se chama a fada amiga de Peter Pan?|Sininho|Cinderela|Aurora|Flora|Na peça original era representada por uma luz.
 ECR|1|Que princesa tem cabelo mágico muito comprido?|Rapunzel|Ariel|Mérida|Bela|O filme chama-se "Entrelaçados".
-ECR|1|Que feiticeiro é o diretor de Hogwarts?|Dumbledore|Snape|Hagrid|Voldemort|O ator mudou depois do segundo filme.
+ECR|1|Que feiticeiro é o diretor de Hogwarts?|Dumbledore|Snape|Gandalf|Voldemort|O ator mudou depois do segundo filme.
 ECR|0|Que realizador fez "Psico" e "Os Pássaros"?|Alfred Hitchcock|Stanley Kubrick|Orson Welles|Billy Wilder|Aparecia em breves cenas nos próprios filmes.
 ECR|0|Que realizador japonês fez "A Viagem de Chihiro"?|Hayao Miyazaki|Akira Kurosawa|Isao Takahata|Satoshi Kon|Ganhou o Óscar de melhor animação.
 ECR|0|Que realizador japonês fez "Os Sete Samurais"?|Akira Kurosawa|Yasujiro Ozu|Miyazaki|Mizoguchi|Inspirou o western "Os Sete Magníficos".
@@ -359,10 +353,7 @@ ECR|0|Em que país nasceu o tango?|Argentina e Uruguai|Espanha|México|Cuba|Surg
 ECR|0|Que país africano é o berço da morna de Cesária Évora?|Cabo Verde|Angola|Moçambique|Senegal|Cesária cantava muitas vezes descalça.
 ECR|0|Que dupla pop juntava George Michael e Andrew Ridgeley?|Wham!|Pet Shop Boys|Eurythmics|Tears for Fears|George Michael seguiu depois carreira a solo.
 ECR|0|Que cantor lançou o álbum "Thriller"?|Michael Jackson|Prince|Stevie Wonder|James Brown|O videoclipe foi um marco da televisão musical.
-ECR|1|A quantos hertz se afina normalmente a nota lá?|440|100|1000|220|É a referência padrão das orquestras.
-ECR|1|Que nome tem a sequência dó, ré, mi, fá, sol, lá, si?|Escala|Acorde|Compasso|Partitura|Os nomes vêm de um hino medieval.
-DES|1|Quantos jogadores tem uma equipa de futebol em campo?|11|9|10|12|Com menos de 7, o jogo não pode continuar.
-DES|1|De que cor é o cartão que expulsa um jogador?|Vermelho|Amarelo|Azul|Verde|O árbitro Ken Aston inspirou-se nos semáforos.
+ECR|0|A quantos hertz se afina normalmente a nota lá?|440|100|1000|220|É a referência padrão das orquestras.
 DES|0|Quanto mede a baliza de futebol, na largura?|7,32 m|5 m|8,50 m|6 m|São exatamente 8 jardas.
 DES|0|A que distância se marca o penálti no futebol?|11 metros|9 metros|7 metros|13 metros|Em inglês diz-se "12 jardas".
 DES|1|Quantos jogadores tem uma equipa de andebol em campo?|7|5|6|9|O guarda-redes é um deles.
@@ -376,7 +367,7 @@ DES|0|Que três disciplinas compõem o triatlo?|Natação, ciclismo e corrida|Re
 DES|0|Quantas provas tem o decatlo?|10|7|5|12|O heptatlo tem sete.
 DES|0|Que atleta saltou em altura de costas e mudou o desporto em 1968?|Dick Fosbury|Bob Beamon|Carl Lewis|Jesse Owens|O "salto Fosbury" é hoje o usado por quase todos.
 DES|0|Que atleta ganhou quatro ouros em Berlim 1936?|Jesse Owens|Paavo Nurmi|Emil Zátopek|Jim Thorpe|Foi nos 100, 200, comprimento e estafeta.
-DES|0|Que ginasta teve o primeiro 10 olímpico, em 1976?|Nadia Comaneci|Olga Korbut|Larisa Latynina|Mary Lou Retton|O placar não sabia mostrar o 10 e mostrou 1.00.
+DES|0|Que ginasta teve o primeiro 10 olímpico, em 1976?|Nadia Comaneci|Olga Korbut|Larisa Latynina|Mary Lou Retton|O marcador não sabia mostrar o 10 e mostrou 1.00.
 DES|0|Que fundista checo ganhou três ouros em Helsínquia 1952?|Emil Zátopek|Paavo Nurmi|Abebe Bikila|Lasse Virén|Ganhou a maratona que nunca tinha corrido antes.
 DES|0|Que etíope ganhou a maratona olímpica de 1960 descalço?|Abebe Bikila|Haile Gebrselassie|Kenenisa Bekele|Mamo Wolde|Voltou a ganhar em 1964, já calçado.
 DES|0|Quem idealizou os Jogos Olímpicos modernos?|Pierre de Coubertin|Jules Rimet|Avery Brundage|Juan Samaranch|Jules Rimet deu nome à primeira taça do Mundial.
@@ -393,11 +384,10 @@ DES|0|Que arte marcial brasileira mistura luta e dança?|Capoeira|Jiu-jitsu|Kung
 DES|0|Em que país nasceu o taekwondo?|Coreia|China|Japão|Tailândia|É modalidade olímpica desde 2000.
 DES|0|Quantas vezes se toca no máximo a bola por equipa no voleibol?|3|2|4|5|O toque no bloco não conta.
 COM|1|De que é feita a manteiga?|Nata|Soro|Gordura de porco|Óleo vegetal|Bater a nata separa a gordura do leitelho.
-COM|1|De que animal vem o leite da mozzarella na região italiana da Campânia?|Búfala|Cabra|Ovelha|Camela|A mozzarella de búfala é típica da Campânia.
+COM|1|De que animal vem o leite da mozzarella na região italiana da Campânia?|Búfala|Cabra|Ovelha|Camela|A mozzarella de búfala da Campânia tem denominação de origem protegida.
 COM|0|De que leite é feito o queijo Serra da Estrela?|Ovelha|Cabra|Vaca|Búfala|Coalha-se com flor de cardo.
 COM|0|Que planta se usa para coalhar o queijo Serra da Estrela?|Cardo|Urtiga|Alecrim|Trevo|É um coalho vegetal, não animal.
 COM|0|De que país é típico o queijo feta?|Grécia|Turquia|Bulgária|Itália|É um queijo curado em salmoura.
-COM|1|De que fruto se faz o vinho?|Uva|Maçã|Pera|Figo|A cor do vinho tinto vem sobretudo das cascas.
 COM|0|De que cereal se faz a maioria da cerveja?|Cevada|Centeio|Milho|Aveia|Os egípcios antigos já faziam cerveja.
 COM|0|De que se faz o saké japonês?|Arroz|Trigo|Batata|Cana-de-açúcar|É fermentado como a cerveja, não destilado.
 COM|0|De que planta se faz a tequila?|Agave azul|Cato|Cana|Milho|Só pode ser feita em certas regiões do México.
@@ -411,7 +401,7 @@ COM|1|A batata-doce e a batata comum são da mesma família?|Não, são de famí
 COM|0|Que raiz se usa para fazer a tapioca?|Mandioca|Inhame|Gengibre|Nabo|A mandioca crua pode ser tóxica.
 COM|0|Que especiaria dá a cor amarela ao caril?|Curcuma|Paprica|Cominho|Cravinho|A curcuma é parente do gengibre.
 COM|1|De que planta vem o chocolate?|Cacaueiro|Cafeeiro|Palmeira|Amendoeira|Os frutos nascem no próprio tronco.
-COM|0|Que país inventou o chocolate de leite em tablete?|Suíça|Bélgica|França|México|Daniel Peter juntou leite condensado por volta de 1875.
+COM|0|Em que país Daniel Peter criou o seu famoso chocolate de leite?|Suíça|Bélgica|França|México|Daniel Peter juntou leite condensado por volta de 1875.
 COM|0|Que comida leva o nome de um conde inglês?|Sanduíche|Hambúrguer|Croquete|Panini|Conta-se que o conde de Sandwich queria comer sem largar as cartas.
 COM|1|Que prato italiano é conhecido por ter camadas de massa?|Lasanha|Risotto|Gnocchi|Carbonara|Em Itália há versões com massa verde.
 COM|0|Que prato japonês é peixe cru sem arroz?|Sashimi|Sushi|Tempura|Ramen|O sushi é definido pelo arroz temperado.
@@ -423,7 +413,6 @@ COM|1|Que fruto se usa para fazer a sidra?|Maçã|Pera|Uva|Ameixa|A sidra é mui
 COM|0|Que bebida chegou à Europa vinda da Etiópia e do Iémen?|Café|Chá|Cacau|Mate|Os primeiros cafés europeus surgiram no século XVII.
 COM|1|Qual é a bebida mais consumida no mundo, depois da água?|Chá|Café|Cerveja|Sumo|Todo o chá verde e preto vem da mesma planta.
 COM|0|O que torna o wasabi "verdadeiro" diferente da pasta comum?|Vem de um rizoma raro|É feito de pimento|É de algas|É um peixe moído|Muita pasta vendida é rábano com corante.
-GEO|1|Qual é a capital de França?|Paris|Lyon|Marselha|Nice|O lema de Paris significa "é agitada pelas ondas, mas não se afunda".
 GEO|1|Qual é a capital da Grécia?|Atenas|Salonica|Esparta|Patras|Atenas deve o nome à deusa Atena.
 GEO|0|Qual é a capital da Noruega?|Oslo|Bergen|Trondheim|Estocolmo|Entre 1624 e 1925, Oslo chamou-se Christiania ou Kristiania.
 GEO|0|Qual é a capital da Islândia?|Reiquiavique|Akureyri|Nuuk|Tórshavn|O nome significa "baía dos fumos", por causa do vapor das nascentes quentes.
@@ -436,7 +425,6 @@ GEO|1|Qual é a capital de Moçambique?|Maputo|Beira|Nampula|Pemba|Até 1976 cha
 GEO|1|Qual é a capital de Cabo Verde?|Praia|Mindelo|Espargos|Assomada|A Praia fica na ilha de Santiago; o Mindelo, em São Vicente.
 GEO|0|Qual é a capital de Timor-Leste?|Díli|Baucau|Same|Suai|Sobre Díli há uma grande estátua do Cristo Rei.
 GEO|1|Qual é a capital do Canadá?|Otava|Toronto|Montreal|Vancôver|A rainha Vitória escolheu Otava em 1857.
-GEO|1|Qual é a capital do Reino Unido?|Londres|Manchester|Edimburgo|Liverpool|O metro de Londres, de 1863, foi o primeiro do mundo.
 GEO|1|Qual é a capital da Irlanda?|Dublim|Cork|Belfast|Galway|O nome Dublim vem de "lagoa negra" em irlandês.
 GEO|0|Qual é a capital da Áustria?|Viena|Salzburgo|Innsbruck|Graz|O jardim zoológico de Schönbrunn, em Viena, abriu em 1752.
 GEO|0|Qual é a capital da Hungria?|Budapeste|Debrecen|Bucareste|Bratislava|Budapeste resultou da união de Buda, Óbuda e Peste em 1873.
@@ -447,7 +435,7 @@ GEO|1|Que país tem um círculo vermelho sobre fundo branco na bandeira?|Japão|
 GEO|1|Que país tem um cedro na bandeira?|Líbano|Chipre|Israel|Síria|O cedro do Líbano é referido muitas vezes na Bíblia.
 GEO|0|Que país tem um templo no centro da bandeira?|Camboja|Tailândia|Laos|Myanmar|O templo é Angkor Wat.
 GEO|1|Que país tem uma espingarda AK-47 na bandeira?|Moçambique|Angola|Somália|Uganda|A bandeira junta também uma enxada e um livro.
-GEO|0|Que país tem um dragão vermelho na bandeira, dentro do Reino Unido?|País de Gales|Escócia|Irlanda do Norte|Inglaterra|O País de Gales não aparece na bandeira do Reino Unido.
+GEO|0|Que país do Reino Unido tem um dragão vermelho na bandeira?|País de Gales|Escócia|Irlanda do Norte|Inglaterra|O País de Gales não aparece na bandeira do Reino Unido.
 GEO|1|Que país tem uma cruz branca sobre fundo vermelho e bandeira quadrada?|Suíça|Dinamarca|Áustria|Malta|Só a Suíça e o Vaticano têm bandeiras nacionais quadradas.
 GEO|0|Qual é considerada a bandeira nacional mais antiga ainda em uso?|A da Dinamarca|A de Portugal|A de França|A da Grécia|Chama-se Dannebrog e, segundo a lenda, caiu do céu em 1219.
 GEO|0|Que país tem um mapa do próprio território na bandeira?|Chipre|Malta|Islândia|Jamaica|O mapa é cor de cobre, metal que se associa ao nome da ilha.
@@ -455,15 +443,13 @@ GEO|0|Que país tem uma ave-do-paraíso na bandeira?|Papua-Nova Guiné|Fiji|Samo
 GEO|1|Qual é o oceano maior?|Pacífico|Atlântico|Índico|Ártico|O Pacífico é maior do que toda a terra firme junta.
 GEO|1|Qual é o oceano mais pequeno?|Ártico|Índico|Atlântico|Antártico|Grande parte está coberta de gelo no inverno.
 GEO|1|Em que continente fica o Egito, na sua maior parte?|África|Ásia|Europa|Oceânia|A península do Sinai já fica na Ásia.
-GEO|1|Qual é o continente mais frio?|Antártida|Europa|Ásia|América do Norte|Já se mediram lá menos de 89 graus negativos.
+GEO|1|Qual é o continente mais frio?|Antártida|Europa|Ásia|América do Norte|Já se mediram lá temperaturas abaixo de -89 °C.
 GEO|1|Qual é o maior continente?|Ásia|África|Europa|América do Sul|A Ásia tem mais de metade da população mundial.
 GEO|1|Em que continente não há nenhum país?|Antártida|Oceânia|Ásia|Europa|É gerida por um tratado internacional assinado em 1959.
 GEO|0|Que continente tem mais países?|África|Ásia|Europa|América do Sul|São 54 países reconhecidos pela ONU.
 GEO|1|Que linha imaginária divide a Terra em hemisfério norte e sul?|Equador|Meridiano de Greenwich|Trópico de Câncer|Círculo Polar|O equador mede cerca de 40 mil quilómetros.
 GEO|0|Que cidade inglesa dá nome ao meridiano zero?|Greenwich|Oxford|Cambridge|York|Greenwich é hoje um bairro de Londres.
 GEO|0|Que país é atravessado pelo trópico de Câncer e fica na América?|México|Canadá|Colômbia|Peru|O México marca o trópico com monumentos à beira da estrada.
-GEO|1|Em que país fica a Torre Eiffel?|França|Itália|Bélgica|Espanha|A torre cresce uns centímetros no verão, com o calor.
-GEO|1|Em que país fica a cidade de Nova Iorque?|Estados Unidos|Canadá|Inglaterra|México|Os holandeses chamaram-lhe Nova Amesterdão.
 GEO|1|Em que país fica a cidade de Sydney?|Austrália|Nova Zelândia|Canadá|África do Sul|A Ópera de Sydney abriu em 1973.
 GEO|1|Em que país fica o monte Fuji?|Japão|China|Coreia do Sul|Nepal|O Fuji é um vulcão e a última erupção foi no início do século XVIII.
 GEO|1|Em que país fica o Grand Canyon?|Estados Unidos|México|Canadá|Austrália|Foi escavado pelo rio Colorado.
@@ -478,8 +464,8 @@ GEO|0|Em que país fica a cidade de Cracóvia?|Polónia|Chéquia|Hungria|Eslová
 GEO|0|Em que país fica a cidade de Dubrovnik?|Croácia|Montenegro|Eslovénia|Grécia|As muralhas rodeiam a cidade velha, à beira do Adriático.
 GEO|0|Em que país fica a região da Transilvânia?|Roménia|Hungria|Bulgária|Sérvia|É a terra associada ao Drácula de Bram Stoker.
 GEO|0|Em que país fica a Lapónia onde está a "aldeia do Pai Natal" de Rovaniemi?|Finlândia|Suécia|Noruega|Islândia|Rovaniemi fica mesmo junto ao Círculo Polar Ártico.
-GEO|0|Em que país ficam as Cataratas de Iguaçu, além do Brasil?|Argentina|Paraguai|Uruguai|Peru|São centenas de quedas de água lado a lado.
-GEO|0|As Cataratas Vitória ficam entre a Zâmbia e que país?|Zimbabué|Botsuana|Namíbia|Malawi|O nome local significa "o fumo que troveja".
+GEO|0|Em que país ficam as Cataratas do Iguaçu, além do Brasil?|Argentina|Paraguai|Uruguai|Peru|São centenas de quedas de água lado a lado.
+GEO|0|As Cataratas Vitória ficam entre a Zâmbia e que país?|Zimbabué|Botsuana|Namíbia|Maláui|O nome local significa "o fumo que troveja".
 GEO|0|As Cataratas do Niágara ficam entre os Estados Unidos e que país?|Canadá|México|Gronelândia|Nenhum|Há turistas que se aproximam delas de barco.
 GEO|0|Em que país fica o Salto Ángel, a queda de água mais alta?|Venezuela|Brasil|Colômbia|Guiana|Tem quase um quilómetro de altura.
 GEO|1|Que rio atravessa Londres?|Tamisa|Sena|Reno|Mersey|Já houve feiras em cima do Tamisa gelado.
@@ -508,7 +494,7 @@ GEO|0|Que país da Europa tem a forma de um hexágono, segundo os seus habitante
 GEO|0|Que país é o maior do mundo sem saída para o mar?|Cazaquistão|Mongólia|Chade|Bolívia|Tem quase 30 vezes o tamanho de Portugal.
 GEO|0|Qual é o maior país de África?|Argélia|Sudão|Nigéria|Egito|A maior parte da Argélia é deserto.
 GEO|1|Que país é uma grande ilha ao largo de Moçambique?|Madagáscar|Seicheles|Comores|Maurícia|A maioria dos animais de lá não existe em mais lado nenhum.
-GEO|0|Que país é o menor do continente africano?|Seicheles|Gâmbia|Cabo Verde|Essuatíni|É um arquipélago do Índico.
+GEO|0|Qual é o país mais pequeno de África, contando as ilhas?|Seicheles|Gâmbia|Cabo Verde|Essuatíni|É um arquipélago do Índico.
 GEO|0|Que país africano é uma estreita faixa ao longo do rio que lhe dá nome?|Gâmbia|Níger|Congo|Senegal|Está quase todo rodeado pelo Senegal.
 GEO|0|Que país da Ásia é uma cidade, uma ilha principal e um Estado?|Singapura|Brunei|Barém|Catar|Tem ganhado terreno ao mar para crescer.
 GEO|0|Qual é o segundo país mais pequeno do mundo?|Mónaco|São Marinho|Nauru|Listenstaine|Cabe várias vezes dentro da cidade de Lisboa.
@@ -524,7 +510,7 @@ GEO|0|Que cidade europeia é famosa pelo relógio astronómico medieval?|Praga|V
 GEO|1|Que cidade é a capital do Egito?|Cairo|Alexandria|Luxor|Gizé|O Cairo é uma das maiores cidades de África.
 GEO|1|Em que país vivem os coalas em liberdade?|Austrália|Brasil|África do Sul|Índia|Os coalas dormem até cerca de 20 horas por dia.
 GEO|1|Em que país vive o panda-gigante em liberdade?|China|Japão|Índia|Tailândia|Alimenta-se quase só de bambu.
-GEO|1|Que país asiático tem mais de 100 vulcões ativos?|Indonésia|Japão|Índia|Vietname|Fica no chamado Anel de Fogo do Pacífico.
+GEO|1|Que país asiático, com milhares de ilhas, tem os vulcões Krakatoa e Tambora?|Indonésia|Filipinas|Japão|Malásia|Fica no chamado Anel de Fogo do Pacífico.
 GEO|0|Como se chama a zona de sismos e vulcões à volta do Pacífico?|Anel de Fogo|Cinto de Orion|Fossa Atlântica|Vale do Rifte|Ali ocorrem a maior parte dos sismos do planeta.
 GEO|0|Que ilha italiana tem um vulcão que entra em erupção quase sem parar?|Stromboli|Capri|Elba|Sardenha|Chamam-lhe o "farol do Mediterrâneo".
 GEO|0|Que vulcão ativo domina a ilha da Sicília?|Etna|Vesúvio|Teide|Fuji|É dos vulcões mais ativos do mundo.
@@ -540,7 +526,7 @@ GEO|0|Que país tem a maior parte da floresta amazónica?|Brasil|Peru|Colômbia|
 GEO|1|Que famosa ponte de Londres abre ao meio para deixar passar barcos?|Tower Bridge|London Bridge|Ponte do Milénio|Westminster|É muitas vezes confundida com a London Bridge.
 GEO|1|Que cidade dos EUA é famosa pela ponte Golden Gate?|São Francisco|Los Angeles|Chicago|Boston|A ponte é pintada num tom chamado "laranja internacional".
 GEO|0|Que cidade é a capital do cinema, com o letreiro de Hollywood?|Los Angeles|Las Vegas|Miami|Nova Iorque|O letreiro dizia "Hollywoodland" e anunciava um loteamento.
-GEO|1|Em que país se fala a língua com mais falantes nativos do mundo?|China|Índia|Estados Unidos|Espanha|É o chinês mandarim.
+GEO|1|Qual é a língua com mais falantes nativos no mundo?|Chinês mandarim|Inglês|Espanhol|Hindi|Contando quem a aprendeu como segunda língua, o inglês passa à frente.
 GEO|0|Que país europeu tem o neerlandês, o francês e o alemão como línguas oficiais?|Bélgica|Luxemburgo|Suíça|Países Baixos|A capital, Bruxelas, é oficialmente bilingue.
 GEO|0|Que país sul-americano tem o neerlandês como língua oficial?|Suriname|Guiana|Uruguai|Paraguai|É o menor país independente da América do Sul.
 GEO|0|Quantas línguas nacionais tem a Suíça?|Quatro|Duas|Três|Uma|São alemão, francês, italiano e romanche.
@@ -563,19 +549,19 @@ HIS|0|Que imperador romano quis fazer cônsul o seu cavalo, diz-se?|Calígula|Ne
 HIS|0|Que grande muralha os romanos construíram no norte de Inglaterra?|Muralha de Adriano|Muralha de Trajano|Muro de César|Muro de Nero|Tinha mais de 110 km.
 HIS|1|Como se chamavam as obras romanas que levavam água às cidades?|Aquedutos|Termas|Fóruns|Basílicas|O de Segóvia, em Espanha, ainda está de pé.
 HIS|1|Que língua falavam os antigos romanos?|Latim|Italiano|Grego|Etrusco|O português descende do latim.
-HIS|0|Como chamavam os romanos ao território onde hoje fica quase todo Portugal?|Lusitânia|Gália|Hispalis|Bética|Daí vem a palavra "luso".
+HIS|0|Como chamavam os romanos à província onde ficava grande parte do atual Portugal?|Lusitânia|Gália|Hispalis|Bética|Daí vem a palavra "luso".
 HIS|1|Que chefe lusitano resistiu aos romanos?|Viriato|Sertório|Vercingetórix|Átila|Foi morto à traição enquanto dormia.
 HIS|0|Que cidade portuguesa tem um famoso templo romano?|Évora|Braga|Beja|Santarém|É muitas vezes chamado templo de Diana, sem provas disso.
 HIS|0|Que cidade africana foi a grande rival de Roma?|Cartago|Alexandria|Tebas|Mênfis|Ficava perto da atual Tunes.
 HIS|0|Que rio atravessou Júlio César dizendo "a sorte está lançada"?|Rubicão|Tibre|Reno|Danúbio|"Atravessar o Rubicão" passou a ser um passo sem retorno.
 HIS|0|Que chefe dos Hunos era temido por Roma?|Átila|Alarico|Genserico|Aníbal|Morreu na noite de um dos seus casamentos.
-HIS|0|Que povo do século VIII entrou na Península Ibérica vindo de África?|Muçulmanos|Vikings|Hunos|Vândalos|Deixaram centenas de palavras no português.
+HIS|0|Quem entrou na Península Ibérica, vindo do Norte de África, no ano 711?|Muçulmanos|Vikings|Hunos|Vândalos|Deixaram centenas de palavras no português.
 HIS|0|Que palácio de Granada foi feito pelos reis muçulmanos?|Alhambra|Alcázar|Escorial|Mesquita|O nome significa "a vermelha".
 HIS|1|Como se chamavam os homens de armadura que combatiam a cavalo?|Cavaleiros|Gladiadores|Legionários|Samurais|Uma armadura completa pesava uns 20 a 30 quilos.
 HIS|1|Que parte de um castelo se erguia para impedir a entrada de inimigos?|Ponte levadiça|Ameia|Torre de menagem|Masmorra|Passava por cima do fosso.
 HIS|0|Quem coroou Carlos Magno imperador no ano 800?|O Papa|Um bispo de Paris|O próprio|O rei inglês|A coroação foi em Roma, no dia de Natal.
 HIS|0|Que documento inglês de 1215 limitou o poder do rei?|Magna Carta|Declaração de Direitos|Carta do Atlântico|Código Civil|Foi assinada pelo rei João Sem Terra.
-HIS|0|Quanto durou, aproximadamente, a Guerra dos Cem Anos?|116 anos|Exatamente 100|30 anos|63 anos|Durou de 1337 a 1453, com várias tréguas.
+HIS|0|Quanto durou, aproximadamente, a Guerra dos Cem Anos?|116 anos|Exatamente 100|30 anos|63 anos|O rei João Sem Terra aprovou-a com o seu selo: não a assinou.
 HIS|1|Que jovem francesa liderou tropas e foi queimada em 1431?|Joana d'Arc|Maria Antonieta|Leonor de Aquitânia|Santa Genoveva|Tinha cerca de 19 anos.
 HIS|0|Que viajante veneziano contou a sua ida à China no século XIII?|Marco Polo|Cristóvão Colombo|Américo Vespúcio|João Cabot|Ditou o livro enquanto estava preso em Génova.
 HIS|0|Que cidade caiu para os otomanos em 1453?|Constantinopla|Jerusalém|Atenas|Viena|Muitos marcam aí o fim da Idade Média.
@@ -609,7 +595,6 @@ HIS|0|Que cientista foi julgado por defender que a Terra se move?|Galileu|Copér
 HIS|0|Que cientista associamos à queda de uma maçã e à gravidade?|Newton|Einstein|Galileu|Arquimedes|Também dirigiu a Casa da Moeda inglesa.
 HIS|1|Quem escreveu a teoria da evolução em "A Origem das Espécies"?|Charles Darwin|Louis Pasteur|Gregor Mendel|Isaac Newton|O livro é de 1859.
 HIS|0|Que frade estudou a hereditariedade com ervilhas?|Mendel|Darwin|Pasteur|Lineu|O trabalho só foi valorizado depois de morrer.
-HIS|0|Quem deu nome ao método de aquecer o leite para matar micróbios?|Pasteur|Fleming|Jenner|Koch|Também criou uma vacina contra a raiva.
 HIS|0|Quem descobriu os raios X em 1895?|Röntgen|Marie Curie|Becquerel|Tesla|Uma das primeiras radiografias foi da mão da mulher.
 HIS|1|A quem se atribui a primeira lâmpada elétrica de sucesso comercial?|Thomas Edison|Nikola Tesla|Graham Bell|Isaac Newton|Outros, como Joseph Swan, também a desenvolveram.
 HIS|0|Quem inventou o fonógrafo, que gravava e tocava som?|Thomas Edison|Marconi|Bell|Berliner|A primeira gravação de Edison foi uma rima infantil.
@@ -645,7 +630,7 @@ HIS|0|Que líder britânico prometeu "sangue, trabalho, lágrimas e suor"?|Churc
 HIS|0|Que organização mundial foi criada em 1945?|ONU|NATO|União Europeia|OPEP|Começou com 51 países.
 HIS|0|Que ativista recusou ceder o lugar num autocarro em 1955?|Rosa Parks|Angela Davis|Harriet Tubman|Coretta King|O gesto deu origem a um boicote aos autocarros.
 HIS|1|Quem disse "I have a dream" num discurso de 1963?|Martin Luther King|Malcolm X|John Kennedy|Nelson Mandela|Falou perante cerca de 250 mil pessoas.
-HIS|0|Que paquistanesa foi a mais jovem a receber o Nobel da Paz?|Malala|Benazir Bhutto|Greta Thunberg|Shirin Ebadi|Tinha 17 anos.
+HIS|0|Quem foi a pessoa mais jovem de sempre a receber o Nobel da Paz?|Malala|Greta Thunberg|Madre Teresa|Nelson Mandela|A paquistanesa Malala tinha apenas 17 anos.
 HIS|0|Que religiosa ficou conhecida pelo trabalho com os pobres em Calcutá?|Madre Teresa|Irmã Lúcia|Santa Clara|Joana d'Arc|Recebeu o Nobel da Paz em 1979.
 HIS|0|Que enfermeira britânica ficou conhecida como a "dama da lâmpada"?|Florence Nightingale|Edith Cavell|Mary Seacole|Clara Barton|Usava gráficos para provar a importância da higiene.
 HIS|0|Que aviadora desapareceu sobre o Pacífico em 1937?|Amelia Earhart|Bessie Coleman|Amy Johnson|Harriet Quimby|Tentava dar a volta ao mundo de avião.
@@ -656,7 +641,6 @@ HIS|1|Que instrumento de orientação os chineses inventaram?|Bússola|Astroláb
 HIS|0|Que povo construiu Tenochtitlán, onde hoje é a Cidade do México?|Astecas|Incas|Maias|Olmecas|Foi erguida numa ilha de um lago.
 HIS|1|Como se chamavam os barcos à vela dos descobrimentos, rápidos e ágeis?|Caravelas|Galeras|Drakkars|Juncos|As velas triangulares permitiam navegar contra o vento.
 HIS|1|Que instrumento usavam os marinheiros para medir a altura dos astros?|Astrolábio|Microscópio|Termómetro|Barómetro|Os navegadores portugueses usaram uma versão simplificada para o mar.
-HIS|1|Onde viviam os primeiros seres humanos a pintar animais nas paredes?|Em grutas|Em castelos|Em pirâmides|Em iglus|Há pinturas com dezenas de milhares de anos.
 HIS|1|Que vale português é famoso pelas gravuras rupestres ao ar livre?|Vale do Côa|Vale do Ave|Vale do Vouga|Vale do Lima|A descoberta travou a construção de uma barragem.
 HIS|1|Como se chamavam as casas de gelo tradicionais dos povos do Ártico?|Iglus|Tendas|Palafitas|Cabanas|A neve é um bom isolante e guarda o calor.
 HIS|1|Como se chamava a guerra entre os EUA e a URSS sem combate direto?|Guerra Fria|Guerra dos Cem Anos|Guerra das Rosas|Guerra do Ópio|Durou até ao fim da União Soviética, em 1991.
@@ -675,11 +659,11 @@ NAT|1|Que animal constrói diques nos rios com ramos e lama?|Castor|Lontra|Toupe
 NAT|0|Porque são alaranjados os dentes da frente do castor?|O esmalte tem ferro|Comem cenouras|Têm algas|São de cobre|O ferro torna o esmalte mais resistente.
 NAT|1|Que animal tem o corpo coberto de espinhos e se enrola numa bola?|Ouriço-cacheiro|Toupeira|Arganaz|Musaranho|Os espinhos são pelos modificados e duros.
 NAT|1|Que animal escava túneis e quase não precisa de ver?|Toupeira|Esquilo|Doninha|Lebre|Tem patas da frente em forma de pá.
-NAT|0|Que roedor vive em colónias com rainha, como as abelhas?|Rato-toupeira-pelado|Castor|Chinchila|Porquinho-da-índia|Só a rainha tem crias e resiste muito bem à falta de oxigénio.
+NAT|0|Que roedor vive em colónias com rainha, como as abelhas?|Rato-toupeira-pelado|Castor|Chinchila|Porquinho-da-índia|Só a rainha tem crias, e estes roedores aguentam muito tempo com pouco oxigénio.
 NAT|1|Que animal usa o cheiro forte como defesa, esguichando um líquido?|Doninha-fedorenta|Guaxinim|Lontra|Arminho|O cheiro pode sentir-se a grande distância.
 NAT|1|Que animal tem uma "máscara" preta à volta dos olhos?|Guaxinim|Coala|Lobo|Veado|Tem patas muito sensíveis e manipula a comida com elas.
 NAT|1|Como se chamam os "cornos" dos veados, que caem e voltam a crescer?|Armações ou hastes|Presas|Espinhos|Barbas|Crescem de novo todos os anos e são de osso.
-NAT|0|Que parte de um animal é dos ossos que crescem mais depressa?|As hastes do veado|As presas do elefante|O fémur da girafa|A mandíbula do cavalo|Podem crescer cerca de 2 cm por dia.
+NAT|0|Que parte do corpo de um animal é um dos ossos que crescem mais depressa?|As hastes do veado|As presas do elefante|O fémur da girafa|A mandíbula do cavalo|Podem crescer cerca de 2 cm por dia.
 NAT|1|Que veado tem fêmeas que também usam hastes?|Rena|Corço|Gamo|Veado-vermelho|A rena é a única espécie de veado em que isso é regra.
 NAT|0|O que acontece aos olhos das renas no inverno ártico?|Mudam de dourado para azul|Ficam fechados|Crescem em dobro|Ficam vermelhos|A mudança ajuda a ver com pouca luz.
 NAT|1|Que animal vive no Ártico e muda para pelo branco no inverno?|Raposa-do-ártico|Lobo-ibérico|Javali|Lince-ibérico|No verão o pelo fica castanho ou acinzentado.
@@ -694,7 +678,7 @@ NAT|0|Que pinguins oferecem pedras ao par para fazer o ninho?|Pinguim-gentoo|Pin
 NAT|1|Que ave tem o bico com uma grande bolsa para apanhar peixe?|Pelicano|Cegonha|Garça|Flamingo|A bolsa escorre a água antes de o peixe ser engolido.
 NAT|1|Que ave faz grandes ninhos em chaminés e postes em Portugal?|Cegonha-branca|Gaivota|Coruja|Melro|O mesmo ninho pode ser usado durante muitos anos.
 NAT|0|Como comunicam as cegonhas, que quase não têm voz?|Batendo com o bico|Assobiando|Batendo as asas no chão|Mudando de cor|Chama-se a isso "gloterar".
-NAT|1|Que ave tem um bico comprido e colorido e vive em florestas tropicais?|Tucano|Arara|Calau|Papagaio-cinzento|O bico é leve e ajuda a libertar calor.
+NAT|1|Que ave tem um bico comprido e colorido e vive em florestas tropicais?|Tucano|Colibri|Arara|Papagaio-cinzento|O bico é leve e ajuda a libertar calor.
 NAT|1|Que ave é famosa por imitar a fala humana?|Papagaio|Pardal|Pombo|Cisne|O papagaio-cinzento-africano é dos melhores a imitar.
 NAT|0|Que ave usa paus como ferramentas e reconhece caras humanas?|Corvo|Galinha|Pardal|Andorinha|Os corvos da Nova Caledónia fabricam ganchos.
 NAT|1|Que ave bate no tronco das árvores com o bico?|Pica-pau|Gaio|Cuco|Chapim|A língua é tão comprida que se enrola à volta do crânio.
@@ -702,18 +686,18 @@ NAT|0|Que ave põe um dos maiores ovos em relação ao seu corpo?|Kiwi|Galinha|C
 NAT|1|Que ave consegue correr mais depressa em terra?|Avestruz|Galo|Perdiz|Ema|Chega a cerca de 70 km por hora.
 NAT|0|Que ave da Nova Zelândia é um papagaio que não voa?|Kakapo|Kea|Takahe|Weka|É noturno e um dos papagaios mais pesados do mundo.
 NAT|0|Que ave macho constrói um "jardim" de objetos para atrair a fêmea?|Ave-jardineira|Ave-do-paraíso|Pavão|Tecelão|Há espécies que preferem decorar com objetos azuis.
-NAT|0|Que ave espeta presas em espinhos para as guardar?|Picanço|Melro|Rola|Pintassilgo|Por isso é chamado "ave carniceira".
+NAT|0|Que ave espeta presas em espinhos para as guardar?|Picanço|Melro|Rola|Pintassilgo|Em inglês chamam-lhe "ave-carniceiro".
 NAT|1|Qual é a ave mais pequena do mundo?|Beija-flor-abelha|Carriça|Chapim|Pardal|Vive em Cuba e pesa cerca de 2 gramas.
 NAT|0|O que dá aos ovos de algumas aves a cor azul?|Um pigmento da bílis|Cobre da água|Fruta azul|Algas|O pigmento chama-se biliverdina.
 NAT|0|Que ave tem garras nas asas quando é cria e é chamada "ave fedorenta"?|Cigana (hoatzin)|Tucano|Avestruz|Abutre|Fermenta as folhas no papo, como uma vaca.
 NAT|1|Que ave de rapina se alimenta sobretudo de animais mortos?|Abutre|Falcão|Coruja|Milhafre-real|O estômago muito ácido destrói muitas bactérias.
-NAT|0|Que abutre come sobretudo ossos?|Quebra-ossos|Grifo|Abutre-do-egito|Condor|Deixa cair os ossos de grande altura para os partir.
+NAT|0|Que abutre come sobretudo ossos?|Abutre-barbudo|Grifo|Abutre-do-egito|Condor|Também lhe chamam quebra-ossos: deixa-os cair de grande altura para os partir.
 NAT|1|Que réptil leva a casa às costas e pode viver mais de 100 anos?|Tartaruga-gigante|Iguana|Camaleão|Jiboia|A carapaça está ligada à coluna e às costelas.
 NAT|0|O que define muitas vezes o sexo das crias de crocodilo?|A temperatura do ninho|A fase da Lua|A comida da mãe|A cor do ovo|O mesmo acontece em muitas tartarugas.
 NAT|1|Que animal tem a mordida mais forte medida em animais vivos?|Crocodilo-de-água-salgada|Tubarão-martelo|Leão|Gorila|A força para abrir a boca, pelo contrário, é fraca.
 NAT|0|Como deita fora o sal a iguana-marinha das Galápagos?|Espirra-o pelo nariz|Pela ponta da cauda|Pela pele|Pelas lágrimas azuis|É o único lagarto que procura alimento no mar.
 NAT|1|O que faz uma cobra com a língua bífida?|Cheira o ambiente|Ouve|Morde|Vê no escuro|Leva partículas a um órgão no céu da boca.
-NAT|0|Que cobra consegue "ver" o calor das presas?|Víbora de fosseta|Cobra-de-água|Jiboia-anã|Cobra-rateira|Tem fossetas sensíveis entre o olho e a narina.
+NAT|0|Que cobra consegue "ver" o calor das presas?|Víbora de fosseta|Cobra-de-água|Cobra-coral|Cobra-rateira|Tem fossetas sensíveis entre o olho e a narina.
 NAT|0|Que lagarto consegue correr sobre a água por uns segundos?|Basilisco|Osga|Iguana|Camaleão|Chamam-lhe "lagarto de Jesus Cristo".
 NAT|1|Que animal sobe paredes e vidros graças a pelos minúsculos nas patas?|Osga|Sapo|Salamandra|Tritão|Os pelos aderem por forças entre moléculas.
 NAT|0|Que rã congela no inverno e volta a viver na primavera?|Rã-da-floresta|Rã-verde|Rã-arborícola|Rã-touro|A glicose protege as células do gelo.
@@ -721,14 +705,14 @@ NAT|1|Que rãs coloridas têm veneno na pele?|Rãs-das-setas|Rãs-comuns|Sapos-p
 NAT|0|Em que anfíbio o macho carrega os ovos nas patas traseiras?|Sapo-parteiro|Rã-verde|Salamandra|Axolote|Vive também em Portugal.
 NAT|1|Que peixe se incha como um balão para se defender?|Peixe-balão|Peixe-gato|Truta|Linguado|Muitas espécies têm um veneno muito forte.
 NAT|1|Que peixe vive entre os tentáculos das anémonas?|Peixe-palhaço|Peixe-espada|Atum|Sardinha|Um muco protege-o das picadas.
-NAT|0|Nos peixes-palhaço, o que acontece se a fêmea desaparece?|O maior macho vira fêmea|Ficam azuis|Perdem as barbatanas|Passam a voar|O maior macho do grupo muda de sexo.
-NAT|1|Que peixe consegue dar choques elétricos fortes?|Poraquê (enguia-elétrica)|Bacalhau|Salmão|Carapau|Pode produzir mais de 600 volts.
+NAT|0|Nos peixes-palhaço, o que acontece se a fêmea desaparece?|O maior macho torna-se fêmea|Ficam azuis|Perdem as barbatanas|Passam a voar|É uma mudança de sexo sem volta atrás.
+NAT|1|Que peixe consegue dar choques elétricos fortes?|Enguia-elétrica|Bacalhau|Salmão|Carapau|Apesar do nome, não é uma verdadeira enguia, e pode passar dos 600 volts.
 NAT|1|Que peixe tem um "serrote" no focinho?|Peixe-serra|Peixe-lua|Peixe-voador|Peixe-agulha|Usa-o para detetar e atordoar presas.
 NAT|1|Que enorme peixe ósseo parece uma cabeça com barbatanas?|Peixe-lua|Atum|Cherne|Pargo|Uma fêmea pode pôr centenas de milhões de ovos.
 NAT|0|Que peixe cospe jatos de água para derrubar insetos?|Peixe-arqueiro|Peixe-gato|Piranha|Robalo|Corrige a distorção da luz ao passar da água para o ar.
 NAT|0|Que peixe consegue viver anos enterrado na lama seca?|Peixe-pulmonado|Salmão|Dourada|Enguia-elétrica|Respira ar e envolve-se num casulo de muco.
 NAT|0|Que peixe, dado como extinto há milhões de anos, foi achado em 1938?|Celacanto|Esturjão|Lampreia|Piranha|Foi pescado na África do Sul.
-NAT|1|De onde volta o salmão para se reproduzir?|Do mar ao rio onde nasceu|Do rio ao lago|Da praia à floresta|Do gelo ao mar|Orienta-se em parte pelo cheiro do rio.
+NAT|1|Para onde costuma voltar o salmão para se reproduzir?|Ao rio onde nasceu|A um lago qualquer|Ao fundo do oceano|Às praias tropicais|Orienta-se em parte pelo cheiro do rio.
 NAT|0|Onde se reproduzem, ao que se pensa, as enguias europeias?|No Mar dos Sargaços|No rio Tejo|No Mar Báltico|No Mar Vermelho|Fazem milhares de quilómetros até lá.
 NAT|1|Que peixe plano tem os dois olhos do mesmo lado do corpo?|Linguado|Truta|Sardinha|Cavala|Nasce simétrico e um olho migra enquanto cresce.
 NAT|1|Que animal marinho tem oito braços e passa por buracos minúsculos?|Polvo|Lula|Choco|Náutilo|Só o bico duro limita o tamanho do buraco.
@@ -752,11 +736,10 @@ NAT|1|Que borboleta faz migrações enormes entre o Canadá e o México?|Borbole
 NAT|1|Que insetos constroem montes de terra mais altos que uma pessoa?|Térmitas|Vespas|Besouros|Traças|Os montes têm ventilação natural.
 NAT|0|Que formigas cultivam fungos para comer?|Formigas-cortadeiras|Formigas-argentinas|Formigas-pretas|Formigas-de-fogo|Cortam folhas para alimentar o fungo.
 NAT|1|Que inseto passa anos como larva na água e depois voa depressa?|Libélula|Mosca|Formiga|Abelha|É dos caçadores com mais êxito na captura de presas.
-NAT|0|Que cigarras da América do Norte passam 17 anos debaixo da terra?|Cigarras periódicas|Grilos-toupeira|Cigarras-verdes|Gafanhotos|Depois saem aos milhões quase ao mesmo tempo.
+NAT|0|Quantos anos passam debaixo da terra algumas cigarras da América do Norte?|17 anos|2 anos|50 anos|100 anos|Depois saem aos milhões quase ao mesmo tempo.
 NAT|1|Como produz o grilo o seu canto?|Esfregando as asas|Com a boca|Batendo as patas|Pelo nariz|Só os machos cantam, na maioria das espécies.
-NAT|1|De que é feita a cera das colmeias?|É produzida pelas abelhas|Resina de pinheiro|Pólen seco|Lama|Sai de glândulas na barriga das obreiras.
-NAT|1|Quantas pernas tem uma aranha?|Oito|Seis|Dez|Doze|Por isso não é um inseto.
-NAT|0|Que aranhas costumam "voar" presas a fios de seda?|Aranhiços jovens|Tarântulas adultas|Viúvas-negras velhas|Opiliões|Chegam a atravessar grandes distâncias com o vento.
+NAT|1|De onde vem a cera das colmeias?|Do corpo das próprias abelhas|Da resina dos pinheiros|Do pólen seco|Da lama|Sai de glândulas na barriga das obreiras.
+NAT|0|Como conseguem muitas aranhas bebés viajar grandes distâncias?|A voar presas a fios de seda|A boiar em bolhas de ar|À boleia das formigas|Aos saltos de vários metros|O vento leva o fio e a aranha vai atrás.
 NAT|1|Quantas pernas tem, em regra, um bicho-de-conta?|14|6|8|100|É um crustáceo, parente dos caranguejos.
 NAT|0|Onde se descobriu o primeiro milípede com mais de mil patas?|Austrália|Brasil|Madagáscar|Islândia|Vive no subsolo; até aí nenhum chegava às mil patas.
 NAT|1|Os anéis no tronco de uma árvore servem para saber…|A idade|O peso|A altura|O tipo de solo|Anéis largos indicam bons anos de crescimento.
@@ -767,20 +750,19 @@ NAT|0|De que parte da árvore se obtém a canela?|Da casca|Da raiz|Da semente|Da
 NAT|1|Debaixo de que se formam os amendoins?|Da terra|Das folhas altas|Do tronco|Da água|São leguminosas, como o feijão.
 NAT|1|Que planta tem folhas que se fecham quando lhe tocas?|Sensitiva (mimosa pudica)|Urtiga|Hera|Feto|O movimento deve-se à perda rápida de água em células.
 NAT|1|Que planta tem pelos que picam e dão comichão?|Urtiga|Trevo|Malva|Alface|Os pelos partem-se e injetam um líquido irritante.
-NAT|0|Que flor cheira a carne podre e aquece a si própria?|Jarro-titã|Lótus|Camélia|Glicínia|Atrai moscas e escaravelhos que a polinizam.
+NAT|0|Que flor cheira a carne podre e consegue aquecer-se a si própria?|Jarro-titã|Lótus|Camélia|Glicínia|Atrai moscas e escaravelhos que a polinizam.
 NAT|0|Que planta do deserto da Namíbia tem só duas folhas toda a vida?|Welwitschia|Saguaro|Agave|Aloé|Pode viver mais de mil anos.
 NAT|1|Onde guarda o cato a água?|No caule|Nos espinhos|Nas flores|No fruto seco|Os espinhos são folhas modificadas.
-NAT|0|Que é, na verdade, um líquen?|Fungo e alga em parceria|Um musgo seco|Uma planta jovem|Um mineral vivo|Cresce até em rochas nuas.
+NAT|0|O que é, na verdade, um líquen?|Fungo e alga em parceria|Um musgo seco|Uma planta jovem|Um mineral vivo|Cresce até em rochas nuas.
 NAT|0|Que árvore forma nos EUA um bosque gigante que é um só organismo?|Choupo-tremedor|Pinheiro-manso|Carvalho|Eucalipto|O bosque chama-se Pando: os troncos partilham as raízes.
 NAT|1|Que árvore do montado alentejano é famosa pelas bolotas doces?|Azinheira|Plátano|Salgueiro|Cipreste|As bolotas alimentam o porco-preto.
 NAT|0|Que rocha flutua na água?|Pedra-pomes|Granito|Basalto|Mármore|Está cheia de bolhas de gás do vulcão.
 NAT|1|Que animal tem uma cara que parece estar sempre a sorrir e vive nas árvores?|Preguiça-de-garganta-castanha|Capivara|Anta|Tamanduá|A "máscara" escura nos olhos ajuda ao ar sorridente.
 NAT|1|Que animal come formigas com uma língua muito comprida e não tem dentes?|Papa-formigas-gigante|Capivara|Javali|Lontra|Pode comer milhares de formigas num só dia.
-NAT|1|Que animal da América do Sul e Central tem um focinho em pequena tromba?|Anta (tapir)|Capivara|Lama|Pecari|As crias nascem com riscas e pintas para se esconderem.
+NAT|1|Que animal da América do Sul e Central tem um focinho em pequena tromba?|Tapir|Capivara|Lama|Pecari|As crias nascem com riscas e pintas para se esconderem.
 NAT|1|Que animal dos Andes cospe quando está zangado?|Lama|Cabra|Veado|Porco|Cospe sobretudo para outros lamas.
-NAT|0|Que animal da Austrália tem a fama de mau feitio e uma mandíbula potente?|Diabo-da-tasmânia|Coala|Canguru|Vombate|Hoje só vive em liberdade sobretudo na Tasmânia.
+NAT|0|Que animal da Austrália tem a fama de mau feitio e uma mandíbula potente?|Diabo-da-tasmânia|Coala|Canguru|Vombate|Em liberdade, vive quase só na ilha da Tasmânia.
 NAT|1|Que animal se levanta nas patas de trás a vigiar em grupo?|Suricata|Coelho|Texugo|Toupeira|Enquanto uns comem, um fica de sentinela.
-NAT|0|Que tatu gigante tem uma garra enorme para escavar?|Tatu-canastra|Coala|Lontra|Raposa|A garra do meio pode ter perto de 20 cm.
 NAT|1|Que primata de cauda às riscas faz "guerras de cheiros"?|Lémure-de-cauda-anelada|Gorila|Orangotango|Babuíno|Esfrega a cauda em glândulas e agita-a para o rival.
 NAT|1|Que grande primata ruivo vive nas árvores de Bornéu e Samatra?|Orangotango|Gorila|Chimpanzé|Gibão|O nome quer dizer "pessoa da floresta" em malaio.
 NAT|0|Que ave constrói ninhos comunitários enormes em África, com muitos casais?|Tecelão-sociável|Cuco|Melro|Cisne|Alguns ninhos duram muitas décadas.
@@ -818,9 +800,7 @@ CIE|0|Como se chama a mudança de tom de uma sirene que passa?|Efeito Doppler|Ec
 CIE|1|A repetição de um som que bate numa parede chama-se…|Eco|Ruído|Vibração|Timbre|Os morcegos usam ecos para se orientar.
 CIE|0|Que unidade mede a intensidade do som?|Decibel|Hertz|Watt|Volt|A escala é logarítmica.
 CIE|0|Que unidade mede a frequência?|Hertz|Pascal|Joule|Ohm|Homenageia o físico Heinrich Hertz.
-CIE|1|A que temperatura a água ferve ao nível do mar?|100 °C|50 °C|90 °C|200 °C|No alto de uma montanha ferve a menos.
 CIE|0|A que temperatura a água é mais densa?|Cerca de 4 °C|0 °C|100 °C|-10 °C|Por isso os lagos congelam de cima para baixo.
-CIE|1|Como se chama a passagem de líquido a gás?|Evaporação|Condensação|Fusão|Solidificação|O suor arrefece o corpo ao evaporar.
 CIE|0|Como se chama a passagem direta de sólido a gás?|Sublimação|Fusão|Condensação|Decantação|O "gelo seco" faz isso.
 CIE|0|De que é feito o gelo seco?|Dióxido de carbono|Água pura|Azoto|Sal|Fica a cerca de -78 °C.
 CIE|0|Como se chama o quarto estado da matéria, presente no Sol?|Plasma|Gel|Cristal|Vapor|Os relâmpagos também são plasma.
@@ -838,16 +818,15 @@ CIE|0|Quem criou a primeira pilha elétrica, em 1800?|Alessandro Volta|Ampère|F
 CIE|1|Quem criou o processo de aquecer o leite para matar micróbios?|Louis Pasteur|Fleming|Jenner|Lister|Chama-se pasteurização.
 CIE|1|Quem descobriu o polónio e o rádio com Pierre Curie?|Marie Curie|Ada Lovelace|Lise Meitner|Rosalind Franklin|Foi a primeira pessoa a ganhar dois Nobel.
 CIE|0|Quem organizou a primeira tabela periódica de sucesso?|Mendeleiev|Lavoisier|Dalton|Bohr|Deixou espaços para elementos por descobrir.
-CIE|1|Qual é a fórmula química da água?|H2O|CO2|O2|NaCl|Duas partes de hidrogénio e uma de oxigénio.
 CIE|1|Que gás as plantas libertam na fotossíntese?|Oxigénio|Azoto|Hélio|Metano|Grande parte do oxigénio vem de algas e plâncton.
 CIE|0|Que elemento tem o símbolo K?|Potássio|Cálcio|Crómio|Criptónio|Vem de "kalium", em latim.
 CIE|0|Que elemento tem o símbolo Ag?|Prata|Ouro|Alumínio|Árgon|Vem de "argentum", em latim.
 CIE|0|Que elemento deu o nome ao país Argentina?|Prata|Ouro|Cobre|Estanho|Os exploradores esperavam encontrar muita prata.
 CIE|0|Que metal é o mais abundante na crosta terrestre?|Alumínio|Ferro|Cobre|Ouro|Já foi mais valioso do que o ouro.
 CIE|0|Que liga metálica é feita de cobre e estanho?|Bronze|Latão|Aço|Solda|O latão é cobre com zinco.
-CIE|1|De que é feito sobretudo o vidro comum?|Areia (sílica)|Sal|Argila|Calcário puro|Junta-se soda e cal para baixar a temperatura de fusão.
+CIE|1|De que é feito sobretudo o vidro comum?|Areia (sílica)|Sal|Argila|Calcário puro|Junta-se soda para a areia derreter a uma temperatura mais baixa.
 CIE|0|O que faz o fermento para a massa crescer?|Liberta dióxido de carbono|Liberta oxigénio|Congela a massa|Produz sal|O fermento de padeiro é um fungo.
-CIE|0|Porque choramos ao cortar cebola?|Liberta um gás irritante|Tem sal nos gomos|É picante ao toque|Liberta pó|A cebola fria e a faca afiada ajudam.
+CIE|0|Porque choramos ao cortar cebola?|Liberta um gás irritante|Tem sal nos gomos|É picante ao toque|Liberta pó|Arrefecer a cebola e usar uma faca afiada ajuda a chorar menos.
 CIE|1|Que substância dá o picante às malaguetas?|Capsaicina|Cafeína|Mentol|Clorofila|As aves não a sentem.
 CIE|0|Porque fica a maçã cortada castanha?|Reage com o oxigénio|Seca com o sol|Perde o açúcar|Ganha bolor logo|Sumo de limão atrasa a reação.
 CIE|1|Que vitamina a pele produz com o sol?|Vitamina D|Vitamina C|Vitamina K|Vitamina B12|Ajuda a absorver o cálcio.
@@ -862,11 +841,11 @@ CIE|1|Que órgãos fazem as trocas de oxigénio com o sangue?|Pulmões|Rins|Fíg
 CIE|0|Que músculo principal nos faz respirar?|Diafragma|Bíceps|Abdominal|Trapézio|Quando se contrai, os pulmões enchem-se.
 CIE|0|O que causa os soluços?|Contrações do diafragma|Ar nos ouvidos|O coração a saltar|O fígado cheio|O som vem do fecho súbito das cordas vocais.
 CIE|0|O que provoca a "pele de galinha"?|Músculos que erguem os pelos|Sangue a ferver|Nervos partidos|Gordura a mexer|É um resto de quando os antepassados tinham mais pelo.
-CIE|1|O que controla os batimentos e o corpo, dentro do crânio?|Cérebro|Pulmão|Fígado|Rim|Pesa cerca de 1,3 a 1,4 kg no adulto.
+CIE|1|Que órgão não sente dor, embora seja ele que sente as dores do resto do corpo?|Cérebro|Coração|Fígado|Pele|Por isso há operações ao cérebro feitas com o doente acordado.
 CIE|0|Que parte do cérebro coordena o equilíbrio e os movimentos?|Cerebelo|Hipófise|Córtex visual|Hipocampo|O nome significa "pequeno cérebro".
 CIE|0|Que parte do cérebro é essencial para formar memórias novas?|Hipocampo|Cerebelo|Tálamo|Bulbo|O nome vem da forma de cavalo-marinho.
 CIE|1|Onde fica o osso fémur?|Na coxa|No braço|Na cabeça|Nas costas|É o osso mais comprido do corpo.
-CIE|0|Qual é o único osso móvel do crânio?|Mandíbula|Frontal|Occipital|Parietal|É usada para mastigar e falar.
+CIE|0|Que osso do crânio se mexe quando mastigamos?|Mandíbula|Frontal|Occipital|Parietal|É usada para mastigar e falar.
 CIE|0|Quantos ossos tem, aproximadamente, um bebé ao nascer?|Cerca de 270 a 300|206|100|500|Vários vão-se fundindo com o crescimento.
 CIE|1|Como se chama o osso arredondado do joelho?|Rótula|Cotovelo|Clavícula|Omoplata|Os bebés têm-na em cartilagem.
 CIE|1|Onde ficam os ossos mais pequenos do corpo?|No ouvido|No nariz|No dedo mínimo|No pé|São o martelo, a bigorna e o estribo.
@@ -889,7 +868,7 @@ CIE|0|Que microrganismo é muito menor que uma bactéria e precisa de células?|
 CIE|0|Que ciência estuda os fungos?|Micologia|Botânica|Entomologia|Ictiologia|Os fungos são mais próximos dos animais do que das plantas.
 CIE|0|Que ciência estuda os insetos?|Entomologia|Ornitologia|Micologia|Geologia|Há cerca de um milhão de espécies de insetos descritas.
 CIE|1|Que cientista estuda as rochas e a Terra?|Geólogo|Astrónomo|Biólogo|Químico|Lê a história do planeta nas camadas.
-CIE|1|Como se chama a rocha derretida que sai de um vulcão?|Lava|Magma frio|Basalto líquido frio|Cinza|Debaixo da terra chama-se magma.
+CIE|1|Como se chama a rocha derretida que sai de um vulcão?|Lava|Cinza|Pedra-pomes|Enxofre|Enquanto está debaixo da terra chama-se magma.
 CIE|0|Que rochas se formam por acumulação de sedimentos?|Sedimentares|Magmáticas|Metamórficas|Vulcânicas|É nelas que se encontram a maioria dos fósseis.
 CIE|0|Como se chama o supercontinente de há cerca de 300 milhões de anos?|Pangeia|Atlântida|Lemúria|Eurásia|Partiu-se e deu origem aos continentes atuais.
 CIE|0|Quem propôs a deriva dos continentes?|Alfred Wegener|Darwin|Lyell|Hutton|Demorou décadas a ser aceite.
@@ -958,7 +937,7 @@ ART|0|Que escritor colombiano escreveu "Cem Anos de Solidão"?|Gabriel García M
 ART|0|Que escritor brasileiro escreveu "Capitães da Areia"?|Jorge Amado|Machado de Assis|Érico Veríssimo|Graciliano Ramos|O livro chegou a ser queimado em praça pública em 1937.
 ART|0|Que escritor imaginou os anões e hobbits de "O Senhor dos Anéis"?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|Terry Pratchett|Tolkien era professor e inventava línguas por gosto.
 ART|1|Como se chama o leão das "Crónicas de Nárnia"?|Aslan|Simba|Alex|Leo|Entra-se em Nárnia através de um guarda-roupa.
-ART|1|Que arte japonesa cultiva árvores em miniatura?|Bonsai|Ikebana|Origami|Sumô|Ikebana é outra arte japonesa: a dos arranjos de flores.
+ART|1|Que arte japonesa cultiva árvores em miniatura?|Bonsai|Ikebana|Origami|Sumo|Ikebana é outra arte japonesa: a dos arranjos de flores.
 ART|0|Que dança clássica usa sapatilhas de pontas?|Ballet|Flamenco|Valsa|Tango|Os termos do ballet continuam a ser em francês.
 ECR|1|Como se chama o cowboy de brinquedo de "Toy Story"?|Woody|Buzz|Andy|Rex|O dono escreve o nome "Andy" na sola da bota dele.
 ECR|1|Que ratinho quer ser cozinheiro em "Ratatui"?|Remy|Jerry|Fievel|Stuart|A história passa-se em Paris.
@@ -971,7 +950,6 @@ ECR|1|Como se chama o urso que canta em "O Livro da Selva"?|Balu|Baguera|Kaa|She
 ECR|1|Que animal é o Bambi?|Um veado|Um cavalo|Um coelho|Um cabrito|O amigo Tambor é um coelho.
 ECR|1|Em "Vaiana", que semideus se junta à heroína na viagem pelo mar?|Maui|Hércules|Tritão|Kristoff|Maui é uma figura das lendas da Polinésia.
 ECR|1|Como se chama o macaco de Aladdin?|Abu|Rajah|Iago|Timon|Iago é o papagaio de Jafar.
-ECR|1|Que calçado usa o gato espadachim que aparece em "Shrek 2"?|Botas|Sandálias|Pantufas|Tamancos|O olhar de gatinho meigo é a sua arma secreta.
 ECR|1|Que animal é Po, o herói que aprende artes marciais na DreamWorks?|Um panda|Um macaco|Um tigre|Um urso-pardo|O filme é "O Panda do Kung Fu".
 ECR|1|Que criaturas amarelas seguem o vilão Gru?|Mínimos|Gremlins|Ewoks|Smurfs|Falam uma língua inventada com palavras de várias línguas.
 ECR|1|De que cor são os Estrumpfes?|Azul|Verde|Amarelo|Cor-de-rosa|Foram criados pelo desenhador belga Peyo.
@@ -992,7 +970,7 @@ ECR|0|Que filme traz dinossauros de volta a partir de ADN?|Parque Jurássico|Kin
 ECR|0|Em que filme um homem vive num programa de televisão sem saber?|The Truman Show|Matrix|Big|A Máscara|Jim Carrey interpreta Truman.
 ECR|0|Como se chama o prémio de cinema em forma de estatueta dourada?|Óscar|Palma de Ouro|Leão de Ouro|Urso de Ouro|Cannes dá a Palma, Veneza o Leão e Berlim o Urso.
 ECR|0|Que festival francês entrega a Palma de Ouro?|Cannes|Veneza|Berlim|Deauville|A palmeira vem do brasão da cidade.
-ECR|1|Que som ruge no início dos filmes da MGM?|Um leão|Um tigre|Um elefante|Uma águia|Vários leões diferentes já fizeram esse papel.
+ECR|1|Que animal ruge no início dos filmes da MGM?|Um leão|Um tigre|Um elefante|Uma águia|Vários leões diferentes já fizeram esse papel.
 ECR|1|Que compositor, em criança, já dava concertos pela Europa com a irmã?|Mozart|Bach|Brahms|Wagner|A irmã, Nannerl, também era uma pianista brilhante.
 ECR|0|Quem compôs a "Tocata e Fuga em Ré menor" para órgão?|Bach|Handel|Haydn|Liszt|Bach teve vinte filhos, vários deles também músicos.
 ECR|0|Quem compôs o coro "Aleluia" de "O Messias"?|Handel|Bach|Vivaldi|Purcell|Handel compôs a obra toda em poucas semanas.
@@ -1003,10 +981,9 @@ ECR|0|Quem compôs a ópera "La Bohème"?|Puccini|Verdi|Rossini|Bizet|Puccini ta
 ECR|1|Que peça musical russa de Prokofiev apresenta os instrumentos numa história?|Pedro e o Lobo|O Quebra-Nozes|O Carnaval dos Animais|O Pássaro de Fogo|Cada personagem tem o seu instrumento: o pato é o oboé.
 ECR|1|Em que bailado há a Fada Açucarada?|O Quebra-Nozes|Coppélia|Giselle|A Bela Adormecida|Tchaikovsky usou a celesta, um instrumento então novo.
 ECR|1|Quem compôs "O Carnaval dos Animais"?|Saint-Saëns|Debussy|Ravel|Fauré|Não quis que a obra toda fosse publicada em vida, salvo "O Cisne".
-ECR|1|Quantas linhas tem uma pauta musical?|5|4|6|7|Juntam-se linhas suplementares para as notas mais agudas ou graves.
 ECR|1|Que instrumento de sopro tem uma vara que desliza?|Trombone|Trompete|Tuba|Clarinete|A vara muda o comprimento do tubo e, com ele, a nota.
 ECR|1|A que família de instrumentos pertence a flauta transversal, mesmo de metal?|Madeiras|Metais|Cordas|Percussão|O que conta é a forma de produzir o som, não o material.
-ECR|1|De que país é típica a gaita de foles de saia e kilt?|Escócia|Suíça|Noruega|Grécia|Também há gaiteiros em Portugal, em Trás-os-Montes.
+ECR|1|Em que país a gaita de foles se toca tradicionalmente de kilt?|Escócia|Suíça|Noruega|Grécia|Também há gaiteiros em Portugal, em Trás-os-Montes.
 ECR|0|De que país é o instrumento de cordas chamado sitar?|Índia|Japão|Turquia|China|Os Beatles usaram-no em algumas canções.
 ECR|1|Que pequeno instrumento de quatro cordas o Havai tornou famoso?|Ukulele|Banjo|Bandolim|Lira|Descende de instrumentos levados por emigrantes madeirenses.
 ECR|0|Como se canta o tradicional "cante" alentejano?|Só com vozes|Com tambores|Com violas|Com gaitas de foles|O cante alentejano é Património Imaterial da UNESCO desde 2014.
@@ -1037,12 +1014,11 @@ DES|1|Em que desporto se joga a cavalo, com tacos compridos?|Polo|Hipismo|Hóque
 DES|0|Que bola tem a forma oval?|A de râguebi|A de andebol|A de polo aquático|A de futsal|As primeiras eram feitas com bexigas de porco.
 DES|0|No râguebi, como se chama marcar ao apoiar a bola na área de meta?|Ensaio|Golo|Cesto|Transformação|Vale 5 pontos; a transformação acrescenta 2.
 DES|0|De que país é a equipa de râguebi "All Blacks"?|Nova Zelândia|Austrália|África do Sul|Fiji|Antes dos jogos fazem o haka, uma dança maori.
-DES|1|Que dança guerreira fazem os "All Blacks" antes dos jogos?|Haka|Hula|Samba|Sirtaki|Vem da cultura maori.
 DES|0|Em ténis, como se chama o empate a 40?|Deuce|Ace|Break|Match point|Depois é preciso ganhar dois pontos seguidos.
 DES|0|Em ténis, como se chama um serviço que o adversário nem toca?|Ás|Volley|Lob|Smash|Em inglês diz-se "ace".
 DES|0|Em que tipo de piso se joga Wimbledon?|Relva|Terra batida|Piso duro|Carpete|A relva é cortada a 8 milímetros.
 DES|0|De que cor é a terra batida de Roland Garros?|Cor de tijolo|Verde|Azul|Branca|A cor vem de tijolo moído na camada de cima.
-DES|0|De que cor tem de ser a roupa dos jogadores em Wimbledon?|Branca|Verde|Roxa|Azul|A regra é seguida à risca, até na roupa visível por baixo.
+DES|0|De que cor tem de ser a roupa dos jogadores em Wimbledon?|Branca|Verde|Roxa|Azul|Só em 2023 as jogadoras passaram a poder usar calções interiores escuros.
 DES|1|Em que desporto se usa uma mesa e raquetes pequenas?|Ténis de mesa|Badminton|Squash|Padel|Também se chama pingue-pongue, pelo som da bola.
 DES|0|Em que desporto se joga com paredes de vidro à volta e raquetes sem cordas?|Padel|Squash|Ténis|Badminton|Nasceu no México no final dos anos 60.
 DES|0|Em que desporto há um "green", um "tee" e um "bunker"?|Golfe|Críquete|Equitação|Tiro|Um percurso completo tem 18 buracos.
@@ -1061,14 +1037,13 @@ DES|0|Qual destas cores não aparece nos anéis olímpicos?|Roxo|Azul|Amarelo|Ve
 DES|0|Que lema olímpico começa por "Mais rápido, mais alto..."?|Mais forte|Mais longe|Mais justo|Mais belo|Em 2021 juntou-se a palavra "Juntos".
 DES|1|Em que desporto de inverno se salta e se rodopia sobre patins?|Patinagem artística|Curling|Biatlo|Luge|As lâminas têm "dentes" na ponta para os saltos.
 DES|0|Que ciclista português foi campeão do mundo de estrada em 2013?|Rui Costa|João Almeida|Joaquim Agostinho|José Azevedo|Venceu em Florença.
-DES|0|Que canoísta português fez dupla com Emanuel Silva na prata de Londres 2012?|Fernando Pimenta|João Ribeiro|José Carvalho|David Varela|A dupla era Fernando Pimenta e Emanuel Silva.
+DES|0|Que canoísta português fez dupla com Emanuel Silva na prata de Londres 2012?|Fernando Pimenta|João Ribeiro|José Carvalho|David Varela|Foi a única medalha portuguesa nesses Jogos.
 DES|0|Em que modalidade brilhou o português Nelson Évora?|Triplo salto|Salto à vara|Maratona|Lançamento do peso|Foi campeão olímpico em Pequim 2008.
 DES|0|Que treinador português é apelidado de "Special One"?|José Mourinho|Jorge Jesus|Carlos Queiroz|Fernando Santos|O próprio se apresentou assim em Londres, em 2004.
 DES|1|No bowling, quantos pinos se tentam derrubar?|10|9|12|8|A versão antiga, o "ninepins", usava nove.
 DES|0|Que jogo de pontaria usa um alvo redondo com números de 1 a 20?|Dardos|Tiro com arco|Petanca|Snooker|A ordem dos números castiga a falta de pontaria.
 DES|0|No snooker, quanto vale a bola preta?|7|5|10|1|As vermelhas valem um ponto cada.
 DES|1|No tiro com arco, de que cor é normalmente o centro do alvo?|Amarelo|Vermelho|Preto|Azul|O centro vale 10 pontos.
-COM|1|De que animal vem o fiambre tradicional?|Porco|Vaca|Carneiro|Coelho|O presunto é a perna curada; o fiambre é cozido.
 COM|1|Que alimento se obtém ao deixar o leite fermentar com bactérias?|Iogurte|Manteiga|Nata|Gelado|As bactérias transformam o açúcar do leite em ácido lático.
 COM|1|Qual destes é o queijo italiano usado muito na pizza?|Mozzarella|Brie|Cheddar|Gouda|Derrete bem e fica em fios.
 COM|1|Em que país nasceu a pizza moderna?|Itália|Estados Unidos|Grécia|Espanha|A arte dos pizzaiolos napolitanos é Património da UNESCO.
@@ -1086,11 +1061,10 @@ COM|1|Que fruto cortado em fatias tem a forma de uma estrela?|Carambola|Maracuj�
 COM|1|Que fruta tem muitos grãos vermelhos dentro de uma casca dura?|Romã|Ameixa|Diospiro|Pêssego|Em espanhol a romã chama-se "granada", como a cidade.
 COM|1|Que parte comemos num figo?|Muitas flores viradas para dentro|Uma única semente|Uma raiz|Um caule|O figo é uma espécie de "ramo de flores" fechado.
 COM|1|Qual destes é um legume de que comemos a flor por abrir?|Brócolos|Cenoura|Nabo|Alho-francês|A couve-flor também.
-COM|1|Que parte da planta comemos quando comemos uma cenoura?|A raiz|O fruto|O caule|A semente|A rama da cenoura também se pode comer.
 COM|1|De que parte da planta vem a batata que comemos?|Caule subterrâneo|Raiz|Fruto|Semente|Os "olhos" são gemas que podem rebentar.
 COM|0|Que escala mede o picante das malaguetas?|Scoville|Richter|Beaufort|Mohs|Foi criada por um farmacêutico americano em 1912.
 COM|0|O que se deve beber para aliviar o ardor de uma malagueta?|Leite|Água|Refrigerante com gás|Chá quente|A caseína do leite ajuda a arrastar a capsaicina.
-COM|0|Que especiaria levou Vasco da Gama até à Índia e se chamava "ouro negro"?|Pimenta|Açafrão|Noz-moscada|Gengibre|Há registos de rendas pagas em grãos de pimenta.
+COM|0|Que especiaria, chamada "ouro negro", atraiu os portugueses até à Índia?|Pimenta|Açafrão|Noz-moscada|Gengibre|Há registos de rendas pagas em grãos de pimenta.
 COM|1|Que parte da planta é o gengibre que usamos na cozinha?|Um caule subterrâneo|Uma flor|Um fruto|Uma folha|Chama-se rizoma.
 COM|0|De que fruto vêm a noz-moscada e o macis?|Do mesmo fruto|De duas palmeiras|De dois cereais|De duas raízes|O macis é a rede vermelha que envolve a noz-moscada.
 COM|1|Que erva aromática verde se usa muito na açorda alentejana?|Coentros|Manjericão|Alecrim|Cebolinho|Junta-se alho, azeite, pão e ovo.
@@ -1105,7 +1079,6 @@ COM|0|Os pastéis de Tentúgal são típicos de que distrito?|Coimbra|Faro|Braga
 COM|1|Que doce de Natal são fatias de pão passadas em leite e ovo?|Rabanadas|Filhós|Sonhos|Azevias|Também se chamam "fatias douradas".
 COM|1|Que bolo de Natal português tem frutas cristalizadas e forma de coroa?|Bolo-rei|Pão de ló|Folar|Bolo de arroz|A receita chegou de França no século XIX.
 COM|1|Que bolo da Páscoa tem muitas vezes um ovo inteiro por cima?|Folar|Bolo-rei|Serradura|Tigelada|Há folares doces e folares salgados, com carnes.
-COM|0|Que sumo de fruta azeda é a base da limonada?|Limão|Laranja doce|Toranja|Tangerina|A vitamina C ajudou a combater o escorbuto nos navios.
 COM|1|Que legume tem fama de dar força ao marinheiro Popeye?|Espinafre|Brócolos|Couve|Ervilhas|O espinafre tem ferro, mas o corpo absorve só uma parte.
 COM|1|Que cereal é a base da maioria das tortilhas mexicanas?|Milho|Trigo sarraceno|Arroz|Aveia|Os povos antigos coziam o milho com cal.
 COM|1|Que cereal se cultiva muitas vezes em campos alagados?|Arroz|Trigo|Centeio|Cevada|A água ajuda a travar as ervas daninhas.
@@ -1113,7 +1086,7 @@ COM|0|De que cereal se faz a broa de Avintes, além do centeio?|Milho|Cevada|Ave
 COM|1|De que árvore se tira o xarope que vai nas panquecas do Canadá?|Ácer|Carvalho|Plátano|Pinheiro|São precisos cerca de 40 litros de seiva para um de xarope.
 COM|0|Que bebida japonesa em pó verde se bate com uma vassourinha de bambu?|Matcha|Saké|Miso|Kombucha|É usada na cerimónia japonesa do chá.
 COM|0|Que pasta japonesa fermentada de soja dá sopa?|Miso|Wasabi|Tahini|Tempeh|Há miso claro e escuro, conforme a fermentação.
-COM|1|De que se faz o tahini, usado no húmus?|Sésamo|Amendoim|Grão|Girassol|"Abre-te, sésamo" também vem desta planta.
+COM|1|De que se faz o tahini, usado no húmus?|Sésamo|Amendoim|Grão|Girassol|O nome desta planta aparece no famoso "Abre-te, sésamo".
 COM|0|Que prato mexicano de abacate tem nome com origem na língua asteca?|Guacamole|Burrito|Quesadilla|Fajita|"Molli" significa molho.
 COM|0|De que país é o prato de peixe cru marinado em lima chamado "ceviche"?|Peru|Japão|Grécia|Noruega|O ácido da lima muda a textura do peixe como se o cozesse.
 COM|0|De que país é o goulash, um guisado com paprika?|Hungria|Áustria|Roménia|Polónia|Era comida de pastores.
@@ -1140,10 +1113,8 @@ ECR|0|Que cantora islandesa usou um vestido em forma de cisne nos Óscares?|Bjö
 DES|1|Em que desporto se usa um cavalo com arções e argolas?|Ginástica artística|Hipismo|Atletismo|Esgrima|O "cavalo" da ginástica é um aparelho, sem animal.
 DES|1|Em que desporto se desce um rio bravo num barco insuflável?|Rafting|Remo|Vela|Kitesurf|"Raft" significa jangada.
 DES|0|Em que desporto se diz "bombordo" e "estibordo" para os lados do barco?|Vela|Natação|Polo aquático|Surf|Bombordo é a esquerda de quem olha para a proa.
-DES|1|Em que desporto se usa um arco e flechas?|Tiro com arco|Esgrima|Dardos|Lançamento do dardo|Na Coreia do Sul é uma grande especialidade.
-DES|0|De que país vem o desporto chamado "pelota basca"?|Espanha e França|Itália e Suíça|Grécia e Turquia|Peru e Chile|A bola pode passar dos 200 km/h.
+DES|0|De que dois países vem o desporto chamado "pelota basca"?|Espanha e França|Itália e Suíça|Grécia e Turquia|Peru e Chile|A bola pode passar dos 200 km/h.
 DES|1|No andebol, quem é o único que pode tocar a bola com os pés na área?|O guarda-redes|O pivô|O lateral|O ponta|A área do guarda-redes está reservada só a ele.
-DES|1|Em que desporto se pode tocar a bola com a mão só o guarda-redes, na área?|Futebol|Basquetebol|Voleibol|Râguebi|É daí o nome em inglês "football": bola no pé.
 DES|0|Que nome têm as corridas de resistência a pé por montanhas e trilhos?|Trail|Sprint|Corta-mato de pista|Marcha|Na Madeira realiza-se uma prova famosa que atravessa a ilha.
 DES|0|Em que disciplina os atletas têm de ter sempre um pé no chão?|Marcha atlética|Corta-mato|Estafeta|Barreiras|Há juízes a vigiar o estilo ao longo do percurso.
 `;
