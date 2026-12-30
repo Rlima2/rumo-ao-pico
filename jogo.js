@@ -38,8 +38,11 @@ function tirar(lista, historico, { publico = 'geral', tema = null } = {}) {
   let c = publico === 'criancas' ? lista.filter(x => x.k) : lista;
   const t = c.filter(x => x.tema === tema);
   if (t.length) c = t;
-  const idade = x => historico.indexOf(chave(x));
-  const it = baralhar(c).sort((a, b) => idade(a) - idade(b))[0];
+  // uma só passagem: ordenar o banco inteiro a cada pergunta bloqueava o ecrã principal
+  const idade = new Map(historico.map((k, i) => [k, i]));
+  const livres = c.filter(x => !idade.has(chave(x)));
+  const it = livres.length ? livres[Math.floor(Math.random() * livres.length)]
+    : c.reduce((a, x) => (idade.get(chave(x)) < idade.get(chave(a)) ? x : a));
   const i = historico.indexOf(chave(it));
   if (i >= 0) historico.splice(i, 1);
   historico.push(chave(it));

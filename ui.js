@@ -195,7 +195,7 @@ function criarSala(modo, perfil, tentativa = 0) {
     let meu = {};
     // no modo mesa, este aparelho também é um jogador, sem passar pela rede
     const local = modo === 'mesa' && { send: m => { meu = m; } };
-    motor = criarMotor({ code, modo, ecra: s => desenhar(s, modo, meu) }, guarda.ler('pico_historico', []), h => guarda.por('pico_historico', h.slice(-3000)));
+    motor = criarMotor({ code, modo, ecra: s => desenhar(s, modo, meu) }, guarda.ler('pico_historico', []), h => guarda.por('pico_historico', h.slice(-15000)));
     if (local) {
       enviarAcao = (seq, v) => motor.receber(local, { t: 'acao', seq, v });
       motor.receber(local, { t: 'entrar', ...perfil });
