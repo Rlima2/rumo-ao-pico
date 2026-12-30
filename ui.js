@@ -4,7 +4,7 @@ const guarda = {
   ler(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   por(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* sem armazenamento */ } }
 };
-let motor = null, enviarAcao = null, relogios = [], chaveVista = '', faseVista = '';
+let motor = null, enviarAcao = null, relogios = [], chaveVista = '', faseVista = '', seqVista = 0;
 const limpar = () => { relogios.forEach(clearTimeout); relogios = []; };
 const mostrar = (...f) => { limpar(); chaveVista = ''; app.replaceChildren(...f.flat(Infinity).filter(Boolean)); };
 const botao = (texto, onclick, extra = {}) => el('button', { onclick, ...extra }, texto);
@@ -13,14 +13,32 @@ const botao = (texto, onclick, extra = {}) => el('button', { onclick, ...extra }
 // vista: 'tv' (só mostra), 'comando' (só joga), 'mesa' (mostra e joga)
 function desenhar(s, vista, meu = {}) {
   const eu = s.jogadores.find(j => j.pid === meu.eu);
-  const chave = [s.seq, meu.cortar?.length, eu?.feito, s.fase === 'sala' ? JSON.stringify([s.publico, s.duracao, s.jogadores.length]) : ''].join();
+  const chave = [s.fase, s.seq, meu.cortar?.length, eu?.feito].join();
   document.body.dataset.cenario = s.fase === 'sala' ? 'sala' : PARAGENS[s.paragem]?.[1] || 'pico';
   if (s.fase !== faseVista) { som(s, vista, eu); faseVista = s.fase; }
-  if (chave === chaveVista) return app.querySelector('.plantel')?.replaceWith(plantel(s, meu));
+  if (chave === chaveVista) return s.fase === 'sala' ? atualizarSala(s) : app.querySelector('.plantel')?.replaceWith(plantel(s, meu));
   limpar(); chaveVista = chave;
-  const corpo = el('section', { className: 'palco ' + vista }, CENAS[s.fase](s, vista, meu, eu));
+  // a entrada só se anima num ecrã novo, não quando se responde ou se usa uma ajuda
+  const corpo = el('section', { className: 'palco ' + vista + (s.seq !== seqVista ? ' entra' : '') }, CENAS[s.fase](s, vista, meu, eu));
+  seqVista = s.seq;
   const tempo = ['pergunta', 'tema', 'sabotagem', 'aposta'].includes(s.fase) && el('div', { className: 'tempo ' + (s.ronda === 'vf' ? 'mare' : '') }, el('i', { style: `animation-duration:${s.dur}ms;animation-delay:${s.resto - s.dur}ms` }));
   app.replaceChildren(...[topo(s, eu), tempo, corpo, plantel(s, meu), meu.efeito && s.fase === 'pergunta' && !eu?.feito ? sabotado(meu.efeito) : null].filter(Boolean));
+}
+
+// na sala só muda o que mudou, para não recomeçar animações nem redesenhar o QR
+function atualizarSala(s) {
+  app.querySelectorAll('[data-campo]').forEach(b => b.classList.toggle('sel', s[b.dataset.campo] === b.dataset.id));
+  const lobby = app.querySelector('.lobby'), pids = s.jogadores.map(j => String(j.pid));
+  [...lobby.children].forEach(f => pids.includes(f.dataset.pid) || f.remove());
+  const la = [...lobby.children].map(f => f.dataset.pid);
+  lobby.append(...s.jogadores.filter(j => !la.includes(String(j.pid))).map(fichaSala));
+  const comecar = app.querySelector('.grande');
+  if (comecar) comecar.disabled = !s.jogadores.length;
+}
+function fichaSala(j) {
+  const f = el('div', { className: 'ficha salta' }, monstro(j.monstro, j.acess), el('span', {}, j.nome));
+  f.dataset.pid = j.pid;
+  return f;
 }
 
 function som(s, vista, eu) {
@@ -56,15 +74,18 @@ const espera = texto => el('p', { className: 'espera' }, texto);
 const CENAS = {
   sala(s, vista, meu) {
     const link = location.href.split('?')[0] + '?sala=' + s.code;
-    const opcoes = (campo, lista) => el('div', { className: 'seg' }, Object.entries(lista).map(([id, n]) =>
-      botao(n, () => motor.opcao(campo, id), { className: s[campo] === id ? 'sel' : '', disabled: !motor })));
+    const opcoes = (campo, lista) => el('div', { className: 'seg' }, Object.entries(lista).map(([id, n]) => {
+      const b = botao(n, () => motor.opcao(campo, id), { className: s[campo] === id ? 'sel' : '', disabled: !motor });
+      Object.assign(b.dataset, { campo, id });
+      return b;
+    }));
     let qr = null;
     if (motor && typeof qrcode !== 'undefined') { const q = qrcode(0, 'M'); q.addData(link); q.make(); qr = el('img', { className: 'qr', src: q.createDataURL(5, 8), alt: 'Código QR para entrar na sala' }); }
     return [el('h1', { className: 'logo' }, 'Rumo ao Pico'),
       motor ? el('div', { className: 'convite' }, qr, el('div', {}, el('p', {}, 'Lê o QR, abre o link ou escreve o código'), el('div', { className: 'codigo' }, s.code),
         botao('Copiar link', e => navigator.clipboard?.writeText(link).then(() => { e.target.textContent = 'Copiado!'; }), { className: 'pequeno' }))) : espera('Estás dentro! À espera que o jogo comece…'),
       el('div', { className: 'plantel' }),
-      el('div', { className: 'lobby' }, s.jogadores.map(j => el('div', { className: 'ficha salta' }, monstro(j.monstro, j.acess), el('span', {}, j.nome)))),
+      el('div', { className: 'lobby' }, s.jogadores.map(fichaSala)),
       el('h2', {}, 'Público'), opcoes('publico', PUBLICOS), el('h2', {}, 'Duração'), opcoes('duracao', Object.fromEntries(Object.entries(DURACOES).map(([k, v]) => [k, v[0]]))),
       motor && botao('▶ Começar', () => motor.jogar(), { className: 'grande', disabled: !s.jogadores.length })];
   },
