@@ -26,7 +26,7 @@ GEO|1|A Austrália é mais larga do que o diâmetro da Lua.|V|Cerca de 4000 km c
 GEO|1|A Rússia é maior do que Plutão em área de superfície.|F|Já se disse que sim, mas Plutão tem cerca de 17,7 milhões de km², contra 17,1 da Rússia.
 ECR|0|Darth Vader diz "Luke, eu sou o teu pai".|F|A frase é "Não, eu sou o teu pai".
 ART|0|Picasso é o autor de "Guernica".|V|Pintou-o em poucas semanas, em 1937.
-DES|1|No futebol, o guarda-redes pode marcar golo.|V|Há guarda-redes com mais de 100 golos na carreira.
+DES|1|No futebol, o guarda-redes pode marcar golo.|V|O brasileiro Rogério Ceni marcou mais de 100 golos na carreira.
 COM|1|O chocolate é tóxico para os cães.|V|A teobromina é processada muito lentamente.
 COM|1|O sushi significa "peixe cru".|F|Refere-se ao arroz temperado com vinagre.
 GEO|1|Roma é a única capital do mundo que tem um país inteiro lá dentro.|V|É o caso do Vaticano, um país do tamanho de um bairro.
@@ -197,12 +197,12 @@ GEO|0|A cidade mais povoada do mundo dentro dos seus limites administrativos é 
 GEO|1|Na Noruega há sítios onde o Sol não se põe durante semanas no verão.|V|É o chamado sol da meia-noite, acima do Círculo Polar Ártico.
 GEO|1|Há um país onde se conduz pela esquerda num lado da fronteira e pela direita no outro.|V|Acontece, por exemplo, entre a Tailândia e o Laos, com cruzamentos para trocar de lado.
 GEO|0|O Lago Baikal guarda cerca de um quinto da água doce líquida à superfície da Terra.|V|É o lago mais fundo do mundo, com mais de 1600 metros.
-GEO|0|A Austrália não tem nenhum vulcão ativo.|F|Há vulcões ativos no seu território, na ilha Heard.
+GEO|0|A Austrália, contando os seus territórios, não tem nenhum vulcão ativo.|F|Há um na ilha Heard, um território australiano perto da Antártida.
 GEO|0|Reno, no estado do Nevada, fica mais a oeste do que Los Angeles.|V|A costa da Califórnia inclina-se muito para leste à medida que desce.
 CIE|0|Uma colher de chá de matéria de uma estrela de neutrões pesaria tanto como um carro.|F|Pesaria milhares de milhões de toneladas.
 CIE|0|O vidro é feito sobretudo a partir de areia.|V|A sílica da areia funde a temperaturas muito altas.
 CIE|0|Há mais formas de baralhar um baralho de cartas do que átomos na Terra.|V|São cerca de 8 seguido de 67 algarismos.
-CIE|1|O fogo precisa de oxigénio ou de outro gás que o substitua para arder.|V|Por isso uma tampa apaga uma frigideira em chamas.
+CIE|1|Sem oxigénio nem outro gás que o substitua, um incêndio comum apaga-se.|V|Por isso uma tampa apaga uma frigideira em chamas.
 CIE|0|Uma nuvem de tempo bom pode pesar centenas de toneladas.|V|São gotículas minúsculas espalhadas por um volume enorme.
 CIE|1|Os astronautas flutuam na estação espacial porque lá não há gravidade.|F|A gravidade é quase 90% da nossa; estão é em queda livre permanente.
 CIE|0|O Sol perde milhões de toneladas de massa a cada segundo.|V|Transforma-a em energia, cerca de quatro milhões de toneladas por segundo.
@@ -253,7 +253,7 @@ ART|0|A Capela dos Ossos fica em Coimbra.|F|É em Évora, junto à igreja de Sã
 ECR|0|Os fantasmas do Pac-Man comportam-se todos exatamente da mesma maneira.|F|Cada um tem a sua estratégia de perseguição.
 ECR|0|O rugido atual do leão no genérico da MGM inclui sons de tigre.|V|Nos anos 80 o som foi refeito com tigres, considerados mais ameaçadores.
 ECR|0|O primeiro filme de "Toy Story" foi a primeira longa-metragem feita toda em computador.|V|Estreou em 1995.
-ECR|1|A voz original do Burro, em "Shrek", é de Eddie Murphy.|V|Muitas das suas falas foram improvisadas.
+ECR|1|A voz original do Burro, em "Shrek", é de Eddie Murphy.|V|O Burro tornou-se uma das personagens mais populares do filme.
 ECR|0|A série "Os Simpsons" começou em episódios curtinhos dentro de outro programa.|V|Era o "The Tracey Ullman Show", em 1987.
 ECR|0|O Mickey Mouse ia chamar-se Mortimer.|V|Conta-se que a mulher de Walt Disney preferiu Mickey.
 ECR|0|Nintendo significa "grande bigode" em japonês.|F|Costuma ser traduzido por algo como deixar a sorte ao céu.
@@ -310,7 +310,6 @@ CIE|0|O revestimento do estômago é o mesmo durante toda a vida.|F|Renova-se de
 CIE|1|É impossível fazer cócegas a si próprio com o mesmo efeito que outra pessoa.|V|O cérebro antecipa o movimento.
 CIE|1|O arco-íris visto de um avião pode ser um círculo completo.|V|No chão, o horizonte esconde a parte de baixo.
 CIE|0|Os ímanes colam-se ao frigorífico porque a porta é de alumínio.|F|O alumínio não atrai ímanes; a porta costuma ser de aço.
-CIE|0|Os planetas do Sistema Solar caberiam todos entre a Terra e a Lua.|V|À distância média, cabem à justa.
 CIE|1|O lado oculto da Lua está sempre às escuras.|F|Também recebe luz do Sol; só não o vemos da Terra.
 CIE|0|Em Marte, o pôr do sol é verde.|F|É azulado, por causa da poeira fina.
 CIE|0|Saturno é tão pouco denso que, em média, flutuaria em água.|V|Só faltava uma banheira gigantesca.
@@ -365,7 +364,7 @@ ART|0|O ukulele do Havai deu origem ao cavaquinho português.|F|Foi ao contrári
 ART|1|Os pintores das grutas pré-históricas faziam contornos soprando tinta à volta da mão.|V|Há mãos destas em vários continentes.
 ART|0|Há um livro inteiro escrito sem a letra e, a mais comum em francês.|V|Georges Perec escreveu assim La Disparition.
 ART|1|A Sagrada Família foi concluída pelo próprio Gaudí.|F|Gaudí morreu em 1926, com a obra ainda muito no início.
-ART|0|A música "Bolero" de Ravel repete a mesma melodia vezes sem conta.|V|O que muda são os instrumentos e o volume.
+ART|0|A música "Bolero" de Ravel repete as mesmas melodias vezes sem conta.|V|O que muda são os instrumentos e o volume.
 ART|0|O quadro "A Ronda da Noite", de Rembrandt, mostra afinal uma cena noturna.|F|O verniz escurecido é que deu a ideia de noite.
 ART|1|Um arco de violino usa pelos de cavalo.|V|São esticados e esfregados com resina.
 ART|0|A Bela Adormecida foi inventada pela Disney.|F|Já existia em contos muito mais antigos.
@@ -373,14 +372,14 @@ ART|1|As pequenas peças de um mosaico chamam-se tesselas.|V|Podem ser de pedra,
 ECR|1|Em "Toy Story", o cão da casa do vizinho Sid chama-se Scud.|V|É o terror dos brinquedos.
 ECR|0|As vozes dos Minions misturam palavras de várias línguas.|V|Há restos de francês, espanhol e outras.
 ECR|1|Em "À Procura de Nemo", o pai do Nemo chama-se Marlin.|V|É um peixe-palhaço muito protetor.
-ECR|0|O primeiro filme sonoro foi a cores.|F|O Cantor de Jazz, de 1927, era a preto e branco.
+ECR|0|O Cantor de Jazz, o filme famoso por estrear as falas no cinema, era a cores.|F|Estreou em 1927, a preto e branco.
 ECR|1|O Homer Simpson trabalha numa central nuclear.|V|É inspetor de segurança no setor 7G.
 ECR|0|Os sons dos dinossauros de "Parque Jurássico" foram gravados de fósseis.|F|Misturaram sons de animais atuais, como tartarugas e cavalos.
 ECR|0|O videojogo Pac-Man chegou a chamar-se Puck Man.|V|Mudou para evitar vandalismo nas máquinas.
 ECR|1|O Mario apareceu pela primeira vez num jogo do Donkey Kong.|V|Na altura chamavam-lhe Jumpman.
 ECR|1|Em "Ratatui", o rato chama-se Remy.|V|Sonha ser cozinheiro em Paris.
-ECR|0|A série portuguesa "Rua Sésamo" tinha um boneco chamado Poupas.|V|Era uma grande ave cor de laranja.
-ECR|0|Os Smurfs chamam-se Estrumpfes em Portugal e nasceram na Bélgica.|V|Foram criados pelo desenhador Peyo.
+ECR|0|A série portuguesa "Rua Sésamo" tinha um boneco chamado Poupas.|V|Era uma grande ave, parente do Big Bird americano.
+ECR|0|Os Smurfs, também conhecidos em Portugal por Estrumpfes, nasceram na Bélgica.|V|Foram criados pelo desenhador Peyo.
 ECR|1|O Tintin tem um cão chamado Milu.|V|É um fox terrier branco.
 ECR|0|O Astérix vive numa aldeia romana.|F|Vive numa aldeia gaulesa que resiste aos romanos.
 ECR|0|A primeira consola PlayStation foi lançada pela Nintendo.|F|Foi a Sony, depois de uma parceria falhada com a Nintendo.
