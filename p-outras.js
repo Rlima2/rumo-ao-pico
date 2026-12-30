@@ -286,6 +286,156 @@ COM|0|O marshmallow tinha originalmente sumo de uma planta chamada malvaísco.|V
 COM|1|Os figos têm as flores escondidas lá dentro.|V|O figo é, na prática, um conjunto de flores viradas para dentro.
 COM|0|Comer muitas cenouras nunca muda a cor da pele.|F|Em excesso podem deixá-la alaranjada.
 COM|0|A pimenta-preta e a pimenta-branca vêm de plantas diferentes.|F|São o mesmo fruto, preparado de maneiras diferentes.
+GEO|1|O Mónaco é maior do que o Central Park, em Nova Iorque.|F|O Mónaco tem cerca de 2 km² e o parque cerca de 3,4 km².
+GEO|1|O Japão tem máquinas de venda automática que oferecem sopa e bebidas quentes em latas.|V|No inverno há latas de sopa de milho quente à venda na rua.
+GEO|0|O estado norte-americano do Maine é o que fica mais perto de África.|V|A ponta de Quoddy Head está mais perto de Marrocos do que a Florida.
+GEO|1|Há uma cidade na Austrália onde muita gente vive em casas escavadas debaixo do chão.|V|Em Coober Pedy foge-se assim ao calor abrasador.
+GEO|0|A Antártida pertence à Argentina.|F|É gerida por um tratado internacional e nenhum país a governa por inteiro.
+GEO|1|A Indonésia tem menos de mil ilhas.|F|São mais de 17 mil.
+GEO|0|O deserto de Atacama fica em África.|F|Fica no Chile e tem zonas onde quase nunca chove.
+GEO|1|A Islândia tem muitíssimos mosquitos.|F|É um dos poucos lugares habitados praticamente sem mosquitos.
+GEO|0|O Canadá e a Dinamarca chegaram a ter uma disputa por uma ilhota em que se deixavam garrafas de bebida.|V|Na ilha Hans trocavam uísque canadiano por aguardente dinamarquesa; o acordo chegou em 2022.
+GEO|1|A cidade de La Paz tem teleféricos como transporte público do dia a dia.|V|A rede liga La Paz a El Alto, muito mais acima.
+GEO|0|O canal do Panamá liga o oceano Atlântico ao oceano Índico.|F|Liga o Atlântico ao Pacífico.
+GEO|0|No canal do Panamá, o lado do Pacífico fica mais a leste do que o lado do Atlântico.|V|O país faz uma curva em S.
+GEO|1|O monte Fuji é um vulcão.|V|A última grande erupção foi em 1707.
+GEO|1|O ponto mais alto de Portugal fica na serra da Estrela.|F|É a montanha do Pico, nos Açores.
+GEO|0|A Finlândia é conhecida por ter muito poucos lagos.|F|Tem mais de 180 mil.
+GEO|0|Em Espanha há uma vila portuguesa rodeada por todos os lados.|F|É ao contrário: Llívia é uma vila espanhola rodeada por França.
+GEO|1|O Butão é famoso por medir a Felicidade Nacional Bruta.|V|O governo usa-a ao lado dos indicadores económicos.
+GEO|0|A Mongólia tem praias no oceano.|F|Não tem qualquer saída para o mar.
+GEO|1|Na Venezuela há um local onde há relâmpagos em muitíssimas noites do ano.|V|Acontece sobre o lago de Maracaibo.
+CIE|1|A água quente e a água fria fazem exatamente o mesmo som ao serem servidas.|F|Muitas pessoas conseguem distinguir só de ouvido.
+CIE|1|O nosso nariz está sempre no campo de visão, mas o cérebro costuma ignorá-lo.|V|Fecha um olho e vais vê-lo.
+CIE|0|O corpo humano brilha com uma luz visível fraquíssima, demasiado fraca para os nossos olhos.|V|Câmaras muito sensíveis conseguiram captá-la.
+CIE|1|O osso mais pequeno do corpo está no dedo mindinho do pé.|F|Está no ouvido e chama-se estribo.
+CIE|0|O revestimento do estômago é o mesmo durante toda a vida.|F|Renova-se de poucos em poucos dias, para o estômago não se digerir.
+CIE|1|É impossível fazer cócegas a si próprio com o mesmo efeito que outra pessoa.|V|O cérebro antecipa o movimento.
+CIE|1|O arco-íris visto de um avião pode ser um círculo completo.|V|No chão, o horizonte esconde a parte de baixo.
+CIE|0|Os ímanes colam-se ao frigorífico porque a porta é de alumínio.|F|O alumínio não atrai ímanes; a porta costuma ser de aço.
+CIE|1|A água encolhe quando congela.|F|Expande-se, por isso uma garrafa cheia pode rebentar no congelador.
+CIE|0|Os planetas do Sistema Solar caberiam todos entre a Terra e a Lua.|V|À distância média, cabem à justa.
+CIE|1|O lado oculto da Lua está sempre às escuras.|F|Também recebe luz do Sol; só não o vemos da Terra.
+CIE|0|Em Marte, o pôr do sol é verde.|F|É azulado, por causa da poeira fina.
+CIE|0|Saturno é tão pouco denso que, em média, flutuaria em água.|V|Só faltava uma banheira gigantesca.
+CIE|1|Os anéis de Saturno são um disco sólido e liso.|F|São milhões de pedaços de gelo e rocha.
+CIE|0|Uma pessoa fica ligeiramente mais baixa no espaço.|F|Fica mais alta: sem o peso, a coluna estica.
+CIE|1|Os pelos arrepiados servem para nos arrefecer.|F|É um reflexo antigo que nos aconchegava quando tínhamos mais pelo.
+CIE|0|O olho humano tem um ponto cego.|V|É onde o nervo ótico sai do olho.
+CIE|1|O sal faz o gelo derreter a temperaturas mais baixas do que o normal.|V|Por isso se espalha nas estradas geladas.
+CIE|0|O vidro da fibra ótica transporta a internet com impulsos de luz.|V|Há cabos destes no fundo dos oceanos.
+CIE|1|A maior parte da internet entre continentes viaja por satélite.|F|Viaja quase toda por cabos submarinos.
+HIS|0|O papel higiénico em rolo já era usado pelos romanos.|F|Nas latrinas romanas usava-se muitas vezes uma esponja num pau.
+HIS|1|Na Roma antiga, muitas pessoas comiam fora porque não tinham cozinha em casa.|V|Havia balcões de comida quente chamados thermopolia.
+HIS|0|A primeira fotografia de uma pessoa mostra alguém numa rua de Paris.|V|A imagem de Daguerre apanhou um homem que ficou parado a engraxar os sapatos.
+HIS|1|Os astronautas da Apollo deixaram pegadas que ainda podem estar na Lua.|V|Sem vento nem chuva, desaparecem muito devagar.
+HIS|0|A bicicleta antiga de roda da frente enorme chamava-se assim porque era muito segura.|F|Cair dela por cima do guiador era um perigo frequente.
+HIS|1|Os cavaleiros medievais precisavam sempre de uma grua para montar a cavalo.|F|Uma armadura bem feita permitia correr, saltar e montar.
+HIS|1|O tratado de aliança entre Portugal e Inglaterra é dos mais antigos ainda em vigor.|V|Remonta ao século XIV.
+HIS|0|Na Lisboa de 1755, o terramoto aconteceu no dia de Todos os Santos.|V|Muitas velas acesas ajudaram a espalhar os incêndios.
+HIS|0|As primeiras escovas de dentes com cerdas apareceram na China.|V|Usavam pelos de porco.
+HIS|1|Em tempos, o sal era tão valioso que se trocava como mercadoria preciosa.|V|Havia rotas comerciais só para ele.
+HIS|0|Os romanos escreviam o zero com um círculo.|F|O sistema romano não tinha algarismo para zero.
+HIS|1|A primeira pessoa no espaço foi um norte-americano.|F|Foi o soviético Yuri Gagarin, em 1961.
+HIS|0|Houve um Papa português.|V|João XXI, Pedro Hispano, que era também médico.
+HIS|1|A primeira travessia aérea do Atlântico Sul foi feita por dois portugueses.|V|Gago Coutinho e Sacadura Cabral, em 1922.
+HIS|0|No século XVIII alugavam-se ananases para enfeitar festas em Inglaterra.|V|Eram um luxo caríssimo.
+HIS|1|As primeiras luvas de cirurgia foram inventadas para proteger os doentes dos espirros.|F|Foram feitas para proteger as mãos de uma enfermeira dos desinfetantes.
+HIS|0|A máquina de escrever QWERTY foi pensada para escrever em português.|F|Nasceu nos Estados Unidos, a pensar no inglês.
+HIS|0|A Estátua da Liberdade sempre foi verde.|F|Era cor de cobre e ficou verde com o tempo.
+HIS|1|A Torre Eiffel esteve pensada para ser desmontada ao fim de alguns anos.|V|Salvou-se em parte por servir de antena.
+NAT|1|Os gatos não sentem o sabor doce.|V|Falta-lhes um dos receptores necessários.
+NAT|1|As vacas têm um único estômago com uma única câmara.|F|O estômago delas tem quatro compartimentos.
+NAT|0|Nenhuma ave consegue voar para trás.|F|O colibri fá-lo com facilidade.
+NAT|1|As lesmas nascem com uma concha grande e perdem-na quando crescem.|F|Já nascem sem concha externa; algumas têm um resto dela por dentro.
+NAT|0|Os camarões-mantis conseguem dar pancadas capazes de partir conchas.|V|Há aquários com receio de que partam o vidro.
+NAT|1|Os golfinhos dormem profundamente no fundo do mar.|F|Dormem com metade do cérebro de cada vez, para virem respirar.
+NAT|1|Todos os morcegos se alimentam de sangue.|F|A maioria come insetos ou fruta; só três espécies bebem sangue.
+NAT|0|Os pepinos-do-mar podem expelir parte dos órgãos para se defender.|V|Depois voltam a crescer.
+NAT|1|As formigas-cortadeiras comem as folhas que cortam.|F|Usam-nas para cultivar um fungo, que é o alimento.
+NAT|1|Os cavalos conseguem dormir de pé.|V|Têm um mecanismo que trava as articulações.
+NAT|0|Há uma ave cujas crias têm garras nas asas.|V|É a cigana, da Amazónia.
+NAT|1|Os crocodilos deitam a língua de fora com facilidade.|F|A língua está presa ao fundo da boca.
+NAT|0|As renas mudam a cor dos olhos entre o verão e o inverno.|V|Ajuda-as a ver melhor na escuridão do Ártico.
+NAT|1|O branco dos ursos-polares vem de um pigmento no pelo.|F|Os pelos são translúcidos e parecem brancos pela luz.
+NAT|0|Os caranguejos-eremitas fabricam a própria concha.|F|Aproveitam conchas vazias de outros animais.
+NAT|1|As girafas têm muito mais vértebras no pescoço do que nós.|F|São sete como as nossas, só que enormes.
+NAT|1|O girassol jovem vira-se ao longo do dia para acompanhar o Sol.|V|Quando amadurece costuma fixar-se virado para nascente.
+NAT|0|Os abacateiros dão fruto na raiz.|F|Os abacates crescem nos ramos.
+NAT|1|Os polvos têm três corações.|V|Dois bombeiam para as guelras e um para o resto do corpo.
+ART|0|A Mona Lisa foi roubada do Louvre.|V|Em 1911; só reapareceu dois anos depois.
+ART|1|Miguel Ângelo pintou o teto da Capela Sistina deitado de costas.|F|Pintou de pé, em andaimes, com a cabeça inclinada para trás.
+ART|0|Van Gogh ficou rico a vender quadros em vida.|F|Vendeu muito pouco enquanto viveu.
+ART|0|O pintor Matisse fez muitas obras recortando papel colorido.|V|Chamava a isso desenhar com a tesoura.
+ART|1|O piano tem teclas que batem nas cordas com martelos.|V|Por isso é muitas vezes classificado como instrumento de cordas percutidas.
+ART|0|Um quadro de Matisse esteve num museu de cabeça para baixo durante semanas.|V|Aconteceu em Nova Iorque, em 1961, com um barco.
+ART|0|A Casa da Música fica em Lisboa.|F|Fica no Porto.
+ART|0|O ukulele do Havai deu origem ao cavaquinho português.|F|Foi ao contrário: o cavaquinho chegou lá com emigrantes da Madeira.
+ART|1|Os pintores das grutas pré-históricas faziam contornos soprando tinta à volta da mão.|V|Há mãos destas em vários continentes.
+ART|0|O escritor de "Os Maias" é Camilo Castelo Branco.|F|É Eça de Queirós.
+ART|0|Há um livro inteiro escrito sem a letra e, a mais comum em francês.|V|Georges Perec escreveu assim La Disparition.
+ART|1|A Sagrada Família foi concluída pelo próprio Gaudí.|F|Gaudí morreu em 1926, com a obra ainda muito no início.
+ART|0|A música "Bolero" de Ravel repete a mesma melodia vezes sem conta.|V|O que muda são os instrumentos e o volume.
+ART|0|O quadro "A Ronda da Noite", de Rembrandt, mostra afinal uma cena noturna.|F|O verniz escurecido é que deu a ideia de noite.
+ART|1|Um arco de violino usa pelos de cavalo.|V|São esticados e esfregados com resina.
+ART|0|Fernando Pessoa assinava textos com outras personalidades inventadas.|V|São os heterónimos.
+ART|0|A Bela Adormecida foi inventada pela Disney.|F|Já existia em contos muito mais antigos.
+ART|1|Os mosaicos são feitos com pequenas peças juntas.|V|As peças chamam-se tesselas.
+ECR|1|Em "Toy Story", o cão da casa do vizinho Sid chama-se Scud.|V|É o terror dos brinquedos.
+ECR|1|O Woody é um astronauta.|F|É um cowboy; o astronauta é o Buzz.
+ECR|0|As vozes dos Minions misturam palavras de várias línguas.|V|Há restos de francês, espanhol e outras.
+ECR|1|Em "À Procura de Nemo", o pai do Nemo chama-se Marlin.|V|É um peixe-palhaço muito protetor.
+ECR|0|O primeiro filme sonoro foi a cores.|F|O Cantor de Jazz, de 1927, era a preto e branco.
+ECR|1|O Homer Simpson trabalha numa central nuclear.|V|É inspetor de segurança no setor 7G.
+ECR|0|Os sons dos dinossauros de "Parque Jurássico" foram gravados de fósseis.|F|Misturaram sons de animais atuais, como tartarugas e cavalos.
+ECR|0|O videojogo Pac-Man chegou a chamar-se Puck Man.|V|Mudou para evitar vandalismo nas máquinas.
+ECR|1|O Mario apareceu pela primeira vez num jogo do Donkey Kong.|V|Na altura chamavam-lhe Jumpman.
+ECR|1|A heroína de "Vaiana" é uma princesa do deserto.|F|É a filha do chefe de uma ilha do Pacífico.
+ECR|0|O robô R2-D2 fala português no original.|F|Comunica com apitos e zumbidos.
+ECR|1|Em "Ratatui", o rato chama-se Remy.|V|Sonha ser cozinheiro em Paris.
+ECR|0|A Lego já fez filmes de cinema.|V|O Filme Lego estreou em 2014.
+ECR|1|O Pinóquio vê crescer as orelhas quando mente.|F|É o nariz que cresce.
+ECR|0|A série portuguesa "Rua Sésamo" tinha um boneco chamado Poupas.|V|Era uma grande ave cor de laranja.
+ECR|0|Os Smurfs chamam-se Estrumpfes em Portugal e nasceram na Bélgica.|V|Foram criados pelo desenhador Peyo.
+ECR|1|O Tintin tem um cão chamado Milu.|V|É um fox terrier branco.
+ECR|0|O Astérix vive numa aldeia romana.|F|Vive numa aldeia gaulesa que resiste aos romanos.
+ECR|0|A primeira consola PlayStation foi lançada pela Nintendo.|F|Foi a Sony, depois de uma parceria falhada com a Nintendo.
+DES|1|No golfe ganha quem fizer mais pancadas.|F|Ganha quem precisar de menos.
+DES|0|No críquete, um jogo pode durar cinco dias.|V|São os chamados jogos Test.
+DES|1|No polo aquático, os jogadores podem apoiar-se no fundo da piscina.|F|Passam o jogo a nadar e a bater as pernas.
+DES|0|Já se jogou golfe na Lua.|V|Alan Shepard bateu bolas em 1971.
+DES|0|No curling, os jogadores varrem o gelo para travar a pedra.|F|Varrem para ela deslizar mais longe.
+DES|1|No andebol, o guarda-redes pode defender com as pernas.|V|Pode usar qualquer parte do corpo para defender.
+DES|0|A esgrima usa luzes e sensores para assinalar os toques.|V|Os golpes são rápidos demais para o olho.
+DES|1|Nas Olimpíadas há provas de corrida a andar depressa.|V|É a marcha atlética.
+DES|1|No râguebi, o passe com as mãos tem de ser feito para a frente.|F|Só se pode passar para o lado ou para trás.
+DES|0|No ténis, a palavra "love" significa um ponto.|F|Significa zero.
+DES|1|Uma bola de ténis oficial é coberta de feltro.|V|O feltro ajuda a controlar a velocidade.
+DES|0|No snooker, a bola preta vale menos do que a vermelha.|F|A preta vale sete pontos e a vermelha um.
+DES|0|O futebol de praia joga-se calçado com chuteiras.|F|Joga-se descalço.
+DES|1|No salto em altura, a técnica de passar de costas chama-se Fosbury.|V|Dick Fosbury ganhou assim o ouro em 1968.
+DES|0|A tração à corda já foi desporto olímpico.|V|Esteve nos Jogos até 1920.
+DES|0|No basquetebol, um lançamento de muito longe vale cinco pontos.|F|Vale três.
+DES|1|Os nadadores olímpicos podem mergulhar ao partir na prova de costas.|F|Partem já dentro de água.
+DES|0|A Maratona de Boston teve mulheres proibidas de correr durante muitos anos.|V|Só foram admitidas oficialmente em 1972.
+DES|1|No xadrez, o cavalo pode saltar por cima de outras peças.|V|Move-se em forma de L.
+COM|1|No frigorífico, a casca da banana escurece mais depressa.|V|A casca escurece com o frio, mas o interior aguenta mais.
+COM|1|O mel puro estraga-se em poucas semanas.|F|Bem fechado, dura anos.
+COM|0|A cenoura sempre foi cor de laranja.|F|Houve cenouras roxas e amarelas antes das laranja.
+COM|1|O queijo suíço tem buracos por causa de gases.|V|Bactérias libertam dióxido de carbono durante a cura.
+COM|0|O gengibre é uma raiz aérea de uma árvore alta.|F|É um caule subterrâneo de uma planta baixa.
+COM|1|As batatas verdes são as mais saborosas e seguras.|F|O verde indica que podem ter solanina, que faz mal.
+COM|0|O caju cresce agarrado a uma falsa fruta que também se come.|V|O pedúnculo dá um sumo muito apreciado no Brasil.
+COM|1|A pipoca salta porque o grão está cheio de óleo que explode.|F|É a água dentro do grão que vira vapor.
+COM|0|O chá preto e o chá verde vêm de plantas completamente diferentes.|F|Vêm da mesma planta, Camellia sinensis.
+COM|1|A massa de chocolate vem de sementes de um fruto.|V|São as sementes do cacaueiro.
+COM|0|O açúcar mascavado é sempre muito mais saudável do que o branco.|F|As diferenças nutricionais são muito pequenas.
+COM|0|O alho-francês é da mesma família da cebola.|V|Também o alho e o cebolinho.
+COM|1|As azeitonas apanhadas da árvore são logo doces e boas para comer.|F|São muito amargas e precisam de ser curadas.
+COM|0|O queijo parmesão verdadeiro pode levar mais de um ano a curar.|V|O mínimo são doze meses.
+COM|0|O iogurte grego distingue-se por ter soro retirado.|V|Fica mais espesso.
+COM|1|As uvas-passas são uvas secas.|V|O sol ou o calor tiram-lhes a água.
+COM|0|O nome sanduíche vem de uma cidade italiana.|F|Vem do título de um conde inglês.
 `;
 // Enigmas de emojis: k|enigma|certa|errada|errada|errada|sabias que
 const EMOJI = `
@@ -482,6 +632,46 @@ const EMOJI = `
 0|🧳🪄🦏🗽|Monstros Fantásticos|Harry Potter|As Crónicas de Nárnia|Merlim|A mala do herói é maior por dentro.
 0|🦁🧥❄️🚪|As Crónicas de Nárnia|O Rei Leão|O Feiticeiro de Oz|A Bússola Dourada|A entrada faz-se por um guarda-roupa.
 0|🧙‍♂️🐲💰🦶|O Hobbit|O Senhor dos Anéis|Como Treinares o Teu Dragão|Eragon|O dragão dorme sobre um tesouro.
+1|🇰🇪🦁🦒🌅|Quénia|Noruega|Peru|Japão|É um dos destinos de safari mais conhecidos.
+1|🛶🌷🧀🇸🇪|Suécia|Dinamarca|Bélgica|Áustria|A marca de mobiliário IKEA nasceu lá.
+1|🧜‍♀️🧱🚲👑|Dinamarca|Suécia|Finlândia|Polónia|Copenhaga tem uma estátua da Pequena Sereia.
+1|🎅🦌🧖❄️|Finlândia|Áustria|Rússia|Chile|Há mais de três milhões de saunas no país.
+1|🧇🍫🍟💎|Bélgica|Suíça|França|Luxemburgo|Os belgas orgulham-se das batatas fritas.
+1|🎻🏔️🥨🎼|Áustria|Alemanha|Suíça|Hungria|Mozart nasceu em Salzburgo.
+1|🕰️🔙🚫💧|Águas passadas não movem moinhos|Meter água|Ir por água abaixo|Água mole em pedra dura|O que já passou não se muda.
+1|🫏👴📚🚫|Burro velho não aprende línguas|Vozes de burro não chegam ao céu|De pequenino se torce o pepino|Teimoso como um burro|Há quem prove o contrário todos os dias.
+1|🌬️🌱⛈️|Quem semeia ventos colhe tempestades|Depois da tempestade vem a bonança|Ir de vento em popa|Palavras leva-as o vento|O que se faz tem consequências.
+1|☕⚽🦜🌳|Colômbia|Quénia|Portugal|Indonésia|É um dos grandes produtores de café.
+1|🐘🛕🌶️🏝️|Tailândia|Egito|Marrocos|Cuba|A bandeira tem riscas vermelhas, brancas e azuis.
+1|🚗🎺💃🌴|Cuba|Jamaica|Brasil|Panamá|Ainda circulam muitos carros antigos.
+1|🐑🏰🥃🎶|Escócia|Irlanda|País de Gales|Islândia|O animal nacional é o unicórnio.
+1|🍀🎻🐑🌧️|Irlanda|Escócia|Inglaterra|Noruega|O trevo é um dos símbolos do país.
+1|🐪🕌🫖🏜️|Marrocos|Grécia|Turquia|Índia|O chá de menta é uma tradição.
+1|🗿🏝️🍷🏔️|Chile|Peru|Argentina|Bolívia|A Ilha de Páscoa pertence ao Chile.
+1|⛈️➡️🌈😌|Depois da tempestade vem a bonança|Quem semeia ventos colhe tempestades|Chover no molhado|Há mar e mar, há ir e voltar|Os maus momentos passam.
+1|🪆❄️🩰🚂|Rússia|Ucrânia|Polónia|Finlândia|O Transiberiano atravessa o país.
+1|🥒👶🌀|De pequenino se torce o pepino|Filho de peixe sabe nadar|Grão a grão enche a galinha o papo|Burro velho não aprende línguas|Os bons hábitos aprendem-se cedo.
+1|🐟👶🏊|Filho de peixe sabe nadar|De pequenino se torce o pepino|Estar como peixe na água|Pela boca morre o peixe|Os filhos saem aos pais.
+1|🐟👄🎣|Pela boca morre o peixe|Filho de peixe sabe nadar|Vender o peixe|Cair na rede|Falar demais pode trazer problemas.
+1|🌧️🐸🐸|Chover sapos e lagartos|Engolir sapos|Chover no molhado|Chover a cântaros|Significa uma chuvada enorme ou uma grande confusão.
+1|🐝👂🤫|Ter a pulga atrás da orelha|Fazer ouvidos de mercador|Ter macaquinhos no sótão|Falar ao ouvido|Quer dizer estar desconfiado.
+1|🐒🐒🏚️🧠|Ter macaquinhos no sótão|Macaco de imitação|Pintar o sete|Ficar a ver navios|Diz-se de quem tem ideias estranhas.
+0|👀🚢🌊🧍|Ficar a ver navios|Ir por água abaixo|Meter água|Remar contra a maré|Significa ficar sem aquilo que se esperava.
+1|🤚🔥|Pôr as mãos no fogo|Ter as costas quentes|Brincar com o fogo|Deitar achas na fogueira|É confiar totalmente em alguém.
+1|🪵🔥➕|Deitar achas na fogueira|Pôr as mãos no fogo|Chegar a brasa à sua sardinha|Atirar areia para os olhos|É piorar uma discussão.
+1|🐟🔥👈|Puxar a brasa à sua sardinha|Vender peixe|Estar como peixe na água|Deitar achas na fogueira|É defender o próprio interesse.
+1|🐠💧😊|Estar como peixe na água|Cair na rede|Nadar contra a corrente|Meter água|Quer dizer sentir-se muito à vontade.
+1|🦶💦|Meter água|Ir por água abaixo|Afogar as mágoas|Pôr o pé na argola|Significa dizer ou fazer uma asneira.
+1|🏠🔨🪵➡️🗡️|Em casa de ferreiro, espeto de pau|Grão a grão enche a galinha o papo|Quem casa quer casa|Cada macaco no seu galho|É o que falta onde devia haver.
+1|🌽🌽🐔🫃|Grão a grão enche a galinha o papo|Quem semeia ventos colhe tempestades|De pequenino se torce o pepino|Galinha de campo não quer capoeira|Ensina a paciência.
+1|🐶📢🚫🦷|Cão que ladra não morde|Quem não tem cão caça com gato|Cão de guarda|Gato escaldado de água fria tem medo|Quem ameaça muito faz pouco.
+1|🐈🔥💧😨|Gato escaldado de água fria tem medo|De noite todos os gatos são pardos|Vender gato por lebre|Cão que ladra não morde|Quem sofreu fica cauteloso.
+1|🌙🐈🐈‍⬛⬜|De noite todos os gatos são pardos|Gato escaldado de água fria tem medo|Quem não tem cão caça com gato|Lua cheia|No escuro, as diferenças não se notam.
+1|🐦🌅🪱|Deus ajuda quem cedo madruga|Mais vale tarde do que nunca|Quem espera sempre alcança|Devagar se vai ao longe|Há quem acrescente que também é preciso fazer por isso.
+1|🐢🛣️🏁|Devagar se vai ao longe|Depressa e bem não há quem|Mais vale tarde do que nunca|Quem tudo quer tudo perde|A pressa nem sempre ajuda.
+1|🤲🌍🤏💨|Quem tudo quer tudo perde|Quem espera sempre alcança|Poupar no farelo e gastar na farinha|Mais vale um pássaro na mão|É um aviso contra a ganância.
+1|🗣️👄🪰🚫|Em boca fechada não entra mosca|Falar pelos cotovelos|Quem conta um conto acrescenta um ponto|O segredo é a alma do negócio|Por vezes é melhor calar.
+1|🌹🌿🗡️😣|Não há rosa sem espinhos|Nem tudo o que reluz é ouro|Flor de estufa|Quem vê caras não vê corações|Tudo o que é bom tem um senão.
 `;
 // Pistas: k|pista 1|pista 2|pista 3|certa|errada|errada|errada|sabias que
 const PISTAS = `
@@ -699,6 +889,86 @@ const PISTAS = `
 0|Criei um dos maiores impérios terrestres da história.|Vim das estepes.|O meu título significa algo como soberano universal.|Gengis Khan|Átila|Kublai Khan|Tamerlão|O local do meu túmulo continua desconhecido.
 1|Sou um mamífero que dorme quase todo o inverno.|Tenho uma barriga redonda e moro em tocas.|Há um dia em fevereiro em que dizem que prevejo o tempo.|Marmota|Ouriço|Texugo|Castor|O Dia da Marmota celebra-se a 2 de fevereiro.
 0|Sou uma dança de salão nascida à beira do rio da Prata.|Danço-me agarrado, com pausas e cortes secos.|Buenos Aires e Montevideu reclamam-me.|Tango|Samba|Fado|Flamenco|A UNESCO reconheceu-me como património imaterial em 2009.
+1|Guardo água, mas não sou um balde.|Vivo em terras secas e cresço devagar.|Estou coberto de espinhos.|Cato|Palmeira|Sobreiro|Feto|Muitos catos fazem a fotossíntese no caule.
+1|Começo pequeno, numa casca, e passo meses no escuro.|Os meus pais podem passar o frio a tomar conta de mim.|Sou a ave que põe os maiores ovos.|Avestruz|Ema|Cisne|Peru|Um ovo meu pesa mais de um quilo.
+1|Tenho listras, mas não sou zebra.|Sei nadar muito bem, o que surpreende muita gente.|Sou o maior dos felinos.|Tigre|Leão|Leopardo|Jaguar|Cada tigre tem um padrão de riscas único.
+1|Passo a vida pendurado, mas não sou morcego.|A minha cauda serve-me de quinta mão.|Tenho fama de imitar e de gostar de bananas.|Macaco|Preguiça-anã|Lémure|Esquilo-voador|Alguns macacos das Américas agarram-se com a cauda.
+0|Vivo no mar, sou quase todo água.|Não tenho cérebro nem coração.|Arrasto tentáculos que picam.|Alforreca|Lula|Anémona|Choco|Há alforrecas na Terra há mais de 500 milhões de anos.
+1|Ando de lado sem pedir licença.|Trago a casa às costas, mas é a minha própria.|Tenho duas pinças.|Caranguejo|Lagosta|Escorpião|Camarão|Muitos caranguejos conseguem regenerar uma pinça.
+1|Sou pequeno e ando com as minhas reservas nas bochechas.|Gosto de correr numa roda.|Sou um animal de estimação muito fofo.|Hamster|Porquinho-da-índia|Chinchila|Ratinho|Os hamsters são mais ativos ao anoitecer.
+0|Sou um mamífero que nasce quase do tamanho de um feijão.|A minha mãe leva-me numa bolsa.|Saltito pela Austrália com uma cauda forte.|Canguru|Vombate|Diabo-da-tasmânia|Lebre|Os cangurus não conseguem andar facilmente para trás.
+1|Sou um rei das alturas com uma cabeça careca ou penas brancas.|Vejo pequenas presas a grande distância.|Sou símbolo de muitos países.|Águia|Falcão|Milhafre|Abutre|A águia-careca tem na verdade penas brancas na cabeça.
+0|Construo montes de terra enormes.|Somos milhares com uma rainha.|Gosto muito de comer madeira.|Térmita|Formiga-carpinteira|Besouro|Traça|Alguns montes de térmitas têm vários metros de altura.
+1|Sou uma gota de luz que pisca no verão.|Acendo sem aquecer quase nada.|Sou um inseto, apesar do nome sugerir o contrário.|Pirilampo|Libélula|Gafanhoto|Grilo|A luz dos pirilampos é uma reação química.
+1|Canto à noite esfregando as asas.|Se me aproximas, calo-me.|O meu som é usado nos filmes para mostrar silêncio.|Grilo|Cigarra|Louva-a-deus|Gafanhoto|Os grilos ouvem com órgãos nas patas da frente.
+1|Sou um peixe que sobe rios para pôr ovos.|Tenho carne cor de rosa.|Os ursos adoram apanhar-me.|Salmão|Truta|Atum|Sardinha|Muitos salmões regressam ao rio onde nasceram.
+0|Sou um mamífero com um corno no nariz, ou dois.|O meu corno é feito do mesmo material que os teus cabelos.|Tenho pele grossa e peso toneladas.|Rinoceronte|Búfalo|Facochero|Tapir|O corno é de queratina.
+1|Sou redondo e cheio de picos.|Vivo na terra, mas há um primo meu no mar.|Enrolo-me para me proteger.|Ouriço|Porco-espinho|Toupeira|Tatu|Um ouriço adulto tem milhares de picos.
+1|Tenho uma cauda que posso largar.|Passo horas ao sol para aquecer.|Sou um réptil pequeno que corre nos muros.|Sardanisca|Tritão|Salamandra|Cobra-de-vidro|A cauda volta a crescer, mas não fica igual.
+0|Sou a ave que não voa e cheira muito bem, à noite.|Tenho o bico comprido com narinas na ponta.|Sou símbolo da Nova Zelândia.|Quivi|Pinguim-azul|Emu|Galinhola|O ovo do quivi é enorme para o tamanho da ave.
+1|Sou uma ave grande de pescoço comprido.|Durmo muitas vezes de pé numa pata.|Há quem diga que trago bebés.|Cegonha|Garça|Grou|Ibis|Em Portugal há cegonhas que já não migram.
+1|Sou frio, doce e venho em sabores.|Deito-me num cone.|Derreto se me distraíres.|Gelado|Iogurte|Pudim|Sorvete de fruta em calda|No tempo antigo faziam-se sobremesas com neve.
+1|Sou um disco com molho e queijo.|Vou ao forno muito quente.|Nasci famoso em Itália.|Piza|Lasanha|Focaccia|Quiche|A palavra pizza aparece em textos do século X.
+0|Sou um fruto com uma coroa e sementes aos montes.|Na mitologia grega prendi uma deusa ao mundo dos mortos.|Sou vermelha por dentro, cheia de bagos.|Romã|Melancia|Framboesa|Figo|Perséfone comeu sementes de romã.
+1|Sou uma fruta grande, verde por fora.|Tenho água aos litros no interior.|Sou vermelha com sementes pretas.|Melancia|Meloa|Papaia|Abóbora|Há melancias quadradas criadas no Japão.
+1|Sou um fruto muito azedo.|Sou amarelo.|Dou a limonada.|Limão|Lima|Toranja|Marmelo|Os marinheiros usavam citrinos contra o escorbuto.
+0|Sou uma especiaria que já foi moeda e pagou rendas.|Vim da Índia para a Europa em caravelas.|Pico-te o nariz e moo-me à mesa.|Pimenta|Cravinho|Cominho|Mostarda|Vasco da Gama procurava-a.
+1|Sou um brinquedo que sobe no vento.|Preciso de um fio.|Há festivais inteiros para me ver.|Papagaio de papel|Avião de papel|Balão|Frisbee|Os papagaios surgiram na China há muitos séculos.
+1|Sou um brinquedo que anda para cima e para baixo num fio.|Sou redondo e venho aos pares de discos.|Tenho truques como o passeio do cão.|Ioiô|Pião|Diábolo|Bilboquê|Houve ioiôs levados ao espaço.
+1|Rodo sobre um bico.|Lançam-me com um cordel.|Quando paro de girar, tombo.|Pião|Ioiô|Disco|Catavento|O pião é um dos brinquedos mais antigos.
+0|Sou um jogo de 28 peças.|Cada peça tem dois números.|Gosto de cair em fila.|Dominó|Mahjong|Damas|Gamão|Há recordes com milhões de peças a cair.
+1|Sou um jogo de tabuleiro com cavalos ou pinos e um dado.|Voltas para casa se te apanharem.|Temos quatro cores.|Ludo|Glória|Damas|Trivial|Vem de um antigo jogo indiano chamado pachisi.
+1|Sou um instrumento de percussão com pele esticada.|Bate-se com baquetas.|Marco o ritmo nas marchas.|Tambor|Pandeireta|Xilofone|Ferrinhos|Há tambores desde a pré-história.
+1|Tenho foles e teclas ou botões.|Toca-se nas festas populares.|Abro e fecho para respirar.|Acordeão|Órgão|Harmónio de boca|Realejo|A concertina é uma parente mais pequena.
+0|Sou de metal e tenho uma vara que desliza.|Sou primo da trompete.|A minha nota muda quando estico o braço.|Trombone|Tuba|Trompa|Fagote|A vara substitui os pistões.
+1|Sou uma bola de gás muito quente.|Faço sombras e bronzeados.|Sem mim não havia vida.|Sol|Sírius|Vénus|Lua cheia|A luz que me vês saiu há oito minutos.
+0|Sou um planeta vizinho que brilha muito ao anoitecer.|Tenho nuvens espessas que me aquecem.|Chamam-me estrela da manhã.|Vénus|Marte|Mercúrio|Júpiter|É o planeta mais quente do Sistema Solar.
+0|Sou o planeta mais longe do Sol.|Sou azul e ventoso.|Fui encontrado com cálculos antes de ser visto.|Neptuno|Éris|Sedna|Titã|Uma volta minha ao Sol dura 165 anos.
+1|Sou um rio de fogo quando saio da terra.|Quando arrefeço, viro rocha.|Saio dos vulcões.|Lava|Cinza|Geiser|Fuligem|Debaixo da terra chama-se magma.
+0|Sou um jato de água quente que sai do chão.|Os de Islândia e de Yellowstone são famosos.|Sou pontual em alguns casos.|Géiser|Cascata|Nascente termal|Poço artesiano|A palavra vem de um géiser islandês chamado Geysir.
+1|Caio do céu em bolinhas duras.|Posso amolgar carros.|Apareço em trovoadas, mesmo no verão.|Granizo|Geada|Orvalho|Neblina|Algumas pedras são maiores que bolas de golfe.
+0|Tenho um olho calmo no meio de muito vento.|Ganho um nome de pessoa.|Nasço sobre mares quentes.|Furacão|Tornado|Ciclone de areia|Monção|No Pacífico chamam-me tufão.
+1|Sou um funil de vento que toca o chão.|Posso levantar carros.|Sou comum nas planícies dos Estados Unidos.|Tornado|Redemoinho de pó|Ventania|Tsunami|A zona chama-se Corredor dos Tornados.
+0|Sou uma onda gigante que nasce de um sismo no mar.|Viajo depressa como um avião em mar aberto.|O meu nome vem do japonês.|Tsunami|Maré|Macaréu|Ressaca|Às vezes o mar recua antes de eu chegar.
+1|Levo cartas e postais de um lado a outro.|Visto-me muitas vezes de vermelho em Portugal.|Tenho uma ranhura.|Marco do correio|Cabine telefónica|Parquímetro|Caixa do multibanco|Os marcos vermelhos são comuns desde o século XIX.
+1|Sou uma máquina que dá notas.|Pede-te um código.|Há uma rede portuguesa com o meu nome.|Multibanco|Cofre|Balança|Máquina de bilhetes|A rede Multibanco arrancou em 1985.
+1|Mostro as horas com o sol.|Não faço tiquetaque.|Preciso de uma sombra.|Relógio de sol|Relógio de água|Relógio de cuco|Metrónomo|À noite não sirvo para nada.
+1|Sou uma peça de vidro que te ajuda a ver.|Ponho-me no nariz.|Tenho hastes para as orelhas.|Óculos|Lupa|Binóculos|Monóculo|Os primeiros apareceram em Itália no século XIII.
+0|Vejo coisas minúsculas.|Tenho lentes e uma luz por baixo.|Ajudei a descobrir as bactérias.|Microscópio|Telescópio|Lupa|Estetoscópio|Leeuwenhoek fazia os seus em casa.
+0|Vejo coisas longínquas.|Galileu apontou-me ao céu.|Há um meu a orbitar a Terra chamado Hubble.|Telescópio|Microscópio|Sextante|Binóculo|O James Webb está muito mais longe que o Hubble.
+1|Sou um fecho com duas fitas cheias de ganchos.|Faço barulho quando me abrem.|Estou em muitos sapatos de criança.|Velcro adesivo|Fecho de correr|Botão|Atacador|A ideia nasceu de carrapiços agarrados a um cão.
+1|Coso sem ter mãos.|Tenho agulha e um pedal ou um motor.|Fui muito popular nas casas.|Máquina de costura|Tear|Roca|Tricotadeira|Há máquinas com pedal que ainda funcionam.
+0|Sou uma invenção que guarda o frio.|Muita gente me encheu de ímanes.|Tenho uma luz que se apaga quando fecham a porta.|Frigorífico|Congelador de arca|Garrafa térmica|Ar condicionado|Antes de mim usavam-se caixas com gelo.
+1|Subo e desço pessoas sem escadas.|Tenho botões com números.|Vivo nos prédios altos.|Elevador|Escada rolante|Teleférico|Grua|Elisha Otis mostrou um travão de segurança no século XIX.
+0|Sou um cavalo de ferro que anda em carris.|A minha primeira força foi o vapor.|Tenho carruagens.|Comboio|Elétrico|Metro|Carroça|Em Portugal o primeiro andou em 1856.
+1|Voo sem asas, só com ar quente.|Levo gente num cesto.|Subo devagar e sem motor.|Balão de ar quente|Dirigível|Parapente|Asa-delta|Os primeiros passageiros foram uma ovelha, um pato e um galo.
+1|Ando debaixo de água com gente dentro.|Tenho periscópio.|Sou usado por marinhas e cientistas.|Submarino|Batiscafo|Torpedo|Barcaça|Há submarinos capazes de ficar meses submersos.
+0|Sou um barco de Veneza.|O meu condutor rema de pé.|Levo casais pelos canais.|Gôndola|Rabelo|Canoa|Jangada|São quase sempre pintadas de preto.
+0|Sou um barco que transportava vinho no Douro.|Tenho uma vela quadrada e um leme comprido.|Ainda me veem junto a Gaia.|Barco rabelo|Moliceiro|Caravela|Fragata|Levavam pipas do vinho do Porto.
+0|Sou um barco colorido de Aveiro.|Tenho a proa pintada com desenhos.|Apanhava moliço.|Moliceiro|Rabelo|Traineira|Gôndola|O moliço era usado como adubo.
+0|Sou um navio rápido das Descobertas.|Tinha velas triangulares.|Fui inovação portuguesa.|Caravela|Galeão|Nau|Fragata|As velas latinas ajudavam a navegar contra o vento.
+1|Sou um palco com trapézios e palhaços.|Ando de terra em terra.|Tenho uma tenda grande.|Circo|Teatro|Feira|Parque|O primeiro circo moderno surgiu em Inglaterra.
+1|Tenho muitos livros e silêncio.|Empresto sem cobrar.|Há um cartão para entrar.|Biblioteca|Livraria|Museu|Arquivo|A de Alexandria foi uma das mais famosas da antiguidade.
+0|Guardo coisas antigas e obras para todos verem.|Tenho vigilantes e etiquetas.|O Louvre é um dos meus exemplos.|Museu|Galeria|Arquivo|Biblioteca|Há museus dedicados a quase tudo, até a batatas fritas.
+0|Fui um rei que ofereceu um elefante ao Papa.|Vivi na época das grandes viagens.|Dei o nome ao estilo manuelino.|D. Manuel I|D. João II|D. Sebastião|D. João V|O elefante chamava-se Hanno.
+0|Fui navegador que dobrou o Cabo das Tormentas.|Morri num naufrágio anos depois.|O meu apelido é Dias.|Bartolomeu Dias|Diogo Cão|Gil Eanes|Pedro Álvares Cabral|O cabo passou a chamar-se da Boa Esperança.
+0|Cheguei ao Brasil em 1500.|Comandava uma armada que ia para a Índia.|Sou de Belmonte.|Pedro Álvares Cabral|Vasco Núñez de Balboa|Diogo Cão|Fernão Mendes Pinto|A viagem continuou depois para a Índia.
+0|Fui um rei que plantou fama de justiceiro.|Amei Inês de Castro.|O meu túmulo está em Alcobaça.|D. Pedro I|D. Fernando|D. João I|D. Afonso IV|O túmulo de Inês está também em Alcobaça.
+0|Fui uma rainha que, diz a lenda, transformou pão em rosas.|Vim de Aragão.|Sou santa e tenho ligação a Coimbra.|Rainha Santa Isabel|D. Leonor|D. Maria I|D. Filipa|A lenda mostra-me a ajudar os pobres às escondidas.
+0|Há quem diga que sou mais lenda do que história.|Trabalhava com farinha e um forno.|Em 1385, dizem que usei a pá contra soldados.|Brites de Almeida|Maria da Fonte|Deu-la-Deu Martins|Filipa de Vilhena|A lenda diz que encontrou castelhanos escondidos no forno.
+1|Sou um super-herói que só sai à noite.|Uso uma capa escura.|O meu símbolo é um morcego.|Batman|Robin|Demolidor|Zorro|Não tenho superpoderes, só treino e engenhocas.
+1|Sou um herói com escudo redondo.|Fui congelado durante décadas.|Visto as cores de uma bandeira.|Capitão América|Homem de Ferro|Thor|Ciclope|A primeira capa mostra-o a dar um murro num vilão.
+1|Sou um ogre que gosta de cebolas como comparação.|Tenho um amigo falador.|Vivo num pântano.|Shrek|Fiona|Hulk|Mike|Shrek compara os ogres a cebolas com camadas.
+1|Sou um boneco de neve que adora o verão.|Gosto de abraços.|O meu nariz é uma cenoura.|Olaf|Sven|Frosty|Baymax|Foi feito pela magia da Elsa.
+1|Sou um peixe azul que esquece tudo.|Falo baleiês.|Ajudo a procurar um filho perdido.|Dory|Nemo|Gill|Bubbles|Teve filme próprio em 2016.
+1|Sou um leãozinho que fugiu de casa.|Cantei sem preocupações com um suricata.|Voltei para ser rei.|Simba|Nala|Kovu|Alex|Hakuna Matata significa sem problemas em suaíli.
+0|Sou um detetive belga com bigode.|Falo das minhas pequenas células cinzentas.|Fui criado por Agatha Christie.|Poirot|Maigret|Watson|Miss Marple|Surgiu num romance de 1920.
+1|Sou uma cidade onde as ruas são de água.|Tenho um carnaval de máscaras.|Fico no nordeste de Itália.|Veneza|Florença|Amesterdão|Bruges|A praça mais famosa é a de São Marcos.
+1|Sou uma ave que repete o que ouve.|Tenho penas coloridas.|Vivo muitos anos e apareço nos ombros dos piratas.|Papagaio|Arara-anã|Corvo|Canário|Alguns papagaios vivem mais de 60 anos.
+1|Sou um animal com uma tromba? Só pequena.|Sou parente do cavalo e do rinoceronte.|As minhas crias nascem com riscas e pintas.|Tapir|Javali|Ocapi|Capivara|A tromba serve para agarrar folhas.
+1|Sou o maior roedor do mundo.|Adoro água.|Sou famosa pelo ar tranquilo.|Capivara|Castor|Lontra|Nútria|Há aves que descansam em cima de capivaras.
+1|Sou um peixe achatado.|Tenho os dois olhos do mesmo lado.|Escondo-me na areia do fundo.|Linguado|Raia|Sardinha|Carapau|Em pequeno tenho um olho de cada lado.
+1|Sou um animal marinho com cinco braços, quase sempre.|Se perco um braço, posso fazê-lo crescer.|O meu nome lembra o céu.|Estrela-do-mar|Ouriço-do-mar|Anémona|Lula|Há espécies com muito mais de cinco braços.
 `;
 // Ordenar: k|pergunta|1.º|2.º|3.º|4.º|sabias que
 const ORDEM = `
@@ -827,6 +1097,46 @@ const ORDEM = `
 1|Ordena pelo tamanho, do mais pequeno para o maior|Musaranho|Ouriço|Texugo|Alce|Há musaranhos que pesam menos de 2 gramas.
 0|Ordena pela altitude do ponto mais alto, do mais baixo para o mais alto|Países Baixos continentais|Portugal|Suíça|Nepal|O ponto mais alto dos Países Baixos europeus ronda os 320 metros.
 1|Ordena pelo tempo que demora a luz do Sol a chegar, do menor para o maior|Mercúrio|Terra|Júpiter|Neptuno|A Neptuno a luz demora cerca de quatro horas.
+1|Ordena pelo número de corações, de menos para mais|Alforreca|Pessoa|Choco|Minhoca comum|A minhoca tem cinco pares de estruturas que bombeiam o sangue.
+1|Ordena pelo número de pernas, de menos para mais|Cobra|Avestruz|Escorpião|Caranguejo|O escorpião anda com oito patas e o caranguejo tem dez contando as pinças.
+1|Ordena as moedas de euro pelo valor, da menor para a maior|5 cêntimos|20 cêntimos|1 euro|2 euros|Cada país tem a sua face nacional.
+1|Ordena as unidades de tempo, da mais curta para a mais longa|Semana|Trimestre|Década|Milénio|Um trimestre tem três meses.
+1|Ordena os meses pela ordem no ano, a começar em janeiro|Março|Junho|Setembro|Dezembro|Setembro vem da palavra latina para sete.
+1|Ordena pelo número de dias, do menor para o maior|Fevereiro|Abril|Maio|Ano bissexto|Abril tem 30 dias.
+1|Ordena as notas musicais a subir na escala|Dó|Mi|Sol|Si|A escala tem sete notas.
+1|Ordena pelo tamanho, do mais pequeno para o maior|Ervilha|Noz|Laranja|Melancia|Botanicamente a ervilha é uma semente.
+1|Ordena pelo peso típico, do mais leve para o mais pesado|Formiga|Rato|Ovelha|Elefante|Há muitíssimo mais formigas do que pessoas.
+1|Ordena pelo número de rodas, de menos para mais|Monociclo|Bicicleta|Triciclo|Automóvel|O monociclo é muito usado no circo.
+1|Ordena as fases da Lua a partir da Lua nova|Lua nova|Quarto crescente|Lua cheia|Quarto minguante|Um ciclo dura cerca de 29 dias e meio.
+1|Ordena as estações a partir da primavera|Primavera|Verão|Outono|Inverno|No hemisfério sul estão trocadas em relação a nós.
+1|Ordena do início do dia para o fim|Amanhecer|Meio-dia|Pôr do sol|Meia-noite|O meio-dia solar nem sempre coincide com o do relógio.
+1|Ordena o ciclo de uma planta, do início para o fim|Semente|Rebento|Flor|Fruto|O fruto traz novas sementes.
+0|Ordena as camadas da Terra, de fora para dentro|Crosta|Manto|Núcleo externo|Núcleo interno|O núcleo externo é líquido.
+0|Ordena as camadas da atmosfera, de baixo para cima|Troposfera|Estratosfera|Mesosfera|Termosfera|O ozono concentra-se na estratosfera.
+1|Ordena pela temperatura, da mais fria para a mais quente|Azoto líquido|Gelo de um congelador|Banho morno|Chama de uma vela|O azoto líquido ferve perto de 196 graus negativos.
+1|Ordena pelo número de faces, de menos para mais|Pirâmide triangular|Pirâmide quadrada|Cubo|Dado de vinte faces|O dado de vinte faces chama-se icosaedro.
+1|Ordena os cintos de judo, do iniciante para o mais avançado|Branco|Amarelo|Verde|Castanho|Antes do preto vem o castanho.
+0|Ordena os filmes por estreia, do mais antigo para o mais recente|Dumbo da Disney|Bambi|Peter Pan da Disney|Os Aristogatos|Dumbo estreou em 1941.
+0|Ordena os filmes por estreia, do mais antigo para o mais recente|A Idade do Gelo|Os Incríveis|WALL-E|Frozen|A Idade do Gelo é de 2002.
+0|Ordena os filmes por estreia, do mais antigo para o mais recente|A Bela e o Monstro da Disney|Toy Story|Monstros e Companhia|Divertida-Mente|A versão animada da Bela e o Monstro é de 1991.
+0|Ordena pelo ano de estreia, do mais antigo para o mais recente|Star Wars|Regresso ao Futuro|Titanic|Avatar|Star Wars estreou em 1977.
+0|Ordena os lançamentos, do mais antigo para o mais recente|Walkman|Game Boy|iPod|iPad|O primeiro Walkman saiu em 1979.
+0|Ordena as descobertas e invenções, da mais antiga para a mais recente|Vacina da varíola|Anestesia com éter em público|Raios X|Penicilina|Jenner testou a vacina em 1796.
+0|Ordena os acontecimentos, do mais antigo para o mais recente|Queda de Roma do Ocidente|Fundação de Portugal|Descoberta do caminho marítimo para a Índia|Revolução Industrial|Roma do Ocidente caiu em 476.
+0|Ordena os acontecimentos, do mais antigo para o mais recente|Batalha de Ourique|Batalha de Aljubarrota|Conquista de Ceuta|Perda da independência para Espanha|Ourique é de 1139.
+0|Ordena os navegadores pelo feito, do mais antigo para o mais recente|Gil Eanes dobra o Bojador|Bartolomeu Dias dobra o Cabo da Boa Esperança|Vasco da Gama chega à Índia|Magalhães parte para a volta ao mundo|O Bojador foi passado em 1434.
+0|Ordena pela altura, do mais baixo para o mais alto|Torre de Belém|Torre dos Clérigos|Cristo Rei com o pedestal|Torre Vasco da Gama|A Torre Vasco da Gama passa dos 140 metros.
+1|Ordena pela área, do menor para o maior|Corvo|Porto Santo|Terceira|Madeira|O Corvo é a ilha mais pequena dos Açores.
+0|Ordena as ilhas dos Açores de oeste para leste|Flores|Faial|Terceira|São Miguel|As Flores ficam na placa norte-americana.
+1|Ordena os rios de Portugal pela foz, de norte para sul|Minho|Douro|Mondego|Tejo|O Minho faz fronteira com Espanha.
+1|Ordena as cidades de norte para sul|Viana do Castelo|Aveiro|Setúbal|Lagos|Lagos fica no Algarve.
+0|Ordena as cidades do mundo de norte para sul|Oslo|Londres|Roma|Cairo|Roma fica mais a norte do que Nova Iorque.
+0|Ordena pelo fuso, da que amanhece primeiro para a última|Tóquio|Nova Deli|Lisboa|Nova Iorque|O Japão é chamado o país do Sol Nascente.
+0|Ordena pela velocidade, do mais lento para o mais rápido|Preguiça|Pinguim a caminhar|Coelho a correr|Andorinhão em voo|O andorinhão passa meses no ar.
+1|Ordena os animais pelo tamanho adulto, do menor para o maior|Joaninha|Rã|Raposa|Urso|A joaninha come muitos pulgões.
+1|Ordena pelo tamanho, do mais pequeno para o maior|Aldeia|Cidade|País|Continente|Há países mais pequenos do que muitas cidades.
+0|Ordena os planetas pelo tamanho, do menor para o maior|Vénus|Neptuno|Saturno|Júpiter|Neptuno é quase quatro vezes mais largo do que a Terra.
+1|Ordena as etapas de fazer pão, do início para o fim|Semear o trigo|Moer o grão|Amassar|Cozer no forno|Antes de cozer, a massa costuma levedar.
 `;
 // Quem do grupo (só no público Amigos)
 const QUEM = ['Quem sobreviveria mais tempo numa ilha deserta?', 'Quem chega sempre atrasado?', 'Quem ganharia um concurso de cultura geral na televisão?', 'Quem adormece primeiro numa festa?', 'Quem seria o primeiro a fugir num filme de terror?', 'Quem gasta mais tempo a escolher no menu?', 'Quem tem mais probabilidade de ficar famoso?', 'Quem perde o telemóvel mais vezes?', 'Quem seria o melhor detetive?', 'Quem fala sozinho?', 'Quem adotaria dez gatos?', 'Quem daria o melhor presidente?'];
