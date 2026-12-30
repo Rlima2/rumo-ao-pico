@@ -3886,4 +3886,115 @@ COM|0|Que pão de milho português tem côdea rija e miolo denso?|Broa|Cacete|Bo
 COM|1|De que região é o doce "pastel de Tentúgal"?|Coimbra|Algarve|Açores|Trás-os-Montes|A massa é esticada até ficar quase transparente.
 COM|1|Qual é o doce tradicional de Sintra feito com queijo fresco?|Queijada|Travesseiro|Pudim|Trouxa|Os travesseiros são outra especialidade da vila.
 COM|0|Que doce conventual em forma de vagem é feito de ovos em Abrantes?|Palha de Abrantes|Ovos moles|Lampreia de ovos|Fio de ovos|A palha é feita de fios de ovos.
+ART|0|Que pintor inglês ficou célebre pelo mar, pela luz e pelas tempestades?|Turner|Constable|Gainsborough|Hogarth|O seu retrato está na nota de 20 libras.
+ART|0|Que pintor flamengo, "o Velho", enchia os quadros de aldeões?|Bruegel|Vermeer|Rubens|Frans Hals|Os filhos também foram pintores.
+ART|0|Quem é o homem com a forquilha no quadro "American Gothic"?|Um agricultor|Um ferreiro|Um pescador|Um padeiro|Os modelos foram a irmã do pintor e o seu dentista.
+ART|0|Que pintora americana ficou famosa por flores gigantes e ossos do deserto?|Georgia O'Keeffe|Mary Cassatt|Tamara de Lempicka|Joan Mitchell|Viveu muitos anos no Novo México.
+ART|0|Que artista japonesa é famosa pelas bolinhas e salas de espelhos?|Yayoi Kusama|Yoko Ono|Mariko Mori|Takashi Murakami|Vive por opção num hospital psiquiátrico e sai para o seu estúdio.
+ART|0|Que escultor francês desenhou o "Cristo Redentor" do Rio?|Paul Landowski|Rodin|Bartholdi|Maillol|A estátua tem cerca de 30 metros sem o pedestal.
+ART|0|Quem esculpiu a Estátua da Liberdade?|Bartholdi|Eiffel|Rodin|Houdon|Gustave Eiffel desenhou a estrutura de ferro interior.
+ART|0|Que escultura em Copenhaga representa uma personagem de Andersen?|A Pequena Sereia|O Soldadinho de Chumbo|O Patinho Feio|A Rainha da Neve|É bastante mais pequena do que muitos turistas esperam.
+ART|0|Que monumento de Lisboa tem a forma de uma caravela com navegadores?|Padrão dos Descobrimentos|Torre de Belém|Arco da Rua Augusta|Elevador de Santa Justa|A figura da frente é o Infante D. Henrique.
+ART|1|Que animal esculpido pode ver-se num canto da Torre de Belém?|Um rinoceronte|Um leão alado|Um golfinho|Um elefante|Lembra o rinoceronte que chegou a Lisboa em 1515.
+ART|0|Que "moda" artística curvilínea, com flores, floresceu por volta de 1900?|Arte Nova|Arte Déco|Rococó|Bauhaus|Aveiro tem várias fachadas assim.
+ART|0|Que arte japonesa conserta cerâmica partida com ouro?|Kintsugi|Ikebana|Sumi-e|Netsuke|A ideia é mostrar as cicatrizes em vez de as esconder.
+ART|1|Qual é a arte japonesa dos arranjos de flores?|Ikebana|Origami|Kintsugi|Haiku|Valoriza o espaço vazio tanto como as flores.
+ART|0|Que arte decorativa usa pedaços de vidro colorido unidos por chumbo?|Vitral|Mosaico|Esmalte|Tapeçaria|Muitas catedrais contavam histórias aos que não sabiam ler.
+ART|0|Que tapeçaria medieval conta a conquista de Inglaterra em 1066?|A de Bayeux|A de Pastrana|A de Arras|A de Angers|Na verdade é um bordado com quase 70 metros.
+ART|0|Que cidade espanhola guarda tapeçarias sobre as conquistas de Afonso V no Norte de África?|Pastrana|Toledo|Burgos|Salamanca|Há cópias em Guimarães.
+ART|1|Qual é o nome do submarino do Capitão Nemo?|Nautilus|Titan|Argo|Poseidon|O nome serve também a um molusco com concha em espiral.
+ART|0|Que escritora americana quase não saía de casa e deixou centenas de poemas na gaveta?|Emily Dickinson|Sylvia Plath|Louisa Alcott|Edith Wharton|Só uma pequena parte saiu em vida dela.
+ART|1|Como se chama o pirata sem uma perna em "A Ilha do Tesouro"?|Long John Silver|Barba Negra|Capitão Gancho|Billy Bones|O papagaio dele chama-se Capitão Flint.
+ART|1|Que personagem de "Alice" desaparece deixando só o sorriso?|O Gato de Cheshire|O Coelho Branco|A Lagarta|O Chapeleiro|O sorriso é a última coisa a desaparecer.
+ART|0|Que compositor checo escreveu a "Sinfonia do Novo Mundo"?|Dvořák|Smetana|Janáček|Mahler|Neil Armstrong levou uma gravação para a Lua.
+ART|0|Que compositor russo escreveu o "Voo do Moscardo"?|Rimsky-Korsakov|Mussorgsky|Borodin|Shostakovich|É famoso por ser tocado muito depressa.
+ART|0|Que compositor inglês escreveu a suite "Os Planetas"?|Holst|Elgar|Britten|Vaughan Williams|A suite não inclui a Terra.
+ART|1|Que cor se obtém ao juntar branco a vermelho?|Cor-de-rosa|Laranja|Roxo|Castanho|Juntar branco a uma cor chama-se fazer um "tom pastel" ou claro.
+ART|1|Como se chama a tábua onde o pintor mistura as tintas?|Paleta|Cavalete|Espátula|Moldura|Também chamamos "paleta" a um conjunto de cores.
+ART|1|Que suporte de madeira segura a tela enquanto se pinta?|Cavalete|Estirador|Tripé de foto|Bastidor|A palavra é um diminutivo de cavalo.
+ART|0|Que pintor holandês pintou "A Leiteira"?|Vermeer|Rembrandt|Jan Steen|Pieter de Hooch|São-lhe atribuídos menos de 40 quadros.
+ART|0|Em que posição Miguel Ângelo pintou o teto da Capela Sistina?|De pé, com a cabeça para trás|Deitado de costas|Sentado numa cadeira|De joelhos|Queixou-se disso num poema com um desenho de si próprio.
+ART|0|Que rei francês levou Leonardo da Vinci para França?|Francisco I|Luís XIV|Henrique IV|Carlos Magno|Leonardo viveu os últimos anos perto do castelo de Amboise.
+ECR|0|Que filme usou pela primeira vez o efeito "bullet time" de forma famosa?|Matrix|Blade Runner|Tron|O Exterminador 2|Várias câmaras disparavam em sequência à volta do ator.
+ECR|0|Em "O Padrinho", que animal aparece cortado na cama de um produtor?|Um cavalo|Um cão|Um boi|Um porco|A cabeça usada era verdadeira, obtida num matadouro.
+ECR|0|Que ator de "O Padrinho" pôs algodão nas bochechas para o teste do papel?|Marlon Brando|Al Pacino|Robert Duvall|James Caan|Queria parecer um buldogue.
+ECR|0|Que realizador de "Pulp Fiction" também aparece a representar nos próprios filmes?|Quentin Tarantino|Martin Scorsese|Ridley Scott|David Lynch|Antes de realizar trabalhou num clube de vídeo.
+ECR|0|Que realizador fez "2001: Odisseia no Espaço"?|Stanley Kubrick|Ridley Scott|George Lucas|Andrei Tarkovsky|O filme saiu antes de o homem chegar à Lua.
+ECR|1|Que robô dourado fala muitas línguas em "Guerra das Estrelas"?|C-3PO|R2-D2|BB-8|K-2SO|Diz conhecer mais de seis milhões de formas de comunicação.
+ECR|0|Como se chama a nave de Han Solo?|Falcão Milenar|Estrela da Morte|Enterprise|Nostromo|O contorno terá sido inspirado num hambúrguer.
+ECR|0|Que personagem de "O Senhor dos Anéis" foi feita com captura de movimentos de Andy Serkis?|Gollum|Legolas|Gimli|Saruman|Serkis também deu movimento a King Kong.
+ECR|1|Em "Harry Potter", qual é o desporto jogado em vassouras?|Quidditch|Xadrez mágico|Duelo|Torneio dos Três|Hoje há equipas reais que o jogam, sem voar.
+ECR|1|Que forma tem a cicatriz de Harry Potter?|Raio|Estrela|Lua|Cruz|A autora disse que queria um sinal fácil de desenhar.
+ECR|0|Que ator faz de Wolverine na saga "X-Men"?|Hugh Jackman|Chris Evans|Ryan Reynolds|Russell Crowe|Não foi a primeira escolha para o papel.
+ECR|0|Que ator faz de Homem de Ferro no universo Marvel?|Robert Downey Jr.|Chris Hemsworth|Mark Ruffalo|Tom Hiddleston|A frase final do primeiro filme foi em parte improvisada.
+ECR|1|Qual é o planeta natal do Super-Homem?|Krypton|Vulcano|Marte|Asgard|A kriptonite é o que mais o enfraquece.
+ECR|0|Que série de ficção científica tem a frase "Audaciosamente indo onde ninguém foi"?|Star Trek|Galáctica|Babylon 5|Stargate|A nave chama-se Enterprise.
+ECR|0|Que série dos anos 90 tinha agentes a investigar o paranormal, Mulder e Scully?|Ficheiros Secretos|Twin Peaks|CSI|Buffy|O lema era "A verdade anda por aí".
+ECR|0|Que série de David Lynch pergunta "Quem matou Laura Palmer?"|Twin Peaks|Lost|Dark|Broadchurch|A dúvida prendeu o público no início dos anos 90.
+ECR|0|Que telenovela brasileira foi a primeira a passar em Portugal, em 1977?|Gabriela|O Astro|Roque Santeiro|Escrava Isaura|Consta que o país parava para a ver.
+ECR|0|Que primeira telenovela portuguesa estreou em 1982?|Vila Faia|Origens|Chuva na Areia|Palavras Cruzadas|Foi um enorme êxito na RTP.
+ECR|0|Na série "Friends", como se chama o café onde se juntam?|Central Perk|MacLaren's|Monk's|Luke's|O sofá laranja tornou-se um símbolo.
+ECR|1|Como se chama o livro desenhado que mostra um filme plano a plano antes de filmar?|Storyboard|Guião|Genérico|Claquete|Os estúdios Disney popularizaram-no nos anos 30.
+ECR|0|Como se chama a lista de nomes que passa no fim de um filme?|Genérico|Guião|Cartaz|Trailer|Alguns filmes escondem cenas depois dela.
+ECR|0|Porque se chama "trailer" à apresentação de um filme?|Passava depois do filme|Era levada num reboque|Era o nome do inventor|Vinha com o bilhete|"Trail" significa ir atrás.
+ECR|0|Quantas imagens por segundo tem o cinema tradicional?|24|12|50|100|Na televisão europeia usam-se 25.
+DES|0|No futevólei, que parte do corpo não se pode usar?|As mãos|A cabeça|O peito|Os pés|Nasceu nas praias do Rio de Janeiro.
+DES|1|Que peça de xadrez é a mais poderosa?|A rainha|O rei|A torre|O bispo|A rainha só ganhou esse poder no final da Idade Média.
+DES|1|No xadrez, o que acontece a um peão que chega ao fim do tabuleiro?|É promovido|Sai do jogo|Volta ao início|Fica preso|Quase sempre é trocado por uma rainha.
+DES|0|Que campeão russo de xadrez perdeu contra o computador Deep Blue em 1997?|Kasparov|Karpov|Kramnik|Spassky|Foi um marco na inteligência artificial.
+DES|1|No jogo das damas, como se chama a peça que chega ao fim do tabuleiro?|Dama|Torre|Rainha-mãe|Peão duplo|Passa a poder andar para trás.
+DES|1|No dominó tradicional, quantas peças tem o jogo completo?|28|21|32|52|Vão do duplo zero ao duplo seis.
+DES|1|Quantas cartas tem um baralho francês, sem jokers?|52|40|48|56|A sueca portuguesa usa só 40.
+DES|1|Num dado comum, quanto somam duas faces opostas?|7|6|8|5|O 1 está do lado oposto ao 6.
+DES|0|Que professor de arquitetura húngaro inventou um cubo de cores famoso?|Ernő Rubik|László Bíró|Dénes Gábor|John von Neumann|Demorou cerca de um mês a resolver o próprio cubo.
+DES|0|Em que jogo de mesa se descobre o assassino, a arma e o local?|Cluedo|Risco|Trivial|Party|Nos EUA chama-se Clue.
+DES|1|Em que jogo se conquistam territórios num mapa com dados?|Risco|Scrabble|Cluedo|Damas|O criador foi um realizador de cinema francês.
+DES|0|Que jogo de palavras foi inventado por um arquiteto desempregado, Alfred Butts?|Scrabble|Boggle|Pictionary|Tabu|Contou letras em jornais para definir os pontos.
+DES|0|Que brinquedo dinamarquês deve o nome a "brincar bem"?|Lego|Playmobil|Meccano|Duplo Brio|A empresa começou a fazer brinquedos de madeira.
+DES|1|O que o ioiô faz quando "dorme" na ponta do fio?|Gira sem subir|Muda de cor|Faz barulho|Para de rodar|É o truque base de muitos outros.
+DES|0|Nos dardos ou no tiro, como se diz acertar mesmo no centro?|Fazer mosca|Fazer um strike|Fazer um ás|Fazer um eagle|Em inglês o centro do alvo é o "olho do touro".
+DES|0|No atletismo, como se chama o atleta que marca o ritmo nas provas longas?|Lebre|Gato|Raposa|Galgo|Muitas vezes abandona a meio da prova.
+DES|0|No salto em comprimento, onde aterra o atleta?|Numa caixa de areia|Num colchão|Na água|Na relva|A marca conta a partir do ponto mais próximo da tábua.
+DES|1|No salto em altura, o que acontece se a barra cair?|A tentativa é nula|Conta na mesma|Repete logo|Ganha um ponto|Três falhas seguidas eliminam o atleta.
+DES|0|Que lançamento do atletismo usa um prato achatado?|Disco|Peso|Martelo|Dardo|Já se lançava na Grécia antiga.
+DES|1|Que prova se corre com um testemunho por quatro atletas?|Estafeta|Maratona|Barreiras|Marcha|A passagem tem de ser feita numa zona marcada.
+DES|0|Na marcha atlética, o que não se pode fazer?|Ter os dois pés no ar|Balançar os braços|Olhar para trás|Beber água|Há juízes a vigiar a técnica.
+DES|1|Que desporto se faz em cavalos, com saltos e acrobacias sobre o dorso?|Volteio|Polo|Turfe|Tourada|O cavalo anda em círculo, guiado por uma corda.
+DES|0|Em que modalidade se distinguiu a portuguesa Telma Monteiro?|Judo|Taekwondo|Esgrima|Ginástica|Ganhou bronze no Rio 2016.
+DES|0|Que ciclistas portugueses ganharam ouro na pista em Paris 2024 na madison?|Iúri Leitão e Rui Oliveira|Rui Costa e João Almeida|Ivo Oliveira e Nelson Oliveira|António Morgado e Daniel Lima|Foi a primeira medalha de ouro portuguesa no ciclismo.
+DES|1|No basquetebol, como se chama meter a bola no cesto por cima, com a mão no aro?|Afundanço|Gancho|Ressalto|Passe picado|A NBA tem um concurso só para isto.
+DES|0|No ciclismo, o que é a "fuga"?|Sair à frente do pelotão|Desistir da prova|Cair numa curva|Trocar de bicicleta|Muitas fugas são apanhadas perto da meta.
+DES|1|No futebol, o que é um "autogolo"?|Marcar na própria baliza|Marcar de penálti|Marcar do meio-campo|Golo anulado|Conta para a equipa adversária.
+DES|1|Quantas cordas rodeiam normalmente um ringue de boxe?|Quatro|Duas|Seis|Uma|Os cantos neutros são usados durante a contagem.
+DES|0|Qual é a cor da luz que indica um toque válido de um dos lados na esgrima?|Vermelha ou verde|Azul ou amarela|Roxa ou branca|Laranja ou preta|A luz branca assinala um toque fora da zona válida.
+COM|1|Que fruto tem uma "coroa" de folhas no topo e casca aos losangos?|Ananás|Manga|Coco|Papaia|Pode plantar-se a coroa e nasce um novo pé.
+COM|1|De que árvore se colhem as azeitonas?|Oliveira|Sobreiro|Amendoeira|Nogueira|Algumas oliveiras portuguesas têm mais de mil anos.
+COM|1|Que fruto grande e laranja se enche de luz no Halloween?|Abóbora|Melão|Beringela|Pepino|Nos EUA cultivam-se abóboras gigantes de centenas de quilos.
+COM|0|De que é feito o doce de chila, muito usado em doçaria conventual?|De um tipo de abóbora|De figo|De marmelo|De pera|Os fios parecem cabelo de anjo.
+COM|1|De que fruto se faz a marmelada?|Marmelo|Maçã|Pera|Pêssego|A palavra inglesa "marmalade" veio daqui, mas lá é de citrinos.
+COM|0|Que fruta laranja muito mole se come no outono e pode "travar" a boca?|Dióspiro|Nêspera|Alperce|Tangerina|Os taninos das frutas verdes dão a sensação de secura.
+COM|1|Que fruto seco se apanha em ouriços cheios de picos?|Castanha|Noz|Avelã|Bolota|Antes da batata era um alimento base em muitas zonas.
+COM|0|Que fruto era usado em muitas zonas para fazer pão e alimentar porcos ibéricos?|Bolota|Castanha-d'água|Pinhão|Alfarroba|O presunto de bolota vem de porcos criados em montado.
+COM|0|A palavra "quilate" vem das sementes de que árvore?|Alfarrobeira|Oliveira|Amendoeira|Pinheiro|Os gregos chamavam "keration" ao grão.
+COM|0|De que planta vem a pinha que dá pinhões?|Pinheiro-manso|Cipreste|Cedro|Sobreiro|Os pinhões demoram três anos a amadurecer.
+COM|0|Qual é o nome do fungo muito caro que se procura com cães ou porcos?|Trufa|Cogumelo-ostra|Shiitake|Portobello|Crescem debaixo da terra, junto a raízes.
+COM|1|O que é um cogumelo?|Um fungo|Um legume|Uma raiz|Uma semente|Está mais próximo dos animais que das plantas.
+COM|0|Que fermento faz o pão crescer e é um ser vivo?|Levedura|Bactéria do iogurte|Bolor|Amido|A levedura liberta dióxido de carbono.
+COM|0|Que gás faz as bolhas no pão e no champanhe?|Dióxido de carbono|Oxigénio|Hélio|Azoto|No pão, o álcool evapora-se no forno.
+COM|0|Que parte do ovo faz o merengue?|A clara|A gema|A casca|A membrana|Uma gota de gema estraga a montagem das claras.
+COM|1|O que mantém a maionese unida, vindo do ovo?|A lecitina da gema|A casca|A clara crua|O sal|É um emulsionante que junta óleo e água.
+COM|0|Que acontece à maçã cortada que fica castanha?|Oxida|Apodrece logo|Fermenta|Queima|Um pouco de sumo de limão atrasa a mudança.
+COM|0|Que fruta liberta um gás que amadurece outras à volta?|Maçã|Limão|Uva|Morango|O gás é o etileno.
+COM|1|Que fruto seco é uma "semente" que se mastiga na Nutella?|Avelã|Noz|Caju|Pistácio|A Turquia é um grande produtor de avelãs.
+COM|0|A Nutella nasceu em Itália quando faltava que ingrediente?|Cacau|Açúcar|Leite|Manteiga|As avelãs ajudavam a render o pouco cacau.
+COM|1|Que país é famoso pelos pralinés e bombons recheados?|Bélgica|Grécia|Noruega|Irlanda|O praliné foi criado por um pasteleiro de Bruxelas.
+COM|0|O nome "hambúrguer" vem de que cidade?|Hamburgo|Berlim|Humber|Harburg|"Burger" nada tem a ver com presunto ("ham").
+COM|0|Que sopa fria russa ou ucraniana é vermelha graças à beterraba?|Borsch|Solyanka|Okroshka|Shchi|Há versões quentes e frias.
+COM|0|Que prato italiano de sobremesa significa "nata cozida"?|Panna cotta|Zabaione|Semifreddo|Affogato|Leva gelatina para ficar firme.
+COM|1|Como se chama o gelado "afogado" em café?|Affogato|Frappé|Granita|Tiramisu|"Affogato" quer dizer afogado.
+COM|0|Que sobremesa gelada italiana é de gelo raspado com sabor a fruta?|Granita|Sorvete|Gelato|Cassata|É muito popular na Sicília.
+COM|0|Que doce japonês leva pasta de feijão dentro de duas panquecas?|Dorayaki|Mochi|Wagashi|Taiyaki|É o doce favorito do gato Doraemon.
+COM|0|Que fruta japonesa quadrada se vende como oferta?|Melancia|Maçã|Pera|Laranja|Crescem dentro de caixas de vidro.
+COM|0|Que carne japonesa é famosa pelo marmoreado de gordura?|Wagyu|Iberico|Angus|Charolesa|Kobe é um dos tipos mais conhecidos.
+COM|0|O que é o "kefir"?|Leite fermentado|Queijo fresco|Pão azedo|Sumo de couve|Faz-se com "grãos" que são colónias de micróbios.
 `;
