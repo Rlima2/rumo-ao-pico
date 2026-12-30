@@ -124,7 +124,6 @@ const CENAS = {
 function pergunta(s, vista, meu, eu) {
   const r = RONDAS[s.ronda], tipo = r[3], q = s.q, revela = s.fase === 'resposta';
   const joga = eu && !revela && !eu.feito;
-  const mostraTexto = vista !== 'comando';
   const cab = el('p', { className: 'cab' }, r[1] + ' ' + r[0] + ' · ' + (s.ronda === 'piramide' ? 'pergunta ' + s.n : s.n + '/' + s.total + (s.tema && tipo === 'mc' || s.tema && tipo === 'vf' ? ' · ' + TEMAS[s.tema][0] : '')));
   let texto = el('h2', { className: tipo === 'emo' ? 'enunciado emojis' : 'enunciado' }, q.texto);
   if (tipo === 'pis') {
@@ -163,7 +162,7 @@ function pergunta(s, vista, meu, eu) {
   const depois = revela && el('aside', {},
     eu ? el('strong', {}, eu.ok ? (eu.ganho ? '+' + eu.ganho + ' pts!' : 'Certo!') : eu.ganho ? eu.ganho + ' pts' : 'Desta vez não.') : null,
     q.sabia && el('p', {}, el('b', {}, 'Sabias que… '), q.sabia));
-  return [cab, mostraTexto || revela ? texto : null, ajudas, opcoes, eu && eu.feito && !revela ? espera('Resposta enviada!') : null, depois, s.ronda === 'piramide' && vista !== 'comando' ? piramide(s) : null];
+  return [cab, texto, ajudas, opcoes, eu && eu.feito && !revela ? espera('Resposta enviada!') : null, depois, s.ronda === 'piramide' && vista !== 'comando' ? piramide(s) : null];
 }
 
 function revelarLetras(alvo, texto, s) {
