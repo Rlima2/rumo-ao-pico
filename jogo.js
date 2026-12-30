@@ -27,11 +27,11 @@ function montarBanco(escolha, vf, emoji, pistas, ordem, quem) {
     vf: linhas(vf).map(([tema, k, q, v, sabia]) => ({ tema, k: k === '1', q, ops: v === 'V' ? ['Verdade', 'Treta'] : ['Treta', 'Verdade'], sabia })),
     emo: linhas(emoji).map(([k, q, ...r]) => ({ k: k === '1', q, ops: r.slice(0, 4), sabia: r[4] })),
     pis: linhas(pistas).map(([k, a, b, c, ...r]) => ({ k: k === '1', q: a, pistas: [a, b, c], ops: r.slice(0, 4), sabia: r[4] })),
-    ord: linhas(ordem).map(([k, q, ...r]) => ({ k: k === '1', q, ops: r.slice(0, 4), sabia: r[4] })),
+    ord: linhas(ordem).map(([k, q, ...r]) => ({ id: q + ' ' + r.slice(0, 4).join(' '), k: k === '1', q, ops: r.slice(0, 4), sabia: r[4] })),
     quem: quem.map(q => ({ k: true, q }))
   };
 }
-const chave = it => it.pistas ? it.pistas.join(' ') : it.q;
+const chave = it => it.id || (it.pistas ? it.pistas.join(' ') : it.q); // ordenar repete enunciados
 
 // Escolhe 1 pergunta: nunca usada primeiro, depois a usada há mais tempo. historico: chaves, da mais antiga para a mais recente.
 function tirar(lista, historico, { publico = 'geral', tema = null } = {}) {

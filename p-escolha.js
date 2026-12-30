@@ -173,4 +173,254 @@ DES|1|Em que desporto se usa a palavra "love" para zero?|Ténis|Golfe|Râguebi|B
 COM|1|Que fruta flutua por ter cerca de um quarto de ar?|Maçã|Uva|Banana|Manga|Por isso se pode brincar a apanhá-las numa bacia.
 COM|0|De que planta vem a baunilha?|De uma orquídea|De um feijoeiro|De uma palmeira|De um cato|Fora do México, muitas vezes é polinizada à mão.
 COM|1|Que país é o maior produtor de café?|Brasil|Colômbia|Etiópia|Vietname|A lenda diz que o café foi descoberto graças a cabras agitadas.
+GEO|0|Qual é o único mar do mundo sem costa em terra firme?|Mar dos Sargaços|Mar de Coral|Mar da Arábia|Mar de Tasman|Os seus limites são correntes oceânicas, não praias.
+GEO|1|Que país está totalmente rodeado pela África do Sul?|Lesoto|Essuatíni|Botsuana|Maláui|Todo o Lesoto fica a mais de mil metros de altitude.
+GEO|0|Que país do Pacífico tem ilhas nos quatro hemisférios?|Quiribáti|Fiji|Samoa|Tonga|Fica dos dois lados do equador e do meridiano dos 180°.
+GEO|1|Em que país fica o Salar de Uyuni, um enorme deserto de sal?|Bolívia|Chile|Peru|Argentina|Com água da chuva, transforma-se num espelho gigante.
+GEO|0|Que cidade é a capital da Mongólia?|Ulã Bator|Astana|Bisqueque|Tasquente|É considerada a capital mais fria do mundo.
+GEO|1|Que país tem a capital chamada Camberra?|Austrália|Nova Zelândia|Canadá|África do Sul|Camberra foi criada para resolver a rivalidade entre Sydney e Melbourne.
+GEO|0|Que rio atravessa a cidade de Budapeste?|Danúbio|Vístula|Reno|Elba|Separa Buda, nas colinas, de Peste, na planície.
+GEO|0|Que país tem três capitais oficiais?|África do Sul|Suíça|Bolívia|Malásia|São Pretória, Cidade do Cabo e Bloemfontein.
+GEO|1|Em que país fica o monte Kilimanjaro?|Tanzânia|Quénia|Etiópia|Uganda|É a montanha mais alta de África e tem glaciares a encolher.
+GEO|0|Que estreito separa a Ásia da América do Norte?|Estreito de Bering|Estreito de Malaca|Estreito de Ormuz|Estreito de Magalhães|No meio há duas ilhas com quase um dia de diferença horária.
+GEO|0|Que mar interior encolheu drasticamente por causa da rega de algodão?|Mar de Aral|Mar Cáspio|Mar Negro|Mar de Azov|Há barcos encalhados no que hoje é deserto.
+GEO|1|Que país tem forma comprida e estreita, ao longo do Pacífico sul-americano?|Chile|Peru|Equador|Colômbia|Tem mais de 4000 km de comprimento.
+GEO|0|Só dois países estão a dois países do mar: o Usbequistão e qual?|Listenstaine|Andorra|Áustria|Mongólia|São os dois únicos países duplamente sem mar.
+GEO|1|Que país europeu é famoso por ter milhares de géiseres e vulcões no meio do gelo?|Islândia|Dinamarca|Finlândia|Irlanda|A palavra "géiser" vem de Geysir, um lugar islandês.
+GEO|0|Em que país fica a cidade de Samarcanda?|Usbequistão|Irão|Turquemenistão|Tajiquistão|Foi uma paragem célebre da Rota da Seda.
+GEO|0|Que ilha é partilhada entre o Haiti e a República Dominicana?|Hispaniola|Cuba|Jamaica|Porto Rico|Foi uma das primeiras ilhas onde Colombo desembarcou.
+GEO|1|Que país asiático tem um dragão na bandeira?|Butão|Nepal|Mongólia|Camboja|O Butão chama-se a si próprio "Terra do Dragão do Trovão".
+GEO|0|Que país mede o progresso pela "Felicidade Interna Bruta"?|Butão|Dinamarca|Costa Rica|Finlândia|A ideia foi lançada pelo rei nos anos 70.
+GEO|1|Em que país fica a cidade de Marraquexe?|Marrocos|Argélia|Tunísia|Egito|A cidade é chamada "a vermelha" pela cor das paredes.
+GEO|0|A que país pertencem as ilhas Galápagos?|Equador|Peru|Chile|Colômbia|O nome vem das tartarugas gigantes que lá vivem.
+GEO|0|Que cidade é conhecida por ter sido chamada Bizâncio e Constantinopla?|Istambul|Atenas|Antioquia|Ancara|Mudou de nome várias vezes ao longo de 2500 anos.
+GEO|1|Com quantos países tem Portugal fronteira terrestre?|Um|Dois|Três|Nenhum|A fronteira com Espanha é das mais antigas da Europa.
+GEO|0|Qual é a língua oficial de Cabo Verde e de Timor-Leste, além das locais?|Português|Francês|Inglês|Espanhol|Timor-Leste tem também o tétum como língua oficial.
+GEO|0|Que país da África central tem o espanhol como língua oficial?|Guiné Equatorial|Gabão|Camarões|Chade|Também o francês e o português são oficiais lá.
+GEO|0|Em que país fica o deserto de Atacama, um dos mais secos da Terra?|Chile|México|Namíbia|Austrália|Há zonas onde passam anos sem chuva digna desse nome.
+GEO|0|Que país asiático tem um mapa comparado à cabeça de um elefante?|Tailândia|Filipinas|Japão|Sri Lanka|A "tromba" estende-se para sul, pela península malaia.
+GEO|0|Que ilha é a maior do Mediterrâneo?|Sicília|Sardenha|Chipre|Creta|O Etna fica lá e é um dos vulcões mais ativos do mundo.
+GEO|1|Em que continente fica o rio Mississípi?|América do Norte|América do Sul|África|Ásia|Mark Twain fez dele o cenário de Huckleberry Finn.
+GEO|0|Que país é formado por mais de 17 mil ilhas?|Indonésia|Filipinas|Japão|Maldivas|É também o maior país-arquipélago do mundo.
+GEO|0|Que país do Índico é o mais plano e baixo do mundo?|Maldivas|Seicheles|Maurícia|Comores|O ponto mais alto tem poucos metros.
+GEO|1|Que cidade tem uma estátua do Cristo Redentor no alto do Corcovado?|Rio de Janeiro|São Paulo|Salvador|Brasília|A estátua é revestida de pequenos triângulos de pedra-sabão.
+GEO|0|Que microestado fica no alto de uma montanha, rodeado por Itália?|São Marinho|Mónaco|Malta|Andorra|Diz-se ser a república mais antiga que ainda existe.
+CIE|0|Qual é a maior célula do corpo humano?|O óvulo|O glóbulo vermelho|O espermatozoide|O glóbulo branco|Quase se consegue ver a olho nu.
+CIE|0|Que elemento tem o símbolo Fe?|Ferro|Flúor|Fósforo|Frâncio|Vem do latim "ferrum".
+CIE|0|Que elemento tem o símbolo Au?|Ouro|Prata|Alumínio|Argónio|Au vem de "aurum", em latim.
+CIE|0|Que elemento tem o símbolo Na?|Sódio|Níquel|Néon|Azoto|A letra vem do latim "natrium".
+CIE|1|Quantos ossos tem, em regra, um adulto?|206|106|306|506|Os bebés nascem com cerca de 300, que depois se fundem.
+CIE|0|Que cientista propôs as três leis do movimento?|Isaac Newton|Galileu|Kepler|Descartes|Publicou-as nos "Principia", em 1687.
+CIE|0|Quem chegou à seleção natural na mesma época que Darwin?|Alfred Russel Wallace|Gregor Mendel|Lamarck|Thomas Huxley|Wallace e Darwin apresentaram a ideia juntos em 1858.
+CIE|0|Que monge estudou ervilhas e fundou a genética?|Gregor Mendel|Louis Pasteur|Robert Hooke|Carl Lineu|O seu trabalho foi ignorado durante mais de 30 anos.
+CIE|1|O que faz a fotossíntese nas plantas?|Produz alimento com luz|Absorve sal do solo|Aquece as raízes|Liberta azoto|E liberta o oxigénio que respiramos.
+CIE|1|Como se chama o pigmento verde das folhas?|Clorofila|Melanina|Hemoglobina|Caroteno|Absorve sobretudo luz vermelha e azul.
+CIE|0|Que cientista descobriu a radioatividade em 1896?|Henri Becquerel|Ernest Rutherford|Wilhelm Röntgen|Niels Bohr|Descobriu-a por acaso, com sais de urânio numa gaveta.
+CIE|0|Quem descobriu os raios X?|Wilhelm Röntgen|Marie Curie|Nikola Tesla|Max Planck|A primeira radiografia famosa foi a mão da sua mulher.
+CIE|1|Que aparelho usamos para ver estrelas distantes?|Telescópio|Microscópio|Periscópio|Estetoscópio|Galileu usou um para descobrir luas de Júpiter.
+CIE|0|Quantas luas principais de Júpiter descobriu Galileu em 1610?|Quatro|Duas|Sete|Dez|São Io, Europa, Ganimedes e Calisto.
+CIE|0|Que lua de Júpiter tem vulcões muito ativos?|Io|Europa|Calisto|Ganimedes|É o corpo com mais atividade vulcânica do Sistema Solar.
+CIE|0|Que lua de Saturno tem lagos de metano líquido?|Titã|Encélado|Reia|Mimas|Tem também chuva de metano.
+CIE|1|Que astro provoca as marés, em conjunto com o Sol?|A Lua|Marte|Vénus|Júpiter|A Lua pesa mais nas marés do que o Sol, por estar perto.
+CIE|0|Em que camada da atmosfera está a maior parte do ozono?|Estratosfera|Troposfera|Mesosfera|Exosfera|A camada de ozono absorve grande parte dos raios ultravioleta.
+CIE|0|Em que planeta o Sol nasce a oeste?|Vénus|Marte|Mercúrio|Saturno|Roda no sentido contrário ao da maioria dos planetas.
+CIE|1|O que é um ano-luz?|Uma distância|Um tempo|Um brilho|Uma energia|São cerca de 9,46 biliões de quilómetros.
+CIE|0|Que partícula do átomo tem carga negativa?|Eletrão|Protão|Neutrão|Fotão|J. J. Thomson descobriu-o em 1897.
+CIE|0|A que temperatura, em Celsius, fica o zero absoluto?|-273,15 °C|-100 °C|-459 °C|-1000 °C|Abaixo disso não se pode descer.
+CIE|0|A que temperatura Celsius e Fahrenheit marcam o mesmo número?|-40|0|-18|100|É a única temperatura em que as duas escalas coincidem.
+CIE|1|O que é o ADN?|A molécula com os genes|Uma vitamina|Um tipo de gordura|Uma hormona|A forma de dupla hélice foi descrita em 1953.
+CIE|0|De que cientista era o laboratório da "Fotografia 51" do ADN?|Rosalind Franklin|Barbara McClintock|Lise Meitner|Dorothy Hodgkin|Morreu antes de o Nobel da descoberta ser atribuído.
+CIE|0|Qual é a glândula que regula o metabolismo, no pescoço?|Tiroide|Hipófise|Pâncreas|Suprarrenal|Tem a forma de uma borboleta.
+CIE|1|Que órgão filtra o sangue e produz a urina?|Rim|Fígado|Baço|Bexiga|Os rins filtram o sangue inteiro muitas vezes por dia.
+CIE|0|Que hormona baixa o açúcar no sangue?|Insulina|Adrenalina|Melatonina|Testosterona|Foi isolada no Canadá, em 1921.
+CIE|0|Que hormona ajuda o corpo a preparar-se para dormir?|Melatonina|Dopamina|Cortisol|Oxitocina|A luz à noite reduz a sua produção.
+CIE|0|Que número não tem representação em numeração romana?|Zero|Mil|Quinhentos|Cem|Os romanos não tinham símbolo para o zero.
+CIE|1|Qual é o único número primo par?|2|4|6|8|Todos os outros pares dividem-se por 2.
+CIE|1|Como se chama quem estuda os fósseis?|Paleontólogo|Arqueólogo|Geógrafo|Antropólogo|Os arqueólogos estudam os vestígios humanos, não os dinossauros.
+HIS|0|Em que ano chegou Vasco da Gama à Índia por mar?|1498|1492|1500|1522|Chegou a Calecute após quase um ano de viagem.
+HIS|1|Quem comandou a primeira frota portuguesa a chegar ao Brasil, em 1500?|Pedro Álvares Cabral|Vasco da Gama|Bartolomeu Dias|Fernão de Magalhães|A carta de Pero Vaz de Caminha descreveu o que viu.
+HIS|0|Que tratado dividiu o mundo entre Portugal e Castela em 1494?|Tratado de Tordesilhas|Tratado de Alcanizes|Tratado de Methuen|Tratado de Versalhes|A linha passava a 370 léguas de Cabo Verde.
+HIS|0|Que tratado de 1297 definiu a fronteira entre Portugal e Castela?|Tratado de Alcanizes|Tratado de Zamora|Tratado de Tordesilhas|Tratado de Utreque|É uma das fronteiras mais antigas e estáveis da Europa.
+HIS|0|Em que batalha, em 1385, Portugal garantiu a independência?|Aljubarrota|Ourique|Atoleiros|Salado|O Mosteiro da Batalha foi erguido em agradecimento.
+HIS|1|Que flor deu nome à revolução portuguesa de 1974?|Cravo|Rosa|Tulipa|Margarida|Uma florista ofereceu cravos aos soldados em Lisboa.
+HIS|0|Que rei português era chamado "o Africano"?|D. Afonso V|D. João II|D. Manuel I|D. Pedro I|Recebeu o cognome pelas campanhas em Marrocos.
+HIS|0|Quem, diz a lenda, foi coroada rainha de Portugal depois de morta?|Inês de Castro|Leonor Teles|Filipa de Lencastre|D. Maria I|D. Pedro I mandou fazer túmulos para os dois em Alcobaça.
+HIS|0|Que ministro liderou a reconstrução de Lisboa após 1755?|Marquês de Pombal|Duque de Aveiro|Conde de Castelo Melhor|Cardeal da Mota|A Baixa Pombalina teve um dos primeiros sistemas antissísmicos.
+HIS|1|Que imperador romano deu nome ao mês de agosto?|Augusto|Nero|Trajano|Marco Aurélio|Antes chamava-se "Sextilis", o sexto mês.
+HIS|0|Que general cartaginês atravessou os Alpes com elefantes?|Aníbal|Amílcar|Asdrúbal|Cipião|Poucos elefantes sobreviveram à travessia.
+HIS|1|Que povo construiu as cidades de Tikal e Chichén Itzá?|Maias|Astecas|Incas|Olmecas|Os maias tinham uma escrita complexa e um calendário muito preciso.
+HIS|0|Em que ano começou a Revolução Francesa?|1789|1776|1812|1848|A tomada da Bastilha é comemorada a 14 de julho.
+HIS|0|Que rainha reinou no Egito e falava várias línguas, incluindo o egípcio?|Cleópatra VII|Nefertiti|Hatshepsut|Nefertari|A sua família era de origem grega.
+HIS|0|Que mulher governou o Egito como faraó usando barba falsa?|Hatshepsut|Cleópatra|Nefertiti|Sobekneferu|Depois da sua morte, tentaram apagar as suas imagens.
+HIS|0|Que conquistador mongol criou um dos maiores impérios da história?|Gengis Khan|Átila|Tamerlão|Solimão|O seu nome de nascença era Temujin.
+HIS|1|Que povo do Norte da Europa navegava em "drakkars"?|Vikings|Celtas|Godos|Hunos|Chegaram à América cerca de 500 anos antes de Colombo.
+HIS|0|Que explorador norueguês chegou primeiro ao Polo Sul, em 1911?|Roald Amundsen|Robert Scott|Ernest Shackleton|Fridtjof Nansen|A expedição de Scott chegou cerca de um mês depois.
+HIS|0|Que navio de Shackleton ficou preso e esmagado no gelo?|Endurance|Fram|Beagle|Terra Nova|O destroço foi encontrado em 2022.
+HIS|0|A bordo de que navio viajou Darwin pelo mundo?|Beagle|Endeavour|Victory|Santa Maria|A viagem durou quase cinco anos.
+HIS|0|Que médico é chamado o "pai da medicina" na Grécia antiga?|Hipócrates|Galeno|Aristóteles|Pitágoras|O juramento médico leva ainda o seu nome.
+HIS|1|Em que cidade grega nasceu a democracia?|Atenas|Esparta|Corinto|Tebas|Só os homens cidadãos podiam votar.
+HIS|0|Que povo criou o alfabeto que deu origem ao grego?|Fenícios|Egípcios|Hititas|Assírios|O alfabeto grego juntou-lhe as vogais.
+HIS|0|Em que ano terminou a Segunda Guerra Mundial?|1945|1939|1918|1950|A guerra acabou na Europa em maio e no Pacífico em setembro.
+HIS|0|Que líder soviético iniciou a "perestroika"?|Gorbachov|Estaline|Khrushchev|Brejnev|Recebeu o Nobel da Paz em 1990.
+HIS|0|Qual foi o primeiro país a dar o voto às mulheres a nível nacional, em 1893?|Nova Zelândia|Finlândia|Reino Unido|Noruega|A Finlândia foi o primeiro país europeu, em 1906.
+HIS|0|Quem foi a primeira mulher a votar em Portugal, em 1911?|Carolina Beatriz Ângelo|Adelaide Cabete|Maria Veleda|Ana de Castro Osório|Era médica e viúva, e aproveitou uma falha da lei.
+HIS|0|Que cônsul português salvou milhares de pessoas em Bordéus em 1940?|Aristides de Sousa Mendes|Sampaio Garrido|Carlos Teixeira Branquinho|Veiga Simões|Passou vistos contra as ordens do governo.
+HIS|0|Que português recebeu o Nobel da Medicina em 1949?|Egas Moniz|Sousa Martins|Ricardo Jorge|Câmara Pestana|Foi também o primeiro Nobel português.
+HIS|1|Que animal ilustrava, segundo a lenda, a fundação de Roma?|Loba|Águia|Ursa|Leoa|A loba teria amamentado os gémeos Rómulo e Remo.
+HIS|0|Que cidade-estado grega era famosa pela disciplina militar?|Esparta|Corinto|Tebas|Mileto|Daí vem o adjetivo "espartano".
+NAT|1|Que raça de cão é famosa pela língua azul-escura?|Chow-chow|Labrador|Galgo|Pastor-alemão|Os cachorros nascem com a língua rosada.
+NAT|1|Que ave macho choca o ovo sobre as patas no inverno antártico?|Pinguim-imperador|Albatroz|Pelicano|Gaivota|Enquanto choca, aguenta meses sem comer.
+NAT|1|O que é o "corno" do narval?|Um dente|Um osso do nariz|Um pelo endurecido|Uma unha|É um canino que pode passar os 2 metros.
+NAT|0|De que é feito o corno do rinoceronte?|Queratina|Marfim|Osso|Cartilagem|É o mesmo material das nossas unhas.
+NAT|1|Que ave pode dormir enquanto voa?|Fragata|Pardal|Pombo|Avestruz|As fragatas fazem sestas de segundos em pleno voo.
+NAT|1|Quantos olhos tem a maioria das aranhas?|Oito|Dois|Quatro|Doze|Mesmo assim, muitas veem bastante mal.
+NAT|1|Que ave é conhecida por dançar e exibir um leque de penas coloridas?|Pavão|Faisão|Cisne|Tucano|Só o macho tem a cauda longa.
+NAT|1|Qual é o maior primata?|Gorila|Orangotango|Chimpanzé|Babuíno|Um macho adulto pode passar os 150 kg.
+NAT|1|Que primata é conhecido pelo nariz enorme?|Násico|Mandril|Lémure|Saguim|Vive no Bornéu e é bom nadador.
+NAT|1|Onde vivem os lémures em liberdade?|Madagáscar|Brasil|Índia|Austrália|A ilha separou-se de África há dezenas de milhões de anos.
+NAT|0|Que animal tem três pálpebras, uma delas transparente?|Camelo|Humano|Lula|Minhoca|A terceira pálpebra ajuda contra a areia.
+NAT|1|Como se chama um grupo de lobos?|Alcateia|Cáfila|Vara|Cardume|Uma alcateia é geralmente uma família.
+NAT|1|Como se chama um grupo de peixes que nadam juntos?|Cardume|Enxame|Bando|Vara|Nadar em cardume confunde os predadores.
+NAT|0|Como se chama um grupo de porcos?|Vara|Récua|Cáfila|Fato|Uma "cáfila" é um grupo de camelos.
+NAT|0|Como se chama um grupo de camelos?|Cáfila|Vara|Récua|Alcateia|Daí a imagem das caravanas no deserto.
+NAT|1|Como se chama a cria da rã?|Girino|Larva|Alevim|Borracho|Os girinos respiram por guelras.
+NAT|1|Como se chama a cria do pombo?|Borracho|Pinto|Pato|Potro|Os pombos alimentam as crias com "leite de papo".
+NAT|0|Que mamífero produz o leite mais rico em gordura?|Foca|Vaca|Cabra|Cavalo|O leite de algumas focas tem cerca de 60% de gordura.
+NAT|1|Que animal faz uma "bolha" para dormir nos recifes?|Peixe-papagaio|Peixe-palhaço|Cavalo-marinho|Raia|O casulo de muco afasta parasitas.
+NAT|0|Que peixe produz areia nas praias tropicais ao comer coral?|Peixe-papagaio|Tubarão-martelo|Moreia|Peixe-lua|Um só peixe pode produzir muitos quilos de areia por ano.
+NAT|1|Que animal marinho tem um "esqueleto" feito de cartilagem?|Tubarão|Atum|Golfinho|Foca|Os tubarões não têm ossos.
+NAT|1|Que animal consegue lançar tinta para fugir?|Choco|Caranguejo|Estrela-do-mar|Ouriço-do-mar|Da tinta do choco fazia-se o pigmento sépia.
+NAT|0|Quantos olhos tem, aproximadamente, uma vieira?|Dezenas a centenas|Nenhum|Dois|Quatro|Os olhos usam espelhos minúsculos de cristais.
+NAT|0|Que animal não tem cérebro mas tem sistema nervoso em rede?|Medusa|Minhoca|Caracol|Abelha|As medusas existem há mais de 500 milhões de anos.
+NAT|1|Que animal pode perder a cauda para fugir a um predador?|Lagartixa|Rato|Sapo|Ouriço|A cauda continua a mexer e distrai o atacante.
+NAT|1|De que é feito o mel?|Néctar das flores|Seiva das árvores|Pólen triturado|Resina|Uma abelha faz menos de uma colher de chá na vida.
+NAT|1|Quem manda na reprodução de uma colmeia, pondo os ovos?|A abelha-rainha|Os zangões|As operárias|A abelha mais velha|A rainha alimenta-se de geleia real.
+NAT|0|Que animal é o maior invertebrado em massa?|Lula-colossal|Polvo-gigante|Caranguejo-gigante|Medusa-juba|Raramente foi filmada viva.
+NAT|1|Que planta carnívora tem jarros cheios de líquido?|Nepentes|Dioneia|Cato|Musgo|Alguns jarros são usados como casa por morcegos.
+NAT|0|Que árvore tem folhas em forma de leque e é um "fóssil vivo"?|Ginkgo|Carvalho|Plátano|Salgueiro|Algumas ginkgos sobreviveram à bomba de Hiroxima.
+NAT|0|Qual é a maior semente do mundo?|Coco-do-mar|Coco comum|Abacate|Manga|Cresce só nas Seicheles e pode pesar mais de 20 kg.
+ART|0|Que escritor russo escreveu "Guerra e Paz"?|Tolstói|Dostoiévski|Tchékhov|Gogol|O romance tem centenas de personagens.
+ART|0|Quem escreveu "Crime e Castigo"?|Dostoiévski|Tolstói|Turguéniev|Pushkin|Dostoiévski foi condenado à morte e perdoado à última hora.
+ART|0|Quem escreveu "Os Miseráveis"?|Victor Hugo|Balzac|Zola|Flaubert|Victor Hugo escreveu também "Nossa Senhora de Paris".
+ART|0|Quem escreveu "O Velho e o Mar"?|Hemingway|Steinbeck|Melville|Faulkner|Ajudou Hemingway a receber o Nobel em 1954.
+ART|1|Que escritor dinamarquês escreveu "O Patinho Feio"?|Andersen|Grimm|Perrault|Collodi|Andersen escreveu também "A Pequena Sereia".
+ART|1|Que irmãos alemães recolheram "Branca de Neve"?|Grimm|Lumière|Wright|Mann|Os contos originais eram bem mais sombrios.
+ART|1|Quem escreveu "A Volta ao Mundo em 80 Dias"?|Júlio Verne|H. G. Wells|Mark Twain|Daniel Defoe|O herói chama-se Phileas Fogg.
+ART|1|Que náufrago vive anos numa ilha num romance de Defoe?|Robinson Crusoé|Gulliver|Simbad|Ahab|A história foi inspirada em marinheiros reais.
+ART|0|Que capitão persegue a baleia branca "Moby Dick"?|Ahab|Nemo|Gancho|Cook|Melville teve pouco sucesso com o livro em vida.
+ART|0|Qual é o romance de Eça de Queirós passado no Ramalhete?|Os Maias|O Primo Basílio|A Relíquia|A Cidade e as Serras|O Ramalhete é a casa dos Maias em Lisboa.
+ART|0|Quem escreveu "Amor de Perdição"?|Camilo Castelo Branco|Eça de Queirós|Almeida Garrett|Júlio Dinis|Camilo escreveu-o preso, na Cadeia da Relação do Porto.
+ART|0|Que autor português escreveu "Auto da Barca do Inferno"?|Gil Vicente|Camões|Bocage|Sá de Miranda|É considerado o pai do teatro português.
+ART|0|Que heterónimo de Pessoa assina "O Guardador de Rebanhos"?|Alberto Caeiro|Ricardo Reis|Álvaro de Campos|Bernardo Soares|Os outros heterónimos chamavam-lhe mestre.
+ART|0|Que poetisa portuguesa escreveu "Livro de Mágoas"?|Florbela Espanca|Sophia de Mello Breyner|Natália Correia|Irene Lisboa|Florbela nasceu em Vila Viçosa.
+ART|0|Que pintor cortou parte da própria orelha?|Van Gogh|Gauguin|Munch|Toulouse-Lautrec|Aconteceu em Arles, em 1888.
+ART|0|Quem pintou "O Grito"?|Edvard Munch|Klimt|Kandinsky|Ensor|Há várias versões, em pintura e pastel.
+ART|0|Quem pintou "A Noite Estrelada"?|Van Gogh|Monet|Cézanne|Renoir|Pintou-a a partir da janela de um asilo.
+ART|0|Que pintor deu nome ao Impressionismo com "Impressão, Sol Nascente"?|Claude Monet|Édouard Manet|Degas|Pissarro|O nome começou como troça de um crítico.
+ART|0|Quem pintou "A Rapariga do Brinco de Pérola"?|Vermeer|Rembrandt|Rubens|Frans Hals|Vermeer deixou poucas dezenas de quadros.
+ART|0|Quem pintou "As Meninas"?|Velázquez|Goya|El Greco|Murillo|O próprio pintor aparece no quadro.
+ART|0|Quem pintou "O Nascimento de Vénus"?|Botticelli|Ticiano|Rafael|Caravaggio|Está na Galeria Uffizi, em Florença.
+ART|0|Quem pintou "A Última Ceia" em Milão?|Leonardo da Vinci|Rafael|Miguel Ângelo|Ticiano|A técnica experimental começou a degradar-se cedo.
+ART|0|Que movimento artístico criaram Picasso e Braque?|Cubismo|Fauvismo|Surrealismo|Futurismo|Mostrava os objetos de vários ângulos ao mesmo tempo.
+ART|0|Que artista japonês fez "A Grande Onda de Kanagawa"?|Hokusai|Hiroshige|Utamaro|Sharaku|Faz parte de uma série de vistas do monte Fuji.
+ART|1|Que arquiteto desenhou a Sagrada Família de Barcelona?|Antoni Gaudí|Le Corbusier|Calatrava|Gustave Eiffel|A construção começou em 1882.
+ART|0|Que arquiteto português ganhou o Pritzker em 1992?|Álvaro Siza Vieira|Souto de Moura|Tomás Taveira|Carrilho da Graça|Souto de Moura ganhou o mesmo prémio em 2011.
+ART|0|Que escultura grega sem braços está no Louvre?|Vénus de Milo|David|Discóbolo|Laocoonte|Foi encontrada numa ilha grega em 1820.
+ART|0|Que poema épico de Homero narra a guerra de Troia?|Ilíada|Odisseia|Eneida|Teogonia|A "Eneida" é de Virgílio.
+ART|0|Quem escreveu "A Divina Comédia"?|Dante|Petrarca|Boccaccio|Virgílio|Divide-se em Inferno, Purgatório e Paraíso.
+ART|1|Como se chama a escrita para cegos por pontos em relevo?|Braille|Morse|Cirílico|Runas|Louis Braille criou-a ainda adolescente.
+ART|0|Quantas letras tem o alfabeto grego atual?|24|22|26|33|A primeira e a última são alfa e ómega.
+ECR|1|Qual é o nome do leão pai de Simba?|Mufasa|Scar|Rafiki|Zazu|"Simba" quer dizer leão em suaíli.
+ECR|1|Que peixe perdido procuram em "À Procura de Nemo"?|Um peixe-palhaço|Um peixe-anjo|Um peixe-balão|Um cirurgião|Nemo vive numa anémona.
+ECR|1|Como se chama o robô que limpa a Terra num filme da Pixar?|WALL-E|R2-D2|Baymax|Eva|O robô quase não fala no filme.
+ECR|1|Como se chama a fada amiga de Peter Pan?|Sininho|Cinderela|Aurora|Flora|Na peça original era representada por uma luz.
+ECR|1|Que princesa tem cabelo mágico muito comprido?|Rapunzel|Ariel|Mérida|Bela|O filme chama-se "Entrelaçados".
+ECR|1|Que feiticeiro é o diretor de Hogwarts?|Dumbledore|Snape|Hagrid|Voldemort|O ator mudou depois do segundo filme.
+ECR|0|Que realizador fez "Psico" e "Os Pássaros"?|Alfred Hitchcock|Stanley Kubrick|Orson Welles|Billy Wilder|Aparecia em breves cenas nos próprios filmes.
+ECR|0|Que realizador japonês fez "A Viagem de Chihiro"?|Hayao Miyazaki|Akira Kurosawa|Isao Takahata|Satoshi Kon|Ganhou o Óscar de melhor animação.
+ECR|0|Que realizador japonês fez "Os Sete Samurais"?|Akira Kurosawa|Yasujiro Ozu|Miyazaki|Mizoguchi|Inspirou o western "Os Sete Magníficos".
+ECR|0|Que realizador português filmou até depois dos 100 anos?|Manoel de Oliveira|Pedro Costa|João César Monteiro|António-Pedro Vasconcelos|Começou no cinema mudo.
+ECR|0|Que filme de Chaplin parodia Hitler?|O Grande Ditador|Tempos Modernos|Luzes da Cidade|O Garoto|Foi o primeiro filme totalmente falado de Chaplin.
+ECR|0|Quem interpretou o vagabundo de chapéu de coco no cinema mudo?|Charlie Chaplin|Buster Keaton|Harold Lloyd|Stan Laurel|O personagem chamava-se Charlot em Portugal.
+ECR|0|Qual foi o primeiro filme sonoro popular, em 1927?|O Cantor de Jazz|Metropolis|O Garoto|Nosferatu|Ainda era em grande parte mudo.
+ECR|0|Que nome tem o trenó em "O Mundo a Seus Pés" (Citizen Kane)?|Rosebud|Silver|Falcon|Dasher|É a palavra que o protagonista diz ao morrer.
+ECR|0|Que compositor escreveu a "Nona Sinfonia" com o "Hino à Alegria"?|Beethoven|Mozart|Brahms|Haydn|A melodia é hoje o hino da União Europeia.
+ECR|0|Que compositor escreveu "O Lago dos Cisnes"?|Tchaikovsky|Stravinsky|Prokofiev|Ravel|Escreveu também "O Quebra-Nozes".
+ECR|0|Quem compôs o "Bolero"?|Ravel|Debussy|Bizet|Satie|A mesma melodia repete-se quase sem parar.
+ECR|0|Que ópera de Bizet conta a história de uma cigana em Sevilha?|Carmen|Aida|Tosca|La Traviata|A estreia foi mal recebida.
+ECR|0|Que compositor italiano escreveu "Aida"?|Verdi|Puccini|Rossini|Donizetti|Foi estreada no Cairo em 1871.
+ECR|0|Que compositor escreveu a marcha nupcial de "Sonho de uma Noite de Verão"?|Mendelssohn|Wagner|Schubert|Chopin|A marcha de Wagner é a da entrada da noiva.
+ECR|0|Que compositor polaco ficou célebre pelas obras para piano?|Chopin|Liszt|Dvořák|Smetana|O seu coração está numa igreja em Varsóvia.
+ECR|1|Que instrumento tem cordas e um arco, e é o mais pequeno da família?|Violino|Violoncelo|Contrabaixo|Viola|Um bom arco usa crina de cavalo.
+ECR|1|Quantas cordas tem uma guitarra clássica?|6|4|5|8|A guitarra portuguesa tem 12.
+ECR|1|Quantas cordas tem a guitarra portuguesa?|12|6|8|10|São seis pares de cordas.
+ECR|0|Em que país nasceu o reggae?|Jamaica|Cuba|Brasil|Trindade e Tobago|Bob Marley tornou-o mundial.
+ECR|0|Em que país nasceu o tango?|Argentina e Uruguai|Espanha|México|Cuba|Surgiu nos bairros do Rio da Prata.
+ECR|0|Que país africano é o berço da morna de Cesária Évora?|Cabo Verde|Angola|Moçambique|Senegal|Cesária cantava muitas vezes descalça.
+ECR|0|Que dupla pop juntava George Michael e Andrew Ridgeley?|Wham!|Pet Shop Boys|Eurythmics|Tears for Fears|George Michael seguiu depois carreira a solo.
+ECR|0|Que cantor lançou o álbum "Thriller"?|Michael Jackson|Prince|Stevie Wonder|James Brown|O videoclipe foi um marco da televisão musical.
+ECR|1|A quantos hertz se afina normalmente a nota lá?|440|100|1000|220|É a referência padrão das orquestras.
+ECR|1|Que nome tem a sequência dó, ré, mi, fá, sol, lá, si?|Escala|Acorde|Compasso|Partitura|Os nomes vêm de um hino medieval.
+DES|1|Quantos jogadores tem uma equipa de futebol em campo?|11|9|10|12|Com menos de 7, o jogo não pode continuar.
+DES|1|De que cor é o cartão que expulsa um jogador?|Vermelho|Amarelo|Azul|Verde|O árbitro Ken Aston inspirou-se nos semáforos.
+DES|0|Quanto mede a baliza de futebol, na largura?|7,32 m|5 m|8,50 m|6 m|São exatamente 8 jardas.
+DES|0|A que distância se marca o penálti no futebol?|11 metros|9 metros|7 metros|13 metros|Em inglês diz-se "12 jardas".
+DES|1|Quantos jogadores tem uma equipa de andebol em campo?|7|5|6|9|O guarda-redes é um deles.
+DES|0|Quantos jogadores tem uma equipa de râguebi union em campo?|15|11|13|18|O râguebi league joga-se com 13.
+DES|1|Quantos jogadores tem uma equipa de hóquei em patins em campo?|5|4|6|7|Portugal é uma das grandes potências da modalidade.
+DES|1|Que desporto usa uma raquete e um volante de penas?|Badminton|Ténis|Squash|Padel|Os melhores volantes são feitos com penas de ganso.
+DES|1|Em que desporto se faz um "ippon"?|Judo|Boxe|Esgrima|Sumo|Um ippon dá a vitória imediata.
+DES|0|Em que desporto se usam florete, espada e sabre?|Esgrima|Hipismo|Tiro|Kendo|A luz acende quando há toque.
+DES|1|Em que desporto se salta com uma vara?|Atletismo|Ginástica|Esqui|Natação|As varas modernas são de fibra.
+DES|0|Que três disciplinas compõem o triatlo?|Natação, ciclismo e corrida|Remo, corrida e tiro|Natação, remo e ciclismo|Esqui, tiro e corrida|O Ironman inclui uma maratona no final.
+DES|0|Quantas provas tem o decatlo?|10|7|5|12|O heptatlo tem sete.
+DES|0|Que atleta saltou em altura de costas e mudou o desporto em 1968?|Dick Fosbury|Bob Beamon|Carl Lewis|Jesse Owens|O "salto Fosbury" é hoje o usado por quase todos.
+DES|0|Que atleta ganhou quatro ouros em Berlim 1936?|Jesse Owens|Paavo Nurmi|Emil Zátopek|Jim Thorpe|Foi nos 100, 200, comprimento e estafeta.
+DES|0|Que ginasta teve o primeiro 10 olímpico, em 1976?|Nadia Comaneci|Olga Korbut|Larisa Latynina|Mary Lou Retton|O placar não sabia mostrar o 10 e mostrou 1.00.
+DES|0|Que fundista checo ganhou três ouros em Helsínquia 1952?|Emil Zátopek|Paavo Nurmi|Abebe Bikila|Lasse Virén|Ganhou a maratona que nunca tinha corrido antes.
+DES|0|Que etíope ganhou a maratona olímpica de 1960 descalço?|Abebe Bikila|Haile Gebrselassie|Kenenisa Bekele|Mamo Wolde|Voltou a ganhar em 1964, já calçado.
+DES|0|Quem idealizou os Jogos Olímpicos modernos?|Pierre de Coubertin|Jules Rimet|Avery Brundage|Juan Samaranch|Jules Rimet deu nome à primeira taça do Mundial.
+DES|0|Em que cidade fica a sede do Comité Olímpico Internacional?|Lausana|Genebra|Atenas|Paris|Lá fica também o Museu Olímpico.
+DES|1|Que desporto de inverno junta esqui de fundo e tiro?|Biatlo|Bobsleigh|Skeleton|Curling|Os atletas têm de acalmar o coração para atirar.
+DES|0|Em que desporto se disputa o Grande Prémio do Mónaco?|Fórmula 1|Golfe|Ténis|Vela|A pista passa pelas ruas da cidade.
+DES|0|Em que modalidade se disputa o torneio de Roland Garros?|Ténis|Golfe|Hipismo|Ciclismo|É jogado em terra batida.
+DES|0|Que praia de Peniche é famosa pelas etapas mundiais de surf?|Supertubos|Guincho|Ribeira d'Ilhas|Praia do Norte|A onda forma tubos muito rápidos.
+DES|1|Em que desporto se usa o termo "xeque-mate"?|Xadrez|Damas|Gamão|Bridge|Vem do persa e significa "o rei está indefeso".
+DES|0|Quantas casas tem um tabuleiro de xadrez?|64|32|81|100|São oito por oito.
+DES|0|Quantas peças tem cada jogador no início de uma partida de xadrez?|16|12|18|20|Oito são peões.
+DES|0|Em que desporto há um "scrum" ou formação ordenada?|Râguebi|Futebol americano|Hóquei|Andebol|A bola não pode ser passada para a frente.
+DES|0|Que arte marcial brasileira mistura luta e dança?|Capoeira|Jiu-jitsu|Kung fu|Taekwondo|Toca-se o berimbau durante a roda.
+DES|0|Em que país nasceu o taekwondo?|Coreia|China|Japão|Tailândia|É modalidade olímpica desde 2000.
+DES|0|Quantas vezes se toca no máximo a bola por equipa no voleibol?|3|2|4|5|O toque no bloco não conta.
+COM|1|De que é feita a manteiga?|Nata|Soro|Gordura de porco|Óleo vegetal|Bater a nata separa a gordura do leitelho.
+COM|1|De que animal vem o leite da mozzarella na região italiana da Campânia?|Búfala|Cabra|Ovelha|Camela|A mozzarella de búfala é típica da Campânia.
+COM|0|De que leite é feito o queijo Serra da Estrela?|Ovelha|Cabra|Vaca|Búfala|Coalha-se com flor de cardo.
+COM|0|Que planta se usa para coalhar o queijo Serra da Estrela?|Cardo|Urtiga|Alecrim|Trevo|É um coalho vegetal, não animal.
+COM|0|De que país é típico o queijo feta?|Grécia|Turquia|Bulgária|Itália|É um queijo curado em salmoura.
+COM|1|De que fruto se faz o vinho?|Uva|Maçã|Pera|Figo|A cor do vinho tinto vem sobretudo das cascas.
+COM|0|De que cereal se faz a maioria da cerveja?|Cevada|Centeio|Milho|Aveia|Os egípcios antigos já faziam cerveja.
+COM|0|De que se faz o saké japonês?|Arroz|Trigo|Batata|Cana-de-açúcar|É fermentado como a cerveja, não destilado.
+COM|0|De que planta se faz a tequila?|Agave azul|Cato|Cana|Milho|Só pode ser feita em certas regiões do México.
+COM|0|De que se faz o rum?|Cana-de-açúcar|Uva|Centeio|Batata|Os marinheiros britânicos recebiam ração diária de rum.
+COM|1|De onde vem a canela mais fina, chamada "verdadeira"?|Sri Lanka|Peru|Marrocos|Grécia|A do supermercado é muitas vezes cássia, da China.
+COM|1|Qual é o ingrediente principal do guacamole?|Abacate|Pepino|Ervilha|Manga|A palavra vem da língua dos astecas.
+COM|1|Que fruta se seca para fazer passas?|Uva|Ameixa|Figo|Damasco|São precisos vários quilos de uvas para um de passas.
+COM|0|Que fruto tem as sementes do lado de fora?|Morango|Framboesa|Mirtilo|Kiwi|Os "grãozinhos" são, botanicamente, os frutos.
+COM|1|Qual destes é, botanicamente, um fruto?|Tomate|Cenoura|Alface|Batata|Desenvolve-se da flor e tem sementes.
+COM|1|A batata-doce e a batata comum são da mesma família?|Não, são de famílias diferentes|Sim, são a mesma|Sim, só muda a cor|Sim, são da mesma espécie|A batata-doce é parente das campainhas.
+COM|0|Que raiz se usa para fazer a tapioca?|Mandioca|Inhame|Gengibre|Nabo|A mandioca crua pode ser tóxica.
+COM|0|Que especiaria dá a cor amarela ao caril?|Curcuma|Paprica|Cominho|Cravinho|A curcuma é parente do gengibre.
+COM|1|De que planta vem o chocolate?|Cacaueiro|Cafeeiro|Palmeira|Amendoeira|Os frutos nascem no próprio tronco.
+COM|0|Que país inventou o chocolate de leite em tablete?|Suíça|Bélgica|França|México|Daniel Peter juntou leite condensado por volta de 1875.
+COM|0|Que comida leva o nome de um conde inglês?|Sanduíche|Hambúrguer|Croquete|Panini|Conta-se que o conde de Sandwich queria comer sem largar as cartas.
+COM|1|Que prato italiano é conhecido por ter camadas de massa?|Lasanha|Risotto|Gnocchi|Carbonara|Em Itália há versões com massa verde.
+COM|0|Que prato japonês é peixe cru sem arroz?|Sashimi|Sushi|Tempura|Ramen|O sushi é definido pelo arroz temperado.
+COM|1|De que país são tradicionais os tacos?|México|Espanha|Peru|Argentina|A tortilha de milho já era comida antes dos europeus.
+COM|0|De que região portuguesa é típica a francesinha?|Porto|Coimbra|Évora|Faro|Terá sido inspirada no croque-monsieur francês.
+COM|0|Que prato português junta bacalhau desfiado, batata palha e ovos?|Bacalhau à Brás|Bacalhau à Gomes de Sá|Bacalhau com natas|Bacalhau à lagareiro|Terá nascido no Bairro Alto, em Lisboa.
+COM|1|Que sopa portuguesa leva couve-galega cortada muito fina?|Caldo verde|Canja|Açorda|Sopa da pedra|É do Minho e acompanha-se com broa.
+COM|1|Que fruto se usa para fazer a sidra?|Maçã|Pera|Uva|Ameixa|A sidra é muito tradicional nas Astúrias e na Normandia.
+COM|0|Que bebida chegou à Europa vinda da Etiópia e do Iémen?|Café|Chá|Cacau|Mate|Os primeiros cafés europeus surgiram no século XVII.
+COM|1|Qual é a bebida mais consumida no mundo, depois da água?|Chá|Café|Cerveja|Sumo|Todo o chá verde e preto vem da mesma planta.
+COM|0|O que torna o wasabi "verdadeiro" diferente da pasta comum?|Vem de um rizoma raro|É feito de pimento|É de algas|É um peixe moído|Muita pasta vendida é rábano com corante.
 `;
