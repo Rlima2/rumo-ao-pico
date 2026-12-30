@@ -3322,239 +3322,239 @@ HIS|0|Que rei português era chamado "o Formoso"?|D. Fernando I|D. Pedro I|D. Lu
 HIS|0|Que rei português ficou conhecido como "o Bravo"?|D. Afonso IV|D. Sancho I|D. João II|D. Manuel I|Combateu na batalha do Salado, em 1340.
 HIS|0|Que rei português era chamado "o Povoador"?|D. Sancho I|D. Afonso II|D. Dinis|D. Pedro I|Incentivou a fixação de gente nas terras.
 NAT|1|Como se chama a cria da baleia?|Baleote|Baleguim|Borracho|Leitão|A cria da baleia azul pode beber centenas de litros de leite por dia.
-NAT|2|Quantos cornos, ou "ossicones", têm quase sempre as girafas fêmeas?|Dois|Nenhum|Um|Quatro|Os ossicones dos machos costumam ficar carecas de tanto lutar.
+NAT|0|Quantos cornos, ou "ossicones", têm quase sempre as girafas fêmeas?|Dois|Nenhum|Um|Quatro|Os ossicones dos machos costumam ficar carecas de tanto lutar.
 NAT|1|Que animal enorme passa o dia na água e come erva sobretudo à noite?|Hipopótamo|Elefante|Rinoceronte|Búfalo|Um hipopótamo adulto pode comer dezenas de quilos de erva numa noite.
-NAT|2|Que animal consegue correr mais depressa do que um homem, apesar de pesar mais de uma tonelada?|Rinoceronte|Morsa|Elefante-marinho|Vaca-marinha|Um rinoceronte pode atingir cerca de 50 km/h.
-NAT|2|Que ave tem as narinas na ponta do bico?|Kiwi|Coruja|Pombo|Flamingo|O kiwi usa o olfato para encontrar minhocas no solo.
-NAT|2|Que ave come com a cabeça virada ao contrário?|Flamingo|Cegonha|Garça|Pelicano|O bico do flamingo filtra a comida da água como um coador.
+NAT|0|Que animal consegue correr mais depressa do que um homem, apesar de pesar mais de uma tonelada?|Rinoceronte|Morsa|Elefante-marinho|Vaca-marinha|Um rinoceronte pode atingir cerca de 50 km/h.
+NAT|0|Que ave tem as narinas na ponta do bico?|Kiwi|Coruja|Pombo|Flamingo|O kiwi usa o olfato para encontrar minhocas no solo.
+NAT|0|Que ave come com a cabeça virada ao contrário?|Flamingo|Cegonha|Garça|Pelicano|O bico do flamingo filtra a comida da água como um coador.
 NAT|1|Que ave tem olhos maiores do que o próprio cérebro?|Avestruz|Galinha|Pombo|Pardal|O olho da avestruz tem cerca de 5 cm de diâmetro.
-NAT|2|Que ave de rapina caça peixes mergulhando as patas na água?|Águia-pesqueira|Mocho|Abutre|Peneireiro|A águia-pesqueira consegue virar um dedo para trás para segurar peixes.
-NAT|2|Que ave fica quase parada no ar, contra o vento, antes de atacar um rato?|Peneireiro|Pardal|Cegonha|Cuco|O peneireiro consegue manter a cabeça quase imóvel contra o vento.
-NAT|2|O que fazem os abutres para arrefecer as patas em dias quentes?|Sujam-nas com os próprios dejetos|Enterram-nas na neve|Abanam-nas com as asas|Põem-nas na boca|A evaporação da humidade ajuda a baixar a temperatura das patas.
-NAT|2|Que ave tem penas especiais que lhe permitem voar quase em silêncio?|Coruja|Pato|Pombo|Perdiz|As franjas das penas da coruja reduzem o ruído do ar.
+NAT|0|Que ave de rapina caça peixes mergulhando as patas na água?|Águia-pesqueira|Mocho|Abutre|Peneireiro|A águia-pesqueira consegue virar um dedo para trás para segurar peixes.
+NAT|0|Que ave fica quase parada no ar, contra o vento, antes de atacar um rato?|Peneireiro|Pardal|Cegonha|Cuco|O peneireiro consegue manter a cabeça quase imóvel contra o vento.
+NAT|0|O que fazem os abutres para arrefecer as patas em dias quentes?|Sujam-nas com os próprios dejetos|Enterram-nas na neve|Abanam-nas com as asas|Põem-nas na boca|A evaporação da humidade ajuda a baixar a temperatura das patas.
+NAT|0|Que ave tem penas especiais que lhe permitem voar quase em silêncio?|Coruja|Pato|Pombo|Perdiz|As franjas das penas da coruja reduzem o ruído do ar.
 NAT|1|Que ave enorme não voa, vive na Austrália e é parente da avestruz?|Emu|Pinguim|Kakapo|Peru|No emu, é o macho que choca os ovos, durante cerca de oito semanas.
-NAT|2|Que ave australiana tem um "capacete" na cabeça e garras perigosas?|Casuar|Arara|Tucano|Pelicano|A garra interior do casuar pode ter mais de 10 cm.
-NAT|2|Que ave usa a cauda rígida como apoio enquanto trepa aos troncos?|Pica-pau|Pardal|Melro|Andorinha|Os pica-paus têm, em regra, dois dedos para a frente e dois para trás.
+NAT|0|Que ave australiana tem um "capacete" na cabeça e garras perigosas?|Casuar|Arara|Tucano|Pelicano|A garra interior do casuar pode ter mais de 10 cm.
+NAT|0|Que ave usa a cauda rígida como apoio enquanto trepa aos troncos?|Pica-pau|Pardal|Melro|Andorinha|Os pica-paus têm, em regra, dois dedos para a frente e dois para trás.
 NAT|1|Que ave constrói os maiores ninhos que um só casal faz numa árvore?|Águia-de-cabeça-branca|Pardal|Andorinha|Cuco|Um ninho antigo desta águia pode pesar mais de uma tonelada.
-NAT|2|Que ave bebé nasce de um ovo enterrado num monte de terra quente e já sai a voar?|Megápode (maleo)|Galinha|Pinguim|Cegonha|As crias do maleo desenterram-se sozinhas e não precisam dos pais.
+NAT|0|Que ave bebé nasce de um ovo enterrado num monte de terra quente e já sai a voar?|Megápode (maleo)|Galinha|Pinguim|Cegonha|As crias do maleo desenterram-se sozinhas e não precisam dos pais.
 NAT|1|Que animal bebé se chama "joey" em inglês e vive numa bolsa?|Canguru|Coelho|Esquilo|Lontra|Ao nascer, um canguru é mais ou menos do tamanho de um feijão.
-NAT|2|Para que lado está virada a bolsa do vombate?|Para trás|Para a frente|Para cima|Para o lado|Assim não entra terra na bolsa enquanto escava.
-NAT|2|Que animal australiano tem polegares nas patas, como nós, para agarrar ramos?|Coala|Canguru|Dingo|Equidna|O coala tem dois "polegares" em cada pata da frente.
+NAT|0|Para que lado está virada a bolsa do vombate?|Para trás|Para a frente|Para cima|Para o lado|Assim não entra terra na bolsa enquanto escava.
+NAT|0|Que animal australiano tem polegares nas patas, como nós, para agarrar ramos?|Coala|Canguru|Dingo|Equidna|O coala tem dois "polegares" em cada pata da frente.
 NAT|1|Que parte do corpo do canguru o ajuda a equilibrar-se quando salta?|A cauda|As orelhas|Os bigodes|A bolsa|Ao andar devagar, o canguru usa a cauda como uma quinta pata.
-NAT|2|Que marsupial carnívoro faz um grito assustador à noite a disputar comida?|Diabo-da-tasmânia|Coala|Vombate|Numbat|As crias nascem minúsculas e só algumas conseguem chegar às tetas.
-NAT|2|Que mamífero australiano tem um bico sensível à eletricidade?|Ornitorrinco|Coala|Quoca|Canguru|O ornitorrinco caça de olhos, ouvidos e narinas fechados.
-NAT|2|Que animal pode "fingir-se de morto" quando ameaçado, largando um mau cheiro?|Gambá-da-Virgínia|Texugo|Raposa|Veado|O gambá pode ficar assim, imóvel, durante bastante tempo.
+NAT|0|Que marsupial carnívoro faz um grito assustador à noite a disputar comida?|Diabo-da-tasmânia|Coala|Vombate|Numbat|As crias nascem minúsculas e só algumas conseguem chegar às tetas.
+NAT|0|Que mamífero australiano tem um bico sensível à eletricidade?|Ornitorrinco|Coala|Quoca|Canguru|O ornitorrinco caça de olhos, ouvidos e narinas fechados.
+NAT|0|Que animal pode "fingir-se de morto" quando ameaçado, largando um mau cheiro?|Gambá-da-Virgínia|Texugo|Raposa|Veado|O gambá pode ficar assim, imóvel, durante bastante tempo.
 NAT|1|Que animal tem uma cauda peluda que usa como cobertor para dormir?|Esquilo|Rato|Porco|Sapo|A cauda também ajuda o esquilo a equilibrar-se nos ramos.
 NAT|1|O que acontece a muitas nozes que os esquilos enterram e esquecem?|Podem tornar-se árvores|Viram pedras|Transformam-se em cogumelos|Ficam a flutuar|Assim os esquilos ajudam a plantar florestas sem querer.
-NAT|2|Que animal dorme no inverno enrolado e baixa o coração para poucas batidas por minuto?|Arganaz|Lobo|Raposa|Javali|O arganaz pode hibernar mais de meio ano.
-NAT|2|Que roedor faz pontos de vigia em "cidades" de túneis na América do Norte?|Cão-da-pradaria|Castor|Capivara|Chinchila|Têm chamamentos de alarme diferentes para diferentes predadores.
+NAT|0|Que animal dorme no inverno enrolado e baixa o coração para poucas batidas por minuto?|Arganaz|Lobo|Raposa|Javali|O arganaz pode hibernar mais de meio ano.
+NAT|0|Que roedor faz pontos de vigia em "cidades" de túneis na América do Norte?|Cão-da-pradaria|Castor|Capivara|Chinchila|Têm chamamentos de alarme diferentes para diferentes predadores.
 NAT|1|Que animal faz montinhos de terra no jardim?|Toupeira|Lagartixa|Morcego|Ouriço|A toupeira tem patas da frente largas, parecidas com pás.
-NAT|2|Que mamífero muito pequeno tem de comer quase sem parar para sobreviver?|Musaranho|Coelho|Marmota|Lontra|Alguns musaranhos comem por dia o equivalente ao próprio peso.
-NAT|2|O que fazem os morcegos-vampiros quando um companheiro fica sem comer?|Partilham sangue com ele|Trazem-lhe fruta|Expulsam-no da colónia|Cedem-lhe o lugar para dormir|Levam o sangue no estômago e regurgitam-no para o companheiro.
+NAT|0|Que mamífero muito pequeno tem de comer quase sem parar para sobreviver?|Musaranho|Coelho|Marmota|Lontra|Alguns musaranhos comem por dia o equivalente ao próprio peso.
+NAT|0|O que fazem os morcegos-vampiros quando um companheiro fica sem comer?|Partilham sangue com ele|Trazem-lhe fruta|Expulsam-no da colónia|Cedem-lhe o lugar para dormir|Levam o sangue no estômago e regurgitam-no para o companheiro.
 NAT|1|O que comem os grandes morcegos chamados "raposas-voadoras"?|Fruta e néctar|Peixes grandes|Ratos|Erva seca|Ao comer fruta, espalham sementes por grandes distâncias.
-NAT|2|Que foca macho tem um grande nariz que incha para fazer barulho?|Elefante-marinho|Foca-monge|Leão-marinho|Morsa|Os machos podem pesar várias toneladas.
-NAT|2|Como distinguir um leão-marinho de uma foca?|Tem orelhas visíveis|Tem penas|Não tem bigodes|Não tem barbatanas|Os leões-marinhos também conseguem "andar" apoiados nas barbatanas.
-NAT|2|Que boi do Ártico tem um pelo interior muito fino e quente?|Boi-almiscarado|Iaque|Bisonte|Búfalo|Esse pelo fino chama-se qiviut e é muito valorizado.
+NAT|0|Que foca macho tem um grande nariz que incha para fazer barulho?|Elefante-marinho|Foca-monge|Leão-marinho|Morsa|Os machos podem pesar várias toneladas.
+NAT|0|Como distinguir um leão-marinho de uma foca?|Tem orelhas visíveis|Tem penas|Não tem bigodes|Não tem barbatanas|Os leões-marinhos também conseguem "andar" apoiados nas barbatanas.
+NAT|0|Que boi do Ártico tem um pelo interior muito fino e quente?|Boi-almiscarado|Iaque|Bisonte|Búfalo|Esse pelo fino chama-se qiviut e é muito valorizado.
 NAT|1|Que animal das montanhas da Ásia é um boi muito peludo?|Iaque|Alce|Camelo|Antílope|O iaque está adaptado a viver com pouco oxigénio.
-NAT|2|Qual é o maior membro da família dos veados?|Alce|Rena|Corço|Gamo|Um alce macho pode ter armações com mais de 1,5 m de largura.
-NAT|2|Que antílope africano salta muito alto, de patas esticadas?|Cabra-de-leque|Gnu|Búfalo|Okapi|Este salto chama-se "pronking".
+NAT|0|Qual é o maior membro da família dos veados?|Alce|Rena|Corço|Gamo|Um alce macho pode ter armações com mais de 1,5 m de largura.
+NAT|0|Que antílope africano salta muito alto, de patas esticadas?|Cabra-de-leque|Gnu|Búfalo|Okapi|Este salto chama-se "pronking".
 NAT|1|Que animal africano com barba faz grandes migrações em manadas enormes?|Gnu|Girafa|Rinoceronte|Hipopótamo|Mais de um milhão de gnus percorrem o Serengueti todos os anos.
-NAT|2|Que felino das montanhas geladas da Ásia se aquece com a cauda grossa?|Leopardo-das-neves|Puma|Ocelote|Lince-ibérico|A cauda também ajuda a manter o equilíbrio nas rochas.
-NAT|2|Que felino costuma arrastar as presas para o alto das árvores?|Leopardo|Leão|Chita|Tigre|Assim evita que hienas e leões lhas roubem.
-NAT|2|Que grande felino das Américas também é chamado suçuarana?|Puma|Jaguar|Ocelote|Serval|O puma não ruge: mia, ronrona e assobia.
-NAT|2|Que felino africano de pernas longas caça aos saltos, a ouvir ratos?|Serval|Lince|Puma|Jaguar|O serval tem orelhas muito grandes para o tamanho da cabeça.
-NAT|2|Que cão selvagem africano tem manchas e orelhas redondas?|Mabeco|Coiote|Chacal|Dingo|Cada mabeco tem um padrão de manchas diferente.
+NAT|0|Que felino das montanhas geladas da Ásia se aquece com a cauda grossa?|Leopardo-das-neves|Puma|Ocelote|Lince-ibérico|A cauda também ajuda a manter o equilíbrio nas rochas.
+NAT|0|Que felino costuma arrastar as presas para o alto das árvores?|Leopardo|Leão|Chita|Tigre|Assim evita que hienas e leões lhas roubem.
+NAT|0|Que grande felino das Américas também é chamado suçuarana?|Puma|Jaguar|Ocelote|Serval|O puma não ruge: mia, ronrona e assobia.
+NAT|0|Que felino africano de pernas longas caça aos saltos, a ouvir ratos?|Serval|Lince|Puma|Jaguar|O serval tem orelhas muito grandes para o tamanho da cabeça.
+NAT|0|Que cão selvagem africano tem manchas e orelhas redondas?|Mabeco|Coiote|Chacal|Dingo|Cada mabeco tem um padrão de manchas diferente.
 NAT|1|Que raposa do deserto tem orelhas enormes?|Feneco|Raposa-vermelha|Raposa-do-ártico|Chacal|As grandes orelhas ajudam o feneco a libertar calor.
-NAT|2|Qual é o único urso que vive na América do Sul?|Urso-de-óculos|Urso-pardo|Urso-negro|Urso-polar|As manchas claras à volta dos olhos parecem óculos.
-NAT|2|Que urso aspira térmitas com os lábios como um aspirador?|Urso-beiçudo|Urso-polar|Panda-gigante|Urso-pardo|As mães desta espécie carregam as crias nas costas.
+NAT|0|Qual é o único urso que vive na América do Sul?|Urso-de-óculos|Urso-pardo|Urso-negro|Urso-polar|As manchas claras à volta dos olhos parecem óculos.
+NAT|0|Que urso aspira térmitas com os lábios como um aspirador?|Urso-beiçudo|Urso-polar|Panda-gigante|Urso-pardo|As mães desta espécie carregam as crias nas costas.
 NAT|1|Que animal adora tomar banho em águas termais na neve, no Japão?|Macaco|Urso|Veado|Raposa|São os macacos-japoneses, também chamados "macacos-das-neves".
-NAT|2|Que primata vive em liberdade num rochedo no sul da Península Ibérica?|Macaco-berbere|Babuíno|Mandril|Sagui|São os únicos macacos selvagens em liberdade na Europa.
-NAT|2|Que macaco tem o focinho com riscas azuis e nariz vermelho?|Mandril|Babuíno|Gibão|Násico|As cores são mais vivas nos machos dominantes.
-NAT|2|Que primata das Américas se ouve a vários quilómetros de distância?|Bugio|Sagui|Mico-leão|Capuchinho|Um osso na garganta funciona como caixa de ressonância.
+NAT|0|Que primata vive em liberdade num rochedo no sul da Península Ibérica?|Macaco-berbere|Babuíno|Mandril|Sagui|São os únicos macacos selvagens em liberdade na Europa.
+NAT|0|Que macaco tem o focinho com riscas azuis e nariz vermelho?|Mandril|Babuíno|Gibão|Násico|As cores são mais vivas nos machos dominantes.
+NAT|0|Que primata das Américas se ouve a vários quilómetros de distância?|Bugio|Sagui|Mico-leão|Capuchinho|Um osso na garganta funciona como caixa de ressonância.
 NAT|1|Que pequeno primata do Brasil parece ter a juba de um rei da selva?|Mico-leão-dourado|Mandril|Babuíno|Gibão|Esteve quase extinto e recuperou graças a programas de proteção.
-NAT|2|Que grande primata, parente próximo, resolve conflitos com muito contacto?|Bonobo|Gibão|Mandril|Násico|Bonobos e chimpanzés são os nossos parentes vivos mais próximos.
+NAT|0|Que grande primata, parente próximo, resolve conflitos com muito contacto?|Bonobo|Gibão|Mandril|Násico|Bonobos e chimpanzés são os nossos parentes vivos mais próximos.
 NAT|1|Que animal usa pedras como martelo para partir nozes?|Chimpanzé|Vaca|Coala|Pinguim|Os mais novos aprendem a técnica a observar os adultos.
-NAT|2|Que cobra é a mais comprida do mundo?|Pitão-reticulada|Anaconda-verde|Cobra-real|Jiboia|A anaconda-verde é mais pesada, mas a pitão-reticulada é mais longa.
-NAT|2|Que serpente venenosa pode erguer a cabeça quase à altura de uma pessoa?|Cobra-real|Víbora|Cascavel|Jiboia|A cobra-real come sobretudo outras cobras.
+NAT|0|Que cobra é a mais comprida do mundo?|Pitão-reticulada|Anaconda-verde|Cobra-real|Jiboia|A anaconda-verde é mais pesada, mas a pitão-reticulada é mais longa.
+NAT|0|Que serpente venenosa pode erguer a cabeça quase à altura de uma pessoa?|Cobra-real|Víbora|Cascavel|Jiboia|A cobra-real come sobretudo outras cobras.
 NAT|1|O que fazem as cobras quando o "fato" lhes fica apertado?|Mudam de pele|Encolhem|Criam penas|Hibernam para sempre|Antes da muda, os olhos ficam com um tom azulado.
-NAT|2|Porque é que as cobras não pestanejam?|Não têm pálpebras móveis|Têm olhos de vidro|Não têm olhos|Dormem sempre|Uma escama transparente protege cada olho.
-NAT|2|Que lagarto de estimação tem pálpebras e pode viver mais de 15 anos?|Gecko-leopardo|Camaleão-anão|Basilisco|Dragão-de-komodo|Guarda gordura na cauda para os tempos de pouca comida.
-NAT|2|Que réptil grande come quase tudo e tem uma saliva com efeito venenoso?|Dragão-de-komodo|Iguana-verde|Tartaruga|Camaleão|Consegue detetar carne podre a vários quilómetros.
+NAT|0|Porque é que as cobras não pestanejam?|Não têm pálpebras móveis|Têm olhos de vidro|Não têm olhos|Dormem sempre|Uma escama transparente protege cada olho.
+NAT|0|Que lagarto de estimação tem pálpebras e pode viver mais de 15 anos?|Gecko-leopardo|Camaleão-anão|Basilisco|Dragão-de-komodo|Guarda gordura na cauda para os tempos de pouca comida.
+NAT|0|Que réptil grande come quase tudo e tem uma saliva com efeito venenoso?|Dragão-de-komodo|Iguana-verde|Tartaruga|Camaleão|Consegue detetar carne podre a vários quilómetros.
 NAT|1|O que fazem os crocodilos quando abrem muito a boca ao sol?|Refrescam-se|Cantam|Dormem a pensar|Caçam moscas|Eles quase não transpiram, por isso perdem calor pela boca.
-NAT|2|Que réptil de focinho muito fino come sobretudo peixe?|Gavial|Jacaré|Caimão|Iguana|Os machos de gavial têm um bolbo na ponta do focinho.
-NAT|2|Qual é a maior de todas as tartarugas marinhas?|Tartaruga-de-couro|Tartaruga-verde|Tartaruga-cabeçuda|Tartaruga-de-pente|Não tem carapaça dura como as outras e alimenta-se sobretudo de medusas.
+NAT|0|Que réptil de focinho muito fino come sobretudo peixe?|Gavial|Jacaré|Caimão|Iguana|Os machos de gavial têm um bolbo na ponta do focinho.
+NAT|0|Qual é a maior de todas as tartarugas marinhas?|Tartaruga-de-couro|Tartaruga-verde|Tartaruga-cabeçuda|Tartaruga-de-pente|Não tem carapaça dura como as outras e alimenta-se sobretudo de medusas.
 NAT|1|Que anfíbio tem a pele seca e verrugosa e anda mais do que salta?|Sapo|Rã|Salamandra|Tritão|As "verrugas" dos sapos não passam verrugas às pessoas.
-NAT|2|Que rã gigante da África Ocidental chega a pesar mais de 3 kg?|Rã-golias|Rã-touro|Rela|Rã-de-vidro|É a maior rã conhecida.
-NAT|2|Que rã-macho "choca" os girinos dentro do saco vocal?|Rã-de-darwin|Rela|Rã-touro|Rã-verde|Os pequenos saem pela boca do pai já transformados em rãzinhas.
-NAT|2|Que peixe de bico comprido é dos nadadores mais rápidos?|Espadarte|Sardinha|Carapau|Salmonete|O espadarte consegue aquecer os olhos para ver melhor no fundo.
-NAT|2|Que parente dos cavalos-marinhos parece uma agulha?|Marinha|Atum|Sargo|Robalo|Tal como nos cavalos-marinhos, é o macho que transporta os ovos.
+NAT|0|Que rã gigante da África Ocidental chega a pesar mais de 3 kg?|Rã-golias|Rã-touro|Rela|Rã-de-vidro|É a maior rã conhecida.
+NAT|0|Que rã-macho "choca" os girinos dentro do saco vocal?|Rã-de-darwin|Rela|Rã-touro|Rã-verde|Os pequenos saem pela boca do pai já transformados em rãzinhas.
+NAT|0|Que peixe de bico comprido é dos nadadores mais rápidos?|Espadarte|Sardinha|Carapau|Salmonete|O espadarte consegue aquecer os olhos para ver melhor no fundo.
+NAT|0|Que parente dos cavalos-marinhos parece uma agulha?|Marinha|Atum|Sargo|Robalo|Tal como nos cavalos-marinhos, é o macho que transporta os ovos.
 NAT|1|Que animal marinho se enche de água e fica uma bola de picos?|Peixe-porco-espinho|Sardinha|Truta|Enguia|Ao inchar, fica muito difícil de engolir.
-NAT|2|Que habitante das Galápagos "anda" no fundo e parece usar batom vermelho?|Peixe-morcego|Atum|Dourada|Pargo|Apoia-se nas barbatanas como se fossem pernas.
-NAT|2|Que peixe gigante e inofensivo tem "asas" e filtra plâncton?|Manta|Tubarão-branco|Moreia|Garoupa|As mantas podem ter mais de 5 metros de envergadura.
-NAT|2|Que tubarão usa a cauda comprida como um chicote para caçar?|Tubarão-raposo|Tubarão-martelo|Tubarão-baleia|Tubarão-branco|A cauda pode ser quase tão comprida como o resto do corpo.
+NAT|0|Que habitante das Galápagos "anda" no fundo e parece usar batom vermelho?|Peixe-morcego|Atum|Dourada|Pargo|Apoia-se nas barbatanas como se fossem pernas.
+NAT|0|Que peixe gigante e inofensivo tem "asas" e filtra plâncton?|Manta|Tubarão-branco|Moreia|Garoupa|As mantas podem ter mais de 5 metros de envergadura.
+NAT|0|Que tubarão usa a cauda comprida como um chicote para caçar?|Tubarão-raposo|Tubarão-martelo|Tubarão-baleia|Tubarão-branco|A cauda pode ser quase tão comprida como o resto do corpo.
 NAT|1|Que tubarão tem a cabeça em forma de T?|Tubarão-martelo|Tubarão-baleia|Tubarão-touro|Tubarão-azul|Os olhos nas pontas dão-lhe um campo de visão muito largo.
-NAT|2|Que baleia tem um longo dente em espiral?|Narval|Beluga|Orca|Cachalote|O dente do narval tem milhares de terminações nervosas.
-NAT|2|Que cetáceo tem o pescoço flexível e uma testa redonda que muda de forma?|Beluga|Orca|Baleia-azul|Cachalote|A maioria das baleias não consegue virar a cabeça.
+NAT|0|Que baleia tem um longo dente em espiral?|Narval|Beluga|Orca|Cachalote|O dente do narval tem milhares de terminações nervosas.
+NAT|0|Que cetáceo tem o pescoço flexível e uma testa redonda que muda de forma?|Beluga|Orca|Baleia-azul|Cachalote|A maioria das baleias não consegue virar a cabeça.
 NAT|1|Por onde respiram os golfinhos?|Por um orifício no alto da cabeça|Pelas guelras|Pela pele|Pela cauda|Têm de vir à superfície para respirar.
-NAT|2|O que usam muitas baleias para filtrar a comida?|Barbas|Guelras|Dentes afiados|Tentáculos|As barbas são feitas de queratina, como as nossas unhas.
-NAT|2|Que animal marinho tem um sangue usado para testar a pureza de medicamentos?|Caranguejo-ferradura|Lagosta|Estrela-do-mar|Ouriço-do-mar|O seu sangue reage à presença de certas bactérias.
-NAT|2|Que crustáceo adulto vive colado a rochas, barcos e até baleias?|Craca|Camarão|Santola|Lavagante|Darwin estudou as cracas durante cerca de oito anos.
-NAT|2|Qual destes crustáceos pode viver várias décadas?|Lavagante|Camarão|Pulga-do-mar|Krill|Cresce a largar a carapaça muitas vezes.
-NAT|2|Que molusco de recife pode pesar mais de 200 kg?|Amêijoa-gigante|Mexilhão|Ostra|Berbigão|Vive em recifes e tem algas parceiras dentro dos tecidos.
-NAT|2|Que animal marinho parece um pequeno leque e nada batendo as conchas?|Vieira|Lapa|Percebe|Búzio|A concha de vieira é o símbolo dos peregrinos de Santiago.
-NAT|2|O que faz um polvo para se mover muito depressa?|Expulsa um jato de água|Bate asas|Rola como uma bola|Usa uma cauda|Ao nadar a jato, um dos seus corações para de bater.
-NAT|2|Que animal marinho sem cabeça se move com centenas de "pés" de ventosa?|Estrela-do-mar|Lula|Camarão|Medusa|Os pés funcionam com a pressão da água.
+NAT|0|O que usam muitas baleias para filtrar a comida?|Barbas|Guelras|Dentes afiados|Tentáculos|As barbas são feitas de queratina, como as nossas unhas.
+NAT|0|Que animal marinho tem um sangue usado para testar a pureza de medicamentos?|Caranguejo-ferradura|Lagosta|Estrela-do-mar|Ouriço-do-mar|O seu sangue reage à presença de certas bactérias.
+NAT|0|Que crustáceo adulto vive colado a rochas, barcos e até baleias?|Craca|Camarão|Santola|Lavagante|Darwin estudou as cracas durante cerca de oito anos.
+NAT|0|Qual destes crustáceos pode viver várias décadas?|Lavagante|Camarão|Pulga-do-mar|Krill|Cresce a largar a carapaça muitas vezes.
+NAT|0|Que molusco de recife pode pesar mais de 200 kg?|Amêijoa-gigante|Mexilhão|Ostra|Berbigão|Vive em recifes e tem algas parceiras dentro dos tecidos.
+NAT|0|Que animal marinho parece um pequeno leque e nada batendo as conchas?|Vieira|Lapa|Percebe|Búzio|A concha de vieira é o símbolo dos peregrinos de Santiago.
+NAT|0|O que faz um polvo para se mover muito depressa?|Expulsa um jato de água|Bate asas|Rola como uma bola|Usa uma cauda|Ao nadar a jato, um dos seus corações para de bater.
+NAT|0|Que animal marinho sem cabeça se move com centenas de "pés" de ventosa?|Estrela-do-mar|Lula|Camarão|Medusa|Os pés funcionam com a pressão da água.
 NAT|1|Que bichinho vermelho de pintas pretas gosta de pousar nas mãos?|Joaninha|Vespa|Formiga|Barata|Há joaninhas amarelas e até pretas.
 NAT|1|Onde têm muitas borboletas os sensores de sabor?|Nas patas|Nas asas|Na barriga|Nos olhos|Ao pousar numa folha, percebem se serve para pôr ovos.
 NAT|1|O que cobre as asas das borboletas e sai como um pó?|Escamas minúsculas|Penas|Pelos de gato|Areia|O nome científico das borboletas significa "asa com escamas".
-NAT|2|Onde têm os grilos os "ouvidos"?|Nas patas da frente|Nas antenas|Na cauda|Na cabeça|Há uma membrana fina em cada pata da frente.
-NAT|2|Contando o canto de que inseto se pode estimar a temperatura?|Grilo|Mosca|Pirilampo|Formiga|Quanto mais calor, mais rápido canta o grilo.
-NAT|2|Que inseto consegue voar em todas as direções e até pairar, como um helicóptero?|Libélula|Joaninha|Gafanhoto|Cigarra|Mexe os dois pares de asas de forma independente.
-NAT|2|Quantas lentes podem ter os olhos compostos de uma libélula?|Dezenas de milhares|Duas|Oito|Cerca de cem|A libélula vê quase em todas as direções ao mesmo tempo.
+NAT|0|Onde têm os grilos os "ouvidos"?|Nas patas da frente|Nas antenas|Na cauda|Na cabeça|Há uma membrana fina em cada pata da frente.
+NAT|0|Contando o canto de que inseto se pode estimar a temperatura?|Grilo|Mosca|Pirilampo|Formiga|Quanto mais calor, mais rápido canta o grilo.
+NAT|0|Que inseto consegue voar em todas as direções e até pairar, como um helicóptero?|Libélula|Joaninha|Gafanhoto|Cigarra|Mexe os dois pares de asas de forma independente.
+NAT|0|Quantas lentes podem ter os olhos compostos de uma libélula?|Dezenas de milhares|Duas|Oito|Cerca de cem|A libélula vê quase em todas as direções ao mesmo tempo.
 NAT|1|Que inseto salta muito e faz barulho nos campos no verão?|Gafanhoto|Traça|Pulgão|Abelha|Alguns gafanhotos juntam-se em nuvens de milhões.
-NAT|2|Como se chama a fase de "casulo" entre lagarta e borboleta?|Crisálida|Larva|Ninfa|Ovo|Dentro da crisálida, o corpo da lagarta reorganiza-se quase todo.
-NAT|2|Que inseto vive em colónias com rei e rainha e come madeira?|Térmita|Vespa|Abelha|Formiga|As térmitas são parentes mais próximas das baratas do que das formigas.
-NAT|2|O que fazem as abelhas obreiras quando picam uma pessoa?|Muitas morrem depois|Mudam de cor|Ganham outro ferrão|Põem ovos|O ferrão com farpas fica preso na nossa pele.
+NAT|0|Como se chama a fase de "casulo" entre lagarta e borboleta?|Crisálida|Larva|Ninfa|Ovo|Dentro da crisálida, o corpo da lagarta reorganiza-se quase todo.
+NAT|0|Que inseto vive em colónias com rei e rainha e come madeira?|Térmita|Vespa|Abelha|Formiga|As térmitas são parentes mais próximas das baratas do que das formigas.
+NAT|0|O que fazem as abelhas obreiras quando picam uma pessoa?|Muitas morrem depois|Mudam de cor|Ganham outro ferrão|Põem ovos|O ferrão com farpas fica preso na nossa pele.
 NAT|1|De que forma são as células dos favos de mel?|Hexágonos|Círculos|Triângulos|Quadrados|Esta forma aproveita bem o espaço com pouca cera.
-NAT|2|Que abelha grande e peluda ajuda a polinizar os tomates a "vibrar"?|Abelhão|Vespa|Zângão de colmeia|Varejeira|A vibração solta o pólen das flores do tomateiro.
-NAT|2|Como se chamam as abelhas-macho?|Zângãos|Obreiras|Rainhos|Besouros|Os zângãos não têm ferrão.
-NAT|2|Que aranha tece a teia e a usa como "rede de arrasto" lançada com as patas?|Aranha-de-cara-de-ogre|Viúva-negra|Tarântula|Opilião|Segura a pequena teia e atira-a sobre os insetos.
-NAT|2|Porque é que muitas aranhas não ficam presas na própria teia?|Evitam os fios pegajosos|Não têm patas|Voam sempre|Têm escamas|Nem todos os fios da teia são pegajosos.
-NAT|2|Que aranha grande e peluda muda de pele para crescer e pode viver muitos anos?|Tarântula|Aranha-saltadora|Aranha-caseira|Aranha-pavão|Algumas fêmeas de tarântula vivem mais de 20 anos.
-NAT|2|Que aranha persegue a presa com grande visão, sem usar teia?|Aranha-saltadora|Viúva-negra|Aranha-de-jardim|Aranha-caseira|Antes de saltar, prende um fio de segurança.
+NAT|0|Que abelha grande e peluda ajuda a polinizar os tomates a "vibrar"?|Abelhão|Vespa|Zângão de colmeia|Varejeira|A vibração solta o pólen das flores do tomateiro.
+NAT|0|Como se chamam as abelhas-macho?|Zângãos|Obreiras|Rainhos|Besouros|Os zângãos não têm ferrão.
+NAT|0|Que aranha tece a teia e a usa como "rede de arrasto" lançada com as patas?|Aranha-de-cara-de-ogre|Viúva-negra|Tarântula|Opilião|Segura a pequena teia e atira-a sobre os insetos.
+NAT|0|Porque é que muitas aranhas não ficam presas na própria teia?|Evitam os fios pegajosos|Não têm patas|Voam sempre|Têm escamas|Nem todos os fios da teia são pegajosos.
+NAT|0|Que aranha grande e peluda muda de pele para crescer e pode viver muitos anos?|Tarântula|Aranha-saltadora|Aranha-caseira|Aranha-pavão|Algumas fêmeas de tarântula vivem mais de 20 anos.
+NAT|0|Que aranha persegue a presa com grande visão, sem usar teia?|Aranha-saltadora|Viúva-negra|Aranha-de-jardim|Aranha-caseira|Antes de saltar, prende um fio de segurança.
 NAT|1|Que animal tem muitas patas e pica com duas "pinças" junto à cabeça?|Centopeia|Minhoca|Lesma|Caracol|Apesar do nome, não tem exatamente cem patas.
 NAT|1|Qual é a planta que dá flores amarelas e depois uma bola de "plumas" que se sopra?|Dente-de-leão|Malmequer|Papoila|Girassol|Cada pluma transporta uma semente, levada pelo vento.
-NAT|2|Que planta se agarra ao pelo dos animais e inspirou o velcro?|Bardana|Urtiga|Hera|Trevo|Os seus frutos têm pequenos ganchos.
+NAT|0|Que planta se agarra ao pelo dos animais e inspirou o velcro?|Bardana|Urtiga|Hera|Trevo|Os seus frutos têm pequenos ganchos.
 NAT|1|De que cor são, muitas vezes, as papoilas dos campos?|Vermelhas|Azuis|Pretas|Verdes|As sementes de papoila usam-se em pães e bolos.
-NAT|2|Que flor é afinal um conjunto de muitas flores e, em nova, segue o Sol?|Girassol|Tulipa|Lírio|Orquídea|Cada pevide vem de uma pequena flor do centro.
-NAT|2|Que flor foi tão valiosa na Holanda que causou uma bolha financeira?|Tulipa|Rosa|Orquídea|Margarida|No século XVII, um bolbo chegou a valer mais do que uma casa.
-NAT|2|Que árvore de fruto tem em Portugal exemplares com mais de mil anos estimados?|Oliveira|Eucalipto|Choupo|Acácia|A Oliveira do Mouchão, em Abrantes, é das mais famosas.
-NAT|2|Que árvore de folhas com cheiro fresco se usa em rebuçados para a tosse?|Eucalipto|Sobreiro|Salgueiro|Plátano|O eucalipto é originário da Austrália.
-NAT|2|Que árvore tem sementes com duas "asas" que giram ao cair?|Bordo|Castanheiro|Figueira|Nogueira|O movimento giratório ajuda a semente a afastar-se da árvore.
-NAT|2|Que árvore se sangra para tirar um xarope doce no Canadá?|Bordo-açucareiro|Eucalipto|Pinheiro-bravo|Carvalho|São precisos cerca de 40 litros de seiva para 1 litro de xarope.
-NAT|2|Que árvore dá resina que se recolhe com incisões em Portugal?|Pinheiro-bravo|Sobreiro|Oliveira|Laranjeira|Da resina faz-se aguarrás e colofónia.
+NAT|0|Que flor é afinal um conjunto de muitas flores e, em nova, segue o Sol?|Girassol|Tulipa|Lírio|Orquídea|Cada pevide vem de uma pequena flor do centro.
+NAT|0|Que flor foi tão valiosa na Holanda que causou uma bolha financeira?|Tulipa|Rosa|Orquídea|Margarida|No século XVII, um bolbo chegou a valer mais do que uma casa.
+NAT|0|Que árvore de fruto tem em Portugal exemplares com mais de mil anos estimados?|Oliveira|Eucalipto|Choupo|Acácia|A Oliveira do Mouchão, em Abrantes, é das mais famosas.
+NAT|0|Que árvore de folhas com cheiro fresco se usa em rebuçados para a tosse?|Eucalipto|Sobreiro|Salgueiro|Plátano|O eucalipto é originário da Austrália.
+NAT|0|Que árvore tem sementes com duas "asas" que giram ao cair?|Bordo|Castanheiro|Figueira|Nogueira|O movimento giratório ajuda a semente a afastar-se da árvore.
+NAT|0|Que árvore se sangra para tirar um xarope doce no Canadá?|Bordo-açucareiro|Eucalipto|Pinheiro-bravo|Carvalho|São precisos cerca de 40 litros de seiva para 1 litro de xarope.
+NAT|0|Que árvore dá resina que se recolhe com incisões em Portugal?|Pinheiro-bravo|Sobreiro|Oliveira|Laranjeira|Da resina faz-se aguarrás e colofónia.
 NAT|1|Que fruto cresce diretamente no tronco, em algumas árvores tropicais?|Cacau|Maçã|Cereja|Pera|Cada fruto do cacaueiro traz dezenas de sementes.
-NAT|2|Qual é o fruto enorme que cresce em árvore e pode passar os 30 kg?|Jaca|Melancia|Abóbora|Meloa|A jaca verde é usada em pratos como substituto de carne.
+NAT|0|Qual é o fruto enorme que cresce em árvore e pode passar os 30 kg?|Jaca|Melancia|Abóbora|Meloa|A jaca verde é usada em pratos como substituto de carne.
 NAT|1|De que planta saem as bananas?|De uma erva gigante|De um arbusto de picos|De uma trepadeira|De uma raiz|O "tronco" da bananeira é feito de folhas enroladas.
-NAT|2|O ananás nasce…|Numa planta baixa, um por caule|No alto de uma palmeira|Debaixo da terra|Numa videira|Pode demorar mais de um ano a amadurecer.
-NAT|2|O nome do fruto kiwi homenageia uma ave, por causa dos produtores de que país?|Nova Zelândia|China|Austrália|Chile|O fruto é originário da China.
-NAT|2|Que planta aquática tem folhas que repelem a água e se mantêm limpas?|Lótus|Junco|Tabua|Lentilha-de-água|Este efeito inspirou tintas e tecidos autolimpantes.
-NAT|2|Que planta aquática muito pequena está entre as menores plantas com flor?|Volfia (lentilha-de-água)|Nenúfar|Junco|Lótus|Cada planta é menor do que um grão de arroz.
-NAT|2|Que planta do deserto pode parecer seca e "morta" e reviver com água?|Rosa-de-jericó|Aloé|Cato|Palmeira|Enrola-se numa bola quando seca.
+NAT|0|O ananás nasce…|Numa planta baixa, um por caule|No alto de uma palmeira|Debaixo da terra|Numa videira|Pode demorar mais de um ano a amadurecer.
+NAT|0|O nome do fruto kiwi homenageia uma ave, por causa dos produtores de que país?|Nova Zelândia|China|Austrália|Chile|O fruto é originário da China.
+NAT|0|Que planta aquática tem folhas que repelem a água e se mantêm limpas?|Lótus|Junco|Tabua|Lentilha-de-água|Este efeito inspirou tintas e tecidos autolimpantes.
+NAT|0|Que planta aquática muito pequena está entre as menores plantas com flor?|Volfia (lentilha-de-água)|Nenúfar|Junco|Lótus|Cada planta é menor do que um grão de arroz.
+NAT|0|Que planta do deserto pode parecer seca e "morta" e reviver com água?|Rosa-de-jericó|Aloé|Cato|Palmeira|Enrola-se numa bola quando seca.
 NAT|1|Que planta das dunas ou desertos tem picos em vez de folhas?|Cato|Feto|Musgo|Nenúfar|Os picos protegem-na de quem a quer comer.
-NAT|2|Que planta carnívora aquática aspira pequenos animais com saquinhos?|Utriculária|Drósera|Dioneia|Nepentes|A armadilha abre e fecha em milésimos de segundo.
+NAT|0|Que planta carnívora aquática aspira pequenos animais com saquinhos?|Utriculária|Drósera|Dioneia|Nepentes|A armadilha abre e fecha em milésimos de segundo.
 NAT|1|Qual destes seres vivos não precisa de luz para crescer?|Cogumelo|Girassol|Relva|Carvalho|Os fungos não fazem fotossíntese: alimentam-se de matéria orgânica.
-NAT|2|Os fungos são geneticamente mais próximos de quê?|Dos animais|Das plantas|Das bactérias|Dos vírus|Nós partilhamos um antepassado mais recente com eles do que as plantas.
-NAT|2|Que seres da floresta, sem serem animais nem plantas, podem brilhar à noite?|Alguns fungos|Os musgos|Os fetos|As pedras-pomes|Conhecem-se dezenas de espécies de fungos que emitem luz.
-NAT|2|Que fungo "domina" formigas e as faz subir a uma planta?|Ophiocordyceps|Penicillium|Levedura|Cantarelo|Inspirou o enredo de um famoso videojogo de sobrevivência.
+NAT|0|Os fungos são geneticamente mais próximos de quê?|Dos animais|Das plantas|Das bactérias|Dos vírus|Nós partilhamos um antepassado mais recente com eles do que as plantas.
+NAT|0|Que seres da floresta, sem serem animais nem plantas, podem brilhar à noite?|Alguns fungos|Os musgos|Os fetos|As pedras-pomes|Conhecem-se dezenas de espécies de fungos que emitem luz.
+NAT|0|Que fungo "domina" formigas e as faz subir a uma planta?|Ophiocordyceps|Penicillium|Levedura|Cantarelo|Inspirou o enredo de um famoso videojogo de sobrevivência.
 NAT|1|Qual é o animal que consegue girar as orelhas para lados diferentes?|Cavalo|Peixe|Cobra|Caracol|Os cavalos usam as orelhas para mostrar o que sentem.
-NAT|2|Que animal tem os maiores olhos entre os mamíferos terrestres?|Cavalo|Elefante|Leão|Urso|Os cavalos veem quase a toda a volta.
+NAT|0|Que animal tem os maiores olhos entre os mamíferos terrestres?|Cavalo|Elefante|Leão|Urso|Os cavalos veem quase a toda a volta.
 NAT|1|Que animal de quinta ficou famoso por farejar trufas debaixo da terra?|Porco|Vaca|Ovelha|Cabra|Hoje usam-se sobretudo cães, porque os porcos gostam de as comer.
-NAT|2|Que animal consegue reconhecer caras de outros da mesma espécie durante anos?|Ovelha|Minhoca|Caracol|Medusa|Estudos mostraram que se lembram de dezenas de caras.
+NAT|0|Que animal consegue reconhecer caras de outros da mesma espécie durante anos?|Ovelha|Minhoca|Caracol|Medusa|Estudos mostraram que se lembram de dezenas de caras.
 NAT|1|Que animal de quinta consegue ver quase tudo à volta com pupilas horizontais?|Cabra|Cão|Galinha|Gato|Ao baixar a cabeça, os olhos rodam para manter a pupila na horizontal.
-NAT|2|Quantos tipos de recetores de cor têm os olhos de muitas aves?|Quatro|Um|Dois|Dez|Muitas aves veem também o ultravioleta.
+NAT|0|Quantos tipos de recetores de cor têm os olhos de muitas aves?|Quatro|Um|Dois|Dez|Muitas aves veem também o ultravioleta.
 NAT|1|O que faz um gato para se limpar?|Lambe-se com a língua áspera|Rebola na lama|Toma banho no rio|Sacode areia|A língua tem pequenos ganchos que penteiam o pelo.
-CIE|2|Como se chama a "bolha" criada pelo vento solar à volta do Sistema Solar?|Heliosfera|Magnetosfera|Estratosfera|Ionosfera|As sondas Voyager já a atravessaram.
-CIE|2|Qual é o planeta anão que tem uma grande "planície em coração"?|Plutão|Ceres|Éris|Haumea|A região em forma de coração chama-se Tombaugh Regio.
-CIE|2|Em que planeta fica o maior vulcão conhecido do Sistema Solar?|Marte|Vénus|Mercúrio|Saturno|Chama-se Monte Olimpo e tem mais do dobro da altura do Evereste.
-CIE|2|Que planeta encolheu ao arrefecer e ganhou enormes falésias?|Mercúrio|Júpiter|Neptuno|Úrano|Algumas falésias de Mercúrio têm centenas de quilómetros de comprimento.
-CIE|2|Que planeta, quase sem atmosfera, tem dias tórridos e noites geladas?|Mercúrio|Vénus|Terra|Júpiter|A diferença de temperatura passa os 500 graus.
-CIE|2|Em que se transformará o Sol no fim da vida?|Numa anã branca|Num buraco negro|Numa supernova|Num planeta|Antes disso, passará pela fase de gigante vermelha.
-CIE|2|Como se chama o que sobra de uma estrela gigante, muito densa, que não é buraco negro?|Estrela de neutrões|Anã castanha|Cometa|Nebulosa|Uma colher desse material pesaria milhares de milhões de toneladas.
-CIE|2|Como se chamam as nuvens de gás e poeira onde nascem estrelas?|Nebulosas|Meteoros|Asteroides|Galáxias|A Nebulosa de Orion vê-se a olho nu.
+CIE|0|Como se chama a "bolha" criada pelo vento solar à volta do Sistema Solar?|Heliosfera|Magnetosfera|Estratosfera|Ionosfera|As sondas Voyager já a atravessaram.
+CIE|0|Qual é o planeta anão que tem uma grande "planície em coração"?|Plutão|Ceres|Éris|Haumea|A região em forma de coração chama-se Tombaugh Regio.
+CIE|0|Em que planeta fica o maior vulcão conhecido do Sistema Solar?|Marte|Vénus|Mercúrio|Saturno|Chama-se Monte Olimpo e tem mais do dobro da altura do Evereste.
+CIE|0|Que planeta encolheu ao arrefecer e ganhou enormes falésias?|Mercúrio|Júpiter|Neptuno|Úrano|Algumas falésias de Mercúrio têm centenas de quilómetros de comprimento.
+CIE|0|Que planeta, quase sem atmosfera, tem dias tórridos e noites geladas?|Mercúrio|Vénus|Terra|Júpiter|A diferença de temperatura passa os 500 graus.
+CIE|0|Em que se transformará o Sol no fim da vida?|Numa anã branca|Num buraco negro|Numa supernova|Num planeta|Antes disso, passará pela fase de gigante vermelha.
+CIE|0|Como se chama o que sobra de uma estrela gigante, muito densa, que não é buraco negro?|Estrela de neutrões|Anã castanha|Cometa|Nebulosa|Uma colher desse material pesaria milhares de milhões de toneladas.
+CIE|0|Como se chamam as nuvens de gás e poeira onde nascem estrelas?|Nebulosas|Meteoros|Asteroides|Galáxias|A Nebulosa de Orion vê-se a olho nu.
 CIE|1|Que constelação tem três estrelas alinhadas a fazer de "cinturão"?|Orion|Ursa Menor|Cassiopeia|Cisne|Em Portugal chamam-lhes também as Três Marias.
-CIE|2|Que constelação tem a forma de um W ou M?|Cassiopeia|Orion|Leão|Lira|Em Portugal vê-se quase todo o ano, a rodar à volta da Estrela Polar.
-CIE|2|Como se chama a chuva de meteoros famosa de agosto?|Perseidas|Leónidas|Gemínidas|Líridas|Acontece quando a Terra atravessa o rasto de um cometa.
-CIE|2|Para que lado aponta a cauda de um cometa?|Para longe do Sol|Para a Terra|Para o Sol|Para a Lua|O vento solar empurra o gás e o pó.
-CIE|2|Que missão da NASA desviou um asteroide, de propósito, em 2022?|DART|Juno|Cassini|Kepler|A órbita do pequeno asteroide Dimorfo mudou.
-CIE|2|Como se chama o robô da NASA que aterrou em Marte em 2021?|Perseverance|Curiosity|Spirit|Sojourner|Levava consigo um pequeno helicóptero.
-CIE|2|Qual era o nome do pequeno helicóptero que voou em Marte?|Ingenuity|Philae|Opportunity|Sputnik|Foi o primeiro voo motorizado e controlado noutro planeta.
+CIE|0|Que constelação tem a forma de um W ou M?|Cassiopeia|Orion|Leão|Lira|Em Portugal vê-se quase todo o ano, a rodar à volta da Estrela Polar.
+CIE|0|Como se chama a chuva de meteoros famosa de agosto?|Perseidas|Leónidas|Gemínidas|Líridas|Acontece quando a Terra atravessa o rasto de um cometa.
+CIE|0|Para que lado aponta a cauda de um cometa?|Para longe do Sol|Para a Terra|Para o Sol|Para a Lua|O vento solar empurra o gás e o pó.
+CIE|0|Que missão da NASA desviou um asteroide, de propósito, em 2022?|DART|Juno|Cassini|Kepler|A órbita do pequeno asteroide Dimorfo mudou.
+CIE|0|Como se chama o robô da NASA que aterrou em Marte em 2021?|Perseverance|Curiosity|Spirit|Sojourner|Levava consigo um pequeno helicóptero.
+CIE|0|Qual era o nome do pequeno helicóptero que voou em Marte?|Ingenuity|Philae|Opportunity|Sputnik|Foi o primeiro voo motorizado e controlado noutro planeta.
 CIE|1|Como se chamam as pessoas que viajam para o espaço?|Astronautas|Geólogos|Marinheiros|Pilotos de balão|Na Rússia chamam-se cosmonautas.
-CIE|2|Porque é que no espaço não se pode verter água num copo?|Flutua em bolas|Congela sempre|Fica preta|Vira sólida|Os astronautas bebem por palhinhas em sacos.
-CIE|2|Quantas vezes por dia, mais ou menos, vê nascer o Sol quem está na Estação Espacial?|16|1|2|48|A estação dá uma volta à Terra em hora e meia.
-CIE|2|O que é a "bolacha" dourada que as sondas Voyager levam?|Um disco com sons da Terra|Uma moeda|Um mapa de Marte|Um relógio|O disco inclui músicas e saudações em várias línguas.
-CIE|2|Como terá nascido a Lua, segundo a teoria mais aceite?|De um grande impacto na Terra|De um cometa gelado|De um vulcão lunar|Do Sol|Os destroços do choque juntaram-se e formaram a Lua.
-CIE|2|Como se chama a "Lua cheia" que parece maior por estar mais perto?|Superlua|Lua azul|Lua nova|Meia-lua|O ponto da órbita mais próximo chama-se perigeu.
-CIE|2|O que é uma "Lua azul" no sentido popular?|A segunda Lua cheia num mês|Uma Lua pintada|Um eclipse solar|A Lua ao meio-dia|A expressão inglesa "once in a blue moon" quer dizer raramente.
-CIE|2|Porque se vê o céu negro na Lua, mesmo de dia?|Quase não há atmosfera|O Sol apaga-se|É sempre noite|A Lua é preta|Sem ar, a luz não se espalha no céu.
+CIE|0|Porque é que no espaço não se pode verter água num copo?|Flutua em bolas|Congela sempre|Fica preta|Vira sólida|Os astronautas bebem por palhinhas em sacos.
+CIE|0|Quantas vezes por dia, mais ou menos, vê nascer o Sol quem está na Estação Espacial?|16|1|2|48|A estação dá uma volta à Terra em hora e meia.
+CIE|0|O que é a "bolacha" dourada que as sondas Voyager levam?|Um disco com sons da Terra|Uma moeda|Um mapa de Marte|Um relógio|O disco inclui músicas e saudações em várias línguas.
+CIE|0|Como terá nascido a Lua, segundo a teoria mais aceite?|De um grande impacto na Terra|De um cometa gelado|De um vulcão lunar|Do Sol|Os destroços do choque juntaram-se e formaram a Lua.
+CIE|0|Como se chama a "Lua cheia" que parece maior por estar mais perto?|Superlua|Lua azul|Lua nova|Meia-lua|O ponto da órbita mais próximo chama-se perigeu.
+CIE|0|O que é uma "Lua azul" no sentido popular?|A segunda Lua cheia num mês|Uma Lua pintada|Um eclipse solar|A Lua ao meio-dia|A expressão inglesa "once in a blue moon" quer dizer raramente.
+CIE|0|Porque se vê o céu negro na Lua, mesmo de dia?|Quase não há atmosfera|O Sol apaga-se|É sempre noite|A Lua é preta|Sem ar, a luz não se espalha no céu.
 CIE|1|Como se chamam as colunas de água quente que jorram do chão?|Géiseres|Fumarolas|Fiordes|Deltas|A palavra vem de Geysir, na Islândia.
 CIE|1|Os glaciares são feitos de que tipo de água?|Doce|Salgada|Com gás|Termal|Os glaciares deslizam muito devagar.
 CIE|1|Como se chama um vale fundo escavado por glaciar e invadido pelo mar?|Fiorde|Delta|Baía|Estuário|A Noruega é famosa pelos seus fiordes.
-CIE|2|Qual é a pedra muito comum no norte de Portugal, com grãos visíveis?|Granito|Mármore|Basalto|Pedra-pomes|Os grãos são cristais de quartzo, feldspato e mica.
-CIE|2|Que rocha escura forma grande parte do fundo do oceano?|Basalto|Granito|Mármore|Arenito|Nos Açores, muitas casas usam basalto.
-CIE|2|O que é o "ouro dos tolos"?|Pirite|Cobre|Mica|Quartzo|A pirite é um composto de ferro e enxofre.
-CIE|2|Que pedra preciosa verde é uma variedade de berilo?|Esmeralda|Rubi|Safira|Topázio|A cor verde vem de vestígios de crómio ou vanádio.
-CIE|2|Rubi e safira são variedades de que mineral?|Coríndon|Quartzo|Diamante|Calcite|A diferença de cor vem de pequenas impurezas.
-CIE|2|Que pedra roxa é um tipo de quartzo?|Ametista|Esmeralda|Jade|Opala|O nome em grego quer dizer "não embriagado".
-CIE|2|Que pedra brilha em várias cores e tem água no interior?|Opala|Granito|Quartzo|Obsidiana|A maior parte das opalas vem da Austrália.
-CIE|2|Como se chama o processo em que um osso ou planta vira pedra?|Fossilização|Oxidação|Destilação|Fermentação|Os minerais vão substituindo o material original.
+CIE|0|Qual é a pedra muito comum no norte de Portugal, com grãos visíveis?|Granito|Mármore|Basalto|Pedra-pomes|Os grãos são cristais de quartzo, feldspato e mica.
+CIE|0|Que rocha escura forma grande parte do fundo do oceano?|Basalto|Granito|Mármore|Arenito|Nos Açores, muitas casas usam basalto.
+CIE|0|O que é o "ouro dos tolos"?|Pirite|Cobre|Mica|Quartzo|A pirite é um composto de ferro e enxofre.
+CIE|0|Que pedra preciosa verde é uma variedade de berilo?|Esmeralda|Rubi|Safira|Topázio|A cor verde vem de vestígios de crómio ou vanádio.
+CIE|0|Rubi e safira são variedades de que mineral?|Coríndon|Quartzo|Diamante|Calcite|A diferença de cor vem de pequenas impurezas.
+CIE|0|Que pedra roxa é um tipo de quartzo?|Ametista|Esmeralda|Jade|Opala|O nome em grego quer dizer "não embriagado".
+CIE|0|Que pedra brilha em várias cores e tem água no interior?|Opala|Granito|Quartzo|Obsidiana|A maior parte das opalas vem da Austrália.
+CIE|0|Como se chama o processo em que um osso ou planta vira pedra?|Fossilização|Oxidação|Destilação|Fermentação|Os minerais vão substituindo o material original.
 CIE|1|Qual destes animais enormes foi extinto há milhões de anos?|Tiranossauro|Elefante|Girafa|Baleia-azul|Vivemos mais perto no tempo do T. rex do que o T. rex do estegossauro.
 CIE|1|Que animais de hoje são descendentes diretos dos dinossauros?|Aves|Lagartos|Crocodilos|Sapos|Uma galinha é, tecnicamente, um dinossauro.
-CIE|2|Que vila portuguesa é famosa pelos fósseis de dinossauros e um museu?|Lourinhã|Sintra|Óbidos|Tavira|Lá foram descobertos ovos com embriões de dinossauro.
+CIE|0|Que vila portuguesa é famosa pelos fósseis de dinossauros e um museu?|Lourinhã|Sintra|Óbidos|Tavira|Lá foram descobertos ovos com embriões de dinossauro.
 CIE|1|Que "elefante peludo" da Idade do Gelo ainda é encontrado congelado?|Mamute-lanoso|Mastim|Tigre-dentes-de-sabre|Ictiossauro|Os últimos mamutes viveram numa ilha há cerca de 4000 anos.
-CIE|2|Que antepassado nosso tem o esqueleto famoso chamado "Lucy"?|Australopiteco|Neandertal|Homo sapiens|Cro-Magnon|O nome vem de uma canção dos Beatles.
-CIE|2|Que parentes humanos extintos deixaram genes em muitos europeus?|Neandertais|Dinossauros|Mamutes|Chimpanzés|Muitas pessoas têm cerca de 2% de ADN neandertal.
-CIE|2|Como se chama o gelo que fica muito liso e transparente na estrada?|Gelo negro|Granizo|Geada|Neve carbónica|É difícil de ver e por isso perigoso.
+CIE|0|Que antepassado nosso tem o esqueleto famoso chamado "Lucy"?|Australopiteco|Neandertal|Homo sapiens|Cro-Magnon|O nome vem de uma canção dos Beatles.
+CIE|0|Que parentes humanos extintos deixaram genes em muitos europeus?|Neandertais|Dinossauros|Mamutes|Chimpanzés|Muitas pessoas têm cerca de 2% de ADN neandertal.
+CIE|0|Como se chama o gelo que fica muito liso e transparente na estrada?|Gelo negro|Granizo|Geada|Neve carbónica|É difícil de ver e por isso perigoso.
 CIE|1|Como se chamam as pedras de gelo que caem em trovoadas?|Granizo|Orvalho|Geada|Nevoeiro|Algumas pedras podem ter o tamanho de uma bola de ténis.
-CIE|2|Que cheiro a "ar fresco" vem de um gás criado por relâmpagos?|Ozono|Hélio|Metano|Néon|O nome vem da palavra grega para "cheirar".
-CIE|2|O raio pode aquecer o ar a uma temperatura…|Maior que a da superfície do Sol|Igual à de um forno|De água a ferver|Abaixo de zero|O canal do raio chega a cerca de 30 000 graus.
-CIE|2|Como se chama o brilho azulado em mastros durante trovoadas?|Fogo de Santelmo|Aurora boreal|Fogo-fátuo|Raio verde|Os marinheiros viam-no como um sinal de proteção.
-CIE|2|Como se chama um tornado que se forma sobre o mar?|Tromba-d'água|Maré viva|Ressaca|Ciclone|Parece sugar água, mas o funil é sobretudo condensação.
-CIE|2|Quando ocorrem as marés mais altas, as "marés vivas"?|Na Lua cheia e Lua nova|No quarto crescente|No verão apenas|Ao meio-dia|O Sol e a Lua puxam em linha.
+CIE|0|Que cheiro a "ar fresco" vem de um gás criado por relâmpagos?|Ozono|Hélio|Metano|Néon|O nome vem da palavra grega para "cheirar".
+CIE|0|O raio pode aquecer o ar a uma temperatura…|Maior que a da superfície do Sol|Igual à de um forno|De água a ferver|Abaixo de zero|O canal do raio chega a cerca de 30 000 graus.
+CIE|0|Como se chama o brilho azulado em mastros durante trovoadas?|Fogo de Santelmo|Aurora boreal|Fogo-fátuo|Raio verde|Os marinheiros viam-no como um sinal de proteção.
+CIE|0|Como se chama um tornado que se forma sobre o mar?|Tromba-d'água|Maré viva|Ressaca|Ciclone|Parece sugar água, mas o funil é sobretudo condensação.
+CIE|0|Quando ocorrem as marés mais altas, as "marés vivas"?|Na Lua cheia e Lua nova|No quarto crescente|No verão apenas|Ao meio-dia|O Sol e a Lua puxam em linha.
 CIE|1|Visto de um avião, o arco-íris pode ter que forma?|Um círculo completo|Um quadrado|Uma linha reta|Um triângulo|O chão costuma cortar a metade de baixo.
 CIE|1|Que cor resulta da mistura de todas as cores da luz visível?|Branca|Preta|Verde|Castanha|A luz branca contém todas as cores visíveis.
 CIE|1|Num espelho plano, a imagem parece estar…|Atrás do espelho|Na superfície|À frente|Debaixo|Está à mesma distância que o objeto, mas do outro lado.
 CIE|1|Que invento usa espelhos para ver por cima de um muro?|Periscópio|Telescópio|Caleidoscópio|Estetoscópio|É usado nos submarinos.
 CIE|1|Que brinquedo com espelhos faz padrões coloridos?|Caleidoscópio|Ioiô|Pião|Bússola|Foi inventado por David Brewster no século XIX.
-CIE|2|Que luz usam algumas lâmpadas para "revelar" tintas fluorescentes?|Ultravioleta (luz negra)|Infravermelha|Raios gama|Micro-ondas|A água tónica, com quinino, brilha azul sob luz negra.
+CIE|0|Que luz usam algumas lâmpadas para "revelar" tintas fluorescentes?|Ultravioleta (luz negra)|Infravermelha|Raios gama|Micro-ondas|A água tónica, com quinino, brilha azul sob luz negra.
 CIE|1|Que tipo de ondas traz a música até ao rádio do carro?|Eletromagnéticas|Sonoras|Do mar|Sísmicas|A voz é convertida em sinal e volta a ser som no rádio.
 CIE|1|No vácuo, o som de um despertador…|Não se ouve|Fica mais alto|Fica agudo|Ouve-se duas vezes|O som precisa de matéria para viajar.
 CIE|1|O que é que vibra para produzirmos a voz?|Cordas vocais|Os dentes|A úvula|O nariz|São duas pregas na laringe que vibram com o ar.
-CIE|2|Uma voz pode partir um copo se acertar em quê?|Na frequência natural do vidro|Na cor do vidro|Na idade do cantor|Na hora do dia|O fenómeno chama-se ressonância.
-CIE|2|Que sistema os submarinos usam para "ver" com som?|Sonar|Radar|Laser|GPS|Os golfinhos fazem algo parecido com a ecolocalização.
+CIE|0|Uma voz pode partir um copo se acertar em quê?|Na frequência natural do vidro|Na cor do vidro|Na idade do cantor|Na hora do dia|O fenómeno chama-se ressonância.
+CIE|0|Que sistema os submarinos usam para "ver" com som?|Sonar|Radar|Laser|GPS|Os golfinhos fazem algo parecido com a ecolocalização.
 CIE|1|Porque é que somos empurrados para a frente quando o carro trava?|Inércia|Gravidade|Atrito do ar|Magnetismo|Os corpos tendem a continuar o movimento.
-CIE|2|Porque é que um pião a girar se mantém de pé?|Efeito giroscópico|Magnetismo|Peso zero|Ar quente|As bicicletas também beneficiam de efeitos de rotação.
-CIE|2|O que empurra o líquido para cima quando bebemos por uma palhinha?|Pressão do ar|Gravidade|Luz|Eletricidade|Ao chupar, baixamos a pressão e o ar empurra o líquido.
+CIE|0|Porque é que um pião a girar se mantém de pé?|Efeito giroscópico|Magnetismo|Peso zero|Ar quente|As bicicletas também beneficiam de efeitos de rotação.
+CIE|0|O que empurra o líquido para cima quando bebemos por uma palhinha?|Pressão do ar|Gravidade|Luz|Eletricidade|Ao chupar, baixamos a pressão e o ar empurra o líquido.
 CIE|1|Que gás enche os balões que sobem sozinhos nas festas?|Hélio|Oxigénio|Dióxido de carbono|Azoto|O hélio é muito mais leve do que o ar e não arde.
 CIE|1|O que faz subir os balões com um queimador por baixo?|O ar quente é menos denso|Um motor elétrico|Um íman gigante|A rotação da Terra|Os irmãos Montgolfier fizeram os primeiros voos em 1783.
 CIE|1|O que faz um avião manter-se no ar?|A sustentação das asas|O hélio interior|Um íman|A falta de gravidade|As asas desviam o ar para baixo.
 CIE|1|Quem são considerados os primeiros a voar num avião a motor?|Irmãos Wright|Irmãos Lumière|Irmãos Grimm|Santos e Silva|O primeiro voo, em 1903, durou só 12 segundos.
-CIE|2|Que portugueses fizeram a primeira travessia aérea do Atlântico Sul, em 1922?|Gago Coutinho e Sacadura Cabral|Gama e Cabral|Magalhães e Dias|Egas Moniz e Nunes|Usaram um sextante adaptado para navegar.
+CIE|0|Que portugueses fizeram a primeira travessia aérea do Atlântico Sul, em 1922?|Gago Coutinho e Sacadura Cabral|Gama e Cabral|Magalhães e Dias|Egas Moniz e Nunes|Usaram um sextante adaptado para navegar.
 CIE|1|Que aparelho usa o médico para ouvir o coração?|Estetoscópio|Telescópio|Termómetro|Periscópio|O primeiro era um simples tubo de madeira.
-CIE|2|Que aparelho mede a tensão arterial?|Esfigmomanómetro|Barómetro|Glucómetro|Cronómetro|A tensão costuma dar dois números, a máxima e a mínima.
+CIE|0|Que aparelho mede a tensão arterial?|Esfigmomanómetro|Barómetro|Glucómetro|Cronómetro|A tensão costuma dar dois números, a máxima e a mínima.
 CIE|1|O que mede o glucómetro?|Açúcar no sangue|Febre|Peso|Visão|É muito usado por pessoas com diabetes.
-CIE|2|Que exame regista a atividade elétrica do coração?|Eletrocardiograma|Ecografia|Radiografia|Endoscopia|Cada batida desenha ondas no papel.
-CIE|2|Que células muito compridas levam sinais pelo corpo?|Neurónios|Glóbulos|Plaquetas|Adipócitos|Alguns vão da base da coluna até ao dedo do pé.
-CIE|2|Porque é que não conseguimos fazer cócegas a nós próprios?|O cérebro antecipa o toque|A pele não sente|Os dedos são frios|Falta oxigénio|O cerebelo prevê as sensações dos nossos movimentos.
-CIE|2|Porque se diz que o bocejo é "contagioso"?|Ver alguém a bocejar faz bocejar|Passa por micróbios|Vem com febre|É uma alergia|Acontece também com chimpanzés e cães.
-CIE|2|Como se chama a sensação de dor num braço ou perna já amputados?|Membro fantasma|Dormência|Cãibra|Vertigem|O cérebro continua a ter o mapa dessa parte do corpo.
+CIE|0|Que exame regista a atividade elétrica do coração?|Eletrocardiograma|Ecografia|Radiografia|Endoscopia|Cada batida desenha ondas no papel.
+CIE|0|Que células muito compridas levam sinais pelo corpo?|Neurónios|Glóbulos|Plaquetas|Adipócitos|Alguns vão da base da coluna até ao dedo do pé.
+CIE|0|Porque é que não conseguimos fazer cócegas a nós próprios?|O cérebro antecipa o toque|A pele não sente|Os dedos são frios|Falta oxigénio|O cerebelo prevê as sensações dos nossos movimentos.
+CIE|0|Porque se diz que o bocejo é "contagioso"?|Ver alguém a bocejar faz bocejar|Passa por micróbios|Vem com febre|É uma alergia|Acontece também com chimpanzés e cães.
+CIE|0|Como se chama a sensação de dor num braço ou perna já amputados?|Membro fantasma|Dormência|Cãibra|Vertigem|O cérebro continua a ter o mapa dessa parte do corpo.
 CIE|1|Para que serve o nariz, além de cheirar?|Aquecer e filtrar o ar|Ouvir|Mastigar|Ver no escuro|Pequenos pelos apanham o pó.
-CIE|2|Que osso, entre o pescoço e o ombro, é dos que as crianças mais partem?|Clavícula|Fémur|Rótula|Mandíbula|Os ossos das crianças costumam sarar mais depressa.
-CIE|2|Quantos músculos, cerca, tem o corpo humano?|Mais de 600|Cerca de 50|Cerca de 100|Mais de 10 mil|Andar usa muitos músculos ao mesmo tempo.
-CIE|2|Que parte da cabeça tende a ficar um pouco maior com a idade?|Orelhas|Olhos|Dentes|Cérebro|Estima-se que cresçam cerca de 0,2 milímetros por ano.
-CIE|2|Que parte do corpo tem mais recetores de tato por área?|Pontas dos dedos|Costas|Joelhos|Cotovelos|Por isso lemos braille com os dedos.
-CIE|2|Que nome tem a "maçã de Adão"?|Cartilagem da laringe|Glândula salivar|Osso do queixo|Amígdala|Cresce mais nos rapazes na puberdade, por isso a voz fica grave.
+CIE|0|Que osso, entre o pescoço e o ombro, é dos que as crianças mais partem?|Clavícula|Fémur|Rótula|Mandíbula|Os ossos das crianças costumam sarar mais depressa.
+CIE|0|Quantos músculos, cerca, tem o corpo humano?|Mais de 600|Cerca de 50|Cerca de 100|Mais de 10 mil|Andar usa muitos músculos ao mesmo tempo.
+CIE|0|Que parte da cabeça tende a ficar um pouco maior com a idade?|Orelhas|Olhos|Dentes|Cérebro|Estima-se que cresçam cerca de 0,2 milímetros por ano.
+CIE|0|Que parte do corpo tem mais recetores de tato por área?|Pontas dos dedos|Costas|Joelhos|Cotovelos|Por isso lemos braille com os dedos.
+CIE|0|Que nome tem a "maçã de Adão"?|Cartilagem da laringe|Glândula salivar|Osso do queixo|Amígdala|Cresce mais nos rapazes na puberdade, por isso a voz fica grave.
 CIE|1|Que órgão tem a forma de um feijão e existe em par?|Rim|Baço|Pâncreas|Fígado|Uma pessoa pode viver bem só com um.
-CIE|2|Que órgão produz insulina?|Pâncreas|Fígado|Baço|Rim|A insulina foi descoberta em 1921, no Canadá.
-CIE|2|Que comprimento tem, aproximadamente, o intestino delgado de um adulto vivo?|3 a 5 metros|20 centímetros|100 metros|1 quilómetro|Está enrolado para caber na barriga.
-CIE|2|De que cor é a maior parte da bílis?|Amarelo-esverdeada|Azul|Branca|Vermelha|Ajuda a digerir as gorduras.
-CIE|2|Que substância na saliva começa a digerir o amido?|Amilase|Insulina|Adrenalina|Melanina|Por isso o pão muito mastigado fica adocicado.
-CIE|2|Que vitamina é abundante nos citrinos e no kiwi?|Vitamina C|Vitamina D|Vitamina B12|Vitamina K|O corpo humano não a consegue produzir.
-CIE|2|Que mineral está no centro da hemoglobina?|Ferro|Cálcio|Zinco|Sódio|A falta de ferro pode causar anemia.
-CIE|2|Que mineral está no centro da clorofila?|Magnésio|Ferro|Cobre|Iodo|A clorofila tem uma estrutura parecida com a do nosso heme.
-CIE|2|Qual é o elemento mais abundante no corpo humano, em massa?|Oxigénio|Carbono|Cálcio|Ferro|O oxigénio está sobretudo na água do corpo.
-CIE|2|Que gás dá a luz vermelha-alaranjada aos letreiros?|Néon|Oxigénio|Azoto|Carbono|Outros gases dão outras cores aos tubos.
-CIE|2|Que gás é o principal componente do gás natural?|Metano|Butano|Hélio|Ozono|As vacas também o libertam, sobretudo a arrotar.
-CIE|2|Qual é o metal mais leve?|Lítio|Alumínio|Ferro|Chumbo|O lítio flutua na água e usa-se em baterias.
-CIE|2|Que metal é usado em implantes e é resistente e biocompatível?|Titânio|Chumbo|Mercúrio|Sódio|O osso consegue crescer agarrado ao titânio.
-CIE|2|Que metal pesado foi usado em canos e dá a palavra "canalizador" em inglês?|Chumbo|Ouro|Prata|Titânio|Em latim, chumbo é "plumbum", daí "plumber".
-CIE|2|Que metal reage violentamente em contacto com a água?|Sódio|Ouro|Prata|Cobre|Por isso guarda-se mergulhado em óleo.
+CIE|0|Que órgão produz insulina?|Pâncreas|Fígado|Baço|Rim|A insulina foi descoberta em 1921, no Canadá.
+CIE|0|Que comprimento tem, aproximadamente, o intestino delgado de um adulto vivo?|3 a 5 metros|20 centímetros|100 metros|1 quilómetro|Está enrolado para caber na barriga.
+CIE|0|De que cor é a maior parte da bílis?|Amarelo-esverdeada|Azul|Branca|Vermelha|Ajuda a digerir as gorduras.
+CIE|0|Que substância na saliva começa a digerir o amido?|Amilase|Insulina|Adrenalina|Melanina|Por isso o pão muito mastigado fica adocicado.
+CIE|0|Que vitamina é abundante nos citrinos e no kiwi?|Vitamina C|Vitamina D|Vitamina B12|Vitamina K|O corpo humano não a consegue produzir.
+CIE|0|Que mineral está no centro da hemoglobina?|Ferro|Cálcio|Zinco|Sódio|A falta de ferro pode causar anemia.
+CIE|0|Que mineral está no centro da clorofila?|Magnésio|Ferro|Cobre|Iodo|A clorofila tem uma estrutura parecida com a do nosso heme.
+CIE|0|Qual é o elemento mais abundante no corpo humano, em massa?|Oxigénio|Carbono|Cálcio|Ferro|O oxigénio está sobretudo na água do corpo.
+CIE|0|Que gás dá a luz vermelha-alaranjada aos letreiros?|Néon|Oxigénio|Azoto|Carbono|Outros gases dão outras cores aos tubos.
+CIE|0|Que gás é o principal componente do gás natural?|Metano|Butano|Hélio|Ozono|As vacas também o libertam, sobretudo a arrotar.
+CIE|0|Qual é o metal mais leve?|Lítio|Alumínio|Ferro|Chumbo|O lítio flutua na água e usa-se em baterias.
+CIE|0|Que metal é usado em implantes e é resistente e biocompatível?|Titânio|Chumbo|Mercúrio|Sódio|O osso consegue crescer agarrado ao titânio.
+CIE|0|Que metal pesado foi usado em canos e dá a palavra "canalizador" em inglês?|Chumbo|Ouro|Prata|Titânio|Em latim, chumbo é "plumbum", daí "plumber".
+CIE|0|Que metal reage violentamente em contacto com a água?|Sódio|Ouro|Prata|Cobre|Por isso guarda-se mergulhado em óleo.
 CIE|1|O que fica quando se evapora água do mar?|Sal|Açúcar|Areia|Óleo|As salinas de Aveiro e do Algarve usam o sol e o vento.
-CIE|2|Que sumo caseiro muda de cor e serve de indicador de ácidos?|Couve-roxa|Laranja|Leite|Pepino|Fica rosa com ácidos e esverdeado com bases.
-CIE|2|Como se chama a mistura de óleo e água bem agitada, como na maionese?|Emulsão|Liga|Solução|Cristal|Um emulsionante impede que se voltem a separar.
-CIE|2|Qual é a unidade de potência que homenageia um escocês?|Watt|Joule|Volt|Ohm|James Watt melhorou muito a máquina a vapor.
-CIE|2|Que inventor de origem sérvia deu nome à unidade de campo magnético?|Nikola Tesla|Ampère|Volta|Faraday|Também trabalhou muito na corrente alternada.
-CIE|2|Que animais que dão choques inspiraram Volta a criar a pilha?|Peixes elétricos|Águas-vivas|Pirilampos|Morcegos|Volta chamou à pilha um "órgão elétrico artificial".
+CIE|0|Que sumo caseiro muda de cor e serve de indicador de ácidos?|Couve-roxa|Laranja|Leite|Pepino|Fica rosa com ácidos e esverdeado com bases.
+CIE|0|Como se chama a mistura de óleo e água bem agitada, como na maionese?|Emulsão|Liga|Solução|Cristal|Um emulsionante impede que se voltem a separar.
+CIE|0|Qual é a unidade de potência que homenageia um escocês?|Watt|Joule|Volt|Ohm|James Watt melhorou muito a máquina a vapor.
+CIE|0|Que inventor de origem sérvia deu nome à unidade de campo magnético?|Nikola Tesla|Ampère|Volta|Faraday|Também trabalhou muito na corrente alternada.
+CIE|0|Que animais que dão choques inspiraram Volta a criar a pilha?|Peixes elétricos|Águas-vivas|Pirilampos|Morcegos|Volta chamou à pilha um "órgão elétrico artificial".
 NAT|1|Que animal usa o rabo espalmado para nadar e faz represas com troncos?|Castor|Lontra|Texugo|Rato|Os dentes do castor nunca param de crescer.
 NAT|1|Que pequeno animal enrola a cauda nas ervas altas para não cair?|Rato-das-searas|Toupeira|Ouriço|Sapo|É um dos roedores mais pequenos da Europa e faz ninhos em bola.
 ART|1|Que parte do corpo falta a muitas estátuas antigas, por se partir facilmente?|O nariz|O joelho|O ombro|O umbigo|Alguns museus chegaram a colar narizes novos e mais tarde voltaram a tirá-los.
