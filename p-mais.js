@@ -30,7 +30,6 @@ NAT|0|Que animal causa mais mortes humanas todos os anos?|Mosquito|Tubarão|Lobo
 NAT|1|Que animal sua um líquido avermelhado que o protege do sol?|Hipopótamo|Elefante|Porco|Camelo|Não é sangue, apesar do aspeto.
 NAT|0|Que árvore é a mais alta do mundo?|Sequoia-vermelha|Embondeiro|Eucalipto-comum|Cedro|Há exemplares com mais de 110 metros.
 NAT|1|Que árvore guarda água no tronco enorme?|Embondeiro|Salgueiro|Cipreste|Bétula|Alguns têm mais de mil anos.
-NAT|1|Qual é a flor que segue o Sol enquanto é jovem?|Girassol|Rosa|Tulipa|Orquídea|Em adulta, fica virada a nascente.
 NAT|0|Qual é a maior flor individual do mundo?|Rafflesia|Girassol-gigante|Lótus|Magnólia|Cheira a carne podre para atrair moscas.
 NAT|1|Como se reproduzem os fungos, na maior parte das vezes?|Por esporos|Por sementes|Por ovos|Por flores|Os fungos estão mais perto dos animais do que das plantas.
 NAT|1|Que pedra é resina de árvore fossilizada?|Âmbar|Quartzo|Jade|Obsidiana|Às vezes guarda insetos com milhões de anos.
@@ -48,7 +47,7 @@ CIE|1|Qual é o maior órgão dentro do corpo humano?|Fígado|Estômago|Coraçã
 CIE|0|Que parte do olho transforma a luz em sinais elétricos?|Retina|Íris|Córnea|Cristalino|O cérebro recebe a imagem invertida e endireita-a.
 CIE|1|Que nome tem o médico especialista dos rins?|Nefrologista|Neurologista|Pneumologista|Dermatologista|"Nephros" é rim em grego.
 CIE|1|Qual é o símbolo químico do cobre?|Cu|Co|Cr|C|Vem do latim "cuprum", ligado à ilha de Chipre.
-CIE|0|O que produziu o CERN, pela primeira vez, em 1995-1996?|Átomos de antimatéria|Um buraco negro|Um elemento sem protões|Luz sólida|Eram átomos de anti-hidrogénio.
+CIE|0|O que produziu o CERN, pela primeira vez, em 1995?|Átomos de antimatéria|Um buraco negro|Um elemento sem protões|Luz sólida|Eram átomos de anti-hidrogénio.
 CIE|0|Quem deu nome à genética, em 1905?|William Bateson|Gregor Mendel|Charles Darwin|Louis Pasteur|Mendel tinha feito as experiências décadas antes.
 CIE|1|Quantos pares de cromossomas tem, em regra, uma pessoa?|23|12|46|32|Alguns animais têm muito mais do que nós.
 CIE|1|Qual é a probabilidade de sair "cara" três vezes seguidas?|1 em 8|1 em 3|1 em 6|1 em 2|Cada lançamento não se lembra do anterior.
@@ -71,7 +70,6 @@ HIS|0|Que filósofo foi professor de Alexandre, o Grande?|Aristóteles|Platão|S
 HIS|0|Em que país nasceu a cirurgia plástica de reconstrução do nariz?|Índia|Suíça|Brasil|Estados Unidos|Há descrições com mais de 2000 anos.
 HIS|0|Que civilização usava cordas com nós para registar informação?|Incas|Maias|Egípcios|Fenícios|Chamam-se quipos.
 HIS|0|Que povo inventou o conceito de zero como número, com regras?|Indianos|Romanos|Gregos|Vikings|Os números romanos não têm zero.
-HIS|1|Como se chamava a escrita do antigo Egito?|Hieróglifos|Runas|Cuneiforme|Ideogramas|A Pedra de Roseta ajudou a decifrá-la.
 HIS|0|Quem decifrou os hieróglifos?|Champollion|Howard Carter|Darwin|Schliemann|Aprendeu muitas línguas ainda em jovem.
 HIS|1|Quem descobriu o túmulo de Tutankhamon?|Howard Carter|Indiana Jones|Champollion|Lawrence da Arábia|Foi em 1922.
 HIS|0|Que romano deu nome ao mês de julho?|Júlio César|Augusto|Nero|Trajano|Agosto homenageia Augusto.
@@ -89,21 +87,16 @@ HIS|1|Os irmãos Montgolfier ficaram famosos por inventar o quê?|O balão de ar
 HIS|1|Que invenção é atribuída a Gutenberg na Europa?|A imprensa de tipos móveis|O papel|A bússola|A pólvora|Na China já havia tipos móveis séculos antes.
 HIS|0|Em que país foi inventado o papel?|China|Egito|Grécia|Índia|O papiro egípcio não é bem papel.
 HIS|0|Quem descobriu a penicilina?|Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner|Um bolor contaminou uma das suas culturas.
-HIS|0|Quem criou a primeira vacina, contra a varíola?|Edward Jenner|Fleming|Pasteur|Marie Curie|A palavra "vacina" vem de vaca.
 GEO|1|Que país tem um cato e uma águia na bandeira?|México|Peru|Chile|Argentina|Representa uma lenda asteca.
 GEO|1|Que país tem uma folha na bandeira?|Canadá|Suíça|Japão|Noruega|É uma folha de ácer.
-GEO|1|Qual é a capital do Japão?|Tóquio|Quioto|Osaka|Pequim|Quioto foi capital durante mais de mil anos.
 GEO|0|Qual é a capital da Turquia?|Ancara|Istambul|Esmirna|Antália|Tornou-se capital em 1923.
 GEO|0|Qual é a capital de Marrocos?|Rabat|Casablanca|Marraquexe|Fez|Casablanca é a maior cidade.
 GEO|1|Em que país fica a Grande Barreira de Coral?|Austrália|Indonésia|Brasil|México|É visível do espaço.
 GEO|1|Que rio atravessa o Egito?|Nilo|Níger|Congo|Eufrates|Quase toda a população vive perto dele.
 GEO|1|Qual é o maior país da América do Sul?|Brasil|Argentina|Peru|Colômbia|Faz fronteira com quase todos os vizinhos.
 GEO|0|Que dois países sul-americanos não fazem fronteira com o Brasil?|Chile e Equador|Peru e Bolívia|Uruguai e Paraguai|Colômbia e Venezuela|Todos os outros fazem.
-GEO|1|Qual é a maior ilha do mundo?|Gronelândia|Madagáscar|Bornéu|Grã-Bretanha|O nome significa "terra verde".
 GEO|0|Que país tem mais habitantes em África?|Nigéria|Egito|África do Sul|Etiópia|Tem centenas de línguas.
 GEO|1|Em que cidade fica o Coliseu?|Roma|Atenas|Milão|Nápoles|Podia receber cerca de 50 mil pessoas.
-GEO|1|Em que país fica Petra, a cidade talhada na rocha?|Jordânia|Egito|Líbano|Irão|Foi capital dos nabateus.
-GEO|1|Em que país fica Angkor Wat?|Camboja|Tailândia|Vietname|Laos|Está desenhado na bandeira do país.
 GEO|0|Que cadeia montanhosa é a mais longa em terra firme?|Andes|Himalaias|Alpes|Montanhas Rochosas|Tem cerca de 7000 km.
 GEO|1|Qual é o país conhecido como a terra do sol nascente?|Japão|China|Coreia|Tailândia|O próprio nome "Nihon" tem esse sentido.
 GEO|0|Que país europeu tem um lema não oficial "um por todos, todos por um"?|Suíça|França|Bélgica|Áustria|A frase ficou famosa com os Mosqueteiros.
@@ -180,7 +173,6 @@ NAT|1|Qual destes mamíferos é o mais leve?|Morcego-nariz-de-porco|Rato|Toupeir
 NAT|1|Que animal usa as orelhas enormes para libertar calor?|Elefante-africano|Coelho-anão|Hipopótamo|Rinoceronte|O sangue arrefece ao passar nas orelhas.
 NAT|0|Que árvore dá a cortiça?|Sobreiro|Azinheira|Carvalho-roble|Pinheiro-manso|Portugal é o maior produtor mundial.
 NAT|1|De quantos em quantos anos, no mínimo, se tira a cortiça de um sobreiro?|9|1|3|25|Os números pintados no tronco marcam o ano da tiragem.
-CIE|1|Qual é o planeta conhecido como planeta vermelho?|Marte|Vénus|Júpiter|Mercúrio|A cor vem do ferro oxidado, a ferrugem.
 CIE|1|Quantos planetas tem o Sistema Solar?|8|7|9|10|Plutão passou a planeta anão em 2006.
 CIE|0|Em que ano Plutão deixou de ser considerado planeta?|2006|1990|2000|2015|Desde a descoberta não chegou a completar uma órbita.
 CIE|1|Qual é a estrela mais próxima da Terra?|O Sol|Sirius|Estrela Polar|Proxima Centauri|A seguir ao Sol, é a Proxima Centauri.
@@ -192,11 +184,9 @@ CIE|0|O que mede a escala de Beaufort?|A força do vento|A dureza de minerais|A 
 CIE|1|Qual é o mineral mais duro na escala de Mohs?|Diamante|Quartzo|Topázio|Talco|O talco é o mais mole.
 CIE|1|Que planeta é famoso pelos seus anéis bem visíveis?|Saturno|Marte|Vénus|Mercúrio|Júpiter, Úrano e Neptuno também têm anéis, mais discretos.
 CIE|0|Qual é a velocidade aproximada da luz?|300 mil km por segundo|300 km por segundo|3 mil km por hora|1 milhão de km por hora|Daria mais de sete voltas à Terra num segundo.
-CIE|1|O que vemos primeiro numa trovoada?|O relâmpago|O trovão|Chegam juntos|Depende da chuva|A luz é muito mais rápida do que o som.
 CIE|0|Que aparelho mede a velocidade do vento?|Anemómetro|Altímetro|Sismógrafo|Pluviómetro|"Anemos" é vento em grego.
 CIE|1|Qual é o gás que dá bolhas aos refrigerantes?|Dióxido de carbono|Oxigénio|Hélio|Azoto|Ao abrir, a pressão baixa e o gás escapa.
 CIE|1|Que gás faz a voz ficar fininha?|Hélio|Oxigénio|Azoto|Néon|O som viaja mais depressa no hélio; inalá-lo é arriscado.
-CIE|0|Que parte do corpo ajuda no equilíbrio?|Ouvido interno|Nariz|Estômago|Cotovelo|Tem canais cheios de líquido.
 CIE|1|Quantos sabores básicos se reconhecem hoje, incluindo o umami?|5|3|4|7|O umami foi identificado no Japão.
 CIE|0|Qual é o maior osso do corpo humano?|Fémur|Tíbia|Úmero|Coluna|É o osso da coxa.
 CIE|1|Que células do sangue transportam o oxigénio?|Glóbulos vermelhos|Glóbulos brancos|Plaquetas|Neurónios|Os brancos defendem e as plaquetas ajudam a coagular.
@@ -213,15 +203,12 @@ HIS|1|Quem foi o primeiro presidente dos Estados Unidos?|George Washington|Abrah
 HIS|0|Que líder passou 27 anos preso e depois foi presidente?|Nelson Mandela|Gandhi|Martin Luther King|Che Guevara|Presidiu à África do Sul a partir de 1994.
 HIS|0|Que líder indiano é conhecido pela resistência não violenta?|Gandhi|Nehru|Buda|Ashoka|A Marcha do Sal foi um dos seus gestos mais célebres.
 HIS|0|Em que ano Portugal entrou na CEE?|1986|1974|1992|2002|Espanha entrou no mesmo dia.
-HIS|1|Qual era a moeda portuguesa antes do euro?|Escudo|Peseta|Real|Franco|Um conto eram mil escudos.
 GEO|1|Qual é a capital de Itália?|Roma|Milão|Veneza|Florença|Dentro dela há um país inteiro, o Vaticano.
 GEO|1|Qual é a capital de Espanha?|Madrid|Barcelona|Sevilha|Valência|Fica quase no centro da Península.
 GEO|0|Qual é a capital da Suíça, na prática?|Berna|Genebra|Zurique|Lausana|A Constituição chama-lhe "cidade federal".
-GEO|0|Qual é a capital do Brasil?|Brasília|Rio de Janeiro|São Paulo|Salvador|Vista de cima, a planta lembra um avião.
 GEO|0|Qual é a capital da Nova Zelândia?|Wellington|Auckland|Christchurch|Sydney|É das capitais mais ventosas do mundo.
 GEO|1|Em que continente vivem os cangurus selvagens?|Oceânia|África|Ásia|América|Também há na Nova Guiné.
 GEO|1|Em que país fica o Big Ben?|Reino Unido|Irlanda|Canadá|Austrália|Big Ben é o nome do sino, não da torre.
-GEO|0|Em que país fica a cidade de Timbuktu?|Mali|Níger|Marrocos|Sudão|Foi um grande centro de livros e estudo.
 GEO|0|Que rio tem o maior caudal do mundo?|Amazonas|Nilo|Congo|Yangtzé|Despeja cerca de um quinto da água doce que chega aos oceanos.
 GEO|1|Qual é o maior país do mundo em área?|Rússia|Canadá|China|Brasil|Tem onze fusos horários.
 GEO|0|Que estreito separa a Europa de África?|Gibraltar|Bósforo|Ormuz|Bering|São cerca de 14 km no ponto mais estreito.
