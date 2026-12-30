@@ -1612,4 +1612,227 @@ CIE|0|O que dá a cor castanha à casca do pão no forno?|Reação de Maillard|F
 CIE|1|Porque é que o pão fica com buraquinhos?|Gás preso na massa|Água a ferver dentro|Sal a derreter|Farinha a arder|O fermento produz o gás e o glúten prende-o.
 CIE|0|O que transforma o leite em iogurte?|Bactérias|Leveduras|Calor apenas|Sal|Comem o açúcar do leite e produzem ácido láctico.
 CIE|1|Porque é que o milho estoira e vira pipoca?|A água lá dentro vira vapor|Tem ar quente fora|O óleo explode|A casca arde|A pressão sobe até a casca rebentar.
+ART|1|Como se chama o pequeno cão branco de Obélix?|Ideiafix|Milu|Pluto|Rantanplan|Ideiafix detesta ver árvores arrancadas.
+ART|1|Em que caldeirão caiu Obélix quando era pequeno?|No da poção mágica|No da sopa|No de chocolate|No de tinta|Por isso está proibido de voltar a beber a poção.
+ART|1|Que cowboy da banda desenhada dispara mais rápido que a própria sombra?|Lucky Luke|Tex Willer|Zorro|Buffalo Bill|O seu cavalo chama-se Jolly Jumper.
+ART|0|O que trocou Lucky Luke pela palhinha que tem no canto da boca?|O cigarro|O cachimbo|A pastilha elástica|O palito de dentes|O criador, Morris, foi distinguido pela Organização Mundial da Saúde por essa troca.
+ART|1|Qual é a profissão de Tintim?|Repórter|Polícia|Marinheiro|Professor|Apesar disso, quase nunca o vemos a escrever um artigo.
+ART|0|De que país era Hergé, o criador de Tintim?|Bélgica|França|Suíça|Países Baixos|Hergé vem das iniciais R.G. (Remi Georges) lidas em francês.
+ART|1|Que animal é o Marsupilami, da banda desenhada?|Um bicho inventado de cauda enorme|Um leopardo verdadeiro|Um macaco de circo|Um canguru|Criado por Franquin, usa a cauda como mola, laço ou punho.
+ART|1|De que cor era o Hulk na sua primeira revista?|Cinzento|Verde|Azul|Vermelho|O cinzento dava problemas na impressão e passou a verde.
+ART|0|Em que cidade fictícia vive o Super-Homem?|Metrópolis|Gotham|Smallville City|Star City|Cresceu em Smallville e só depois se mudou para Metrópolis.
+ART|1|Como se chama a turma brasileira de banda desenhada de Maurício de Sousa?|Turma da Mónica|Turma do Pererê|Turma do Sítio|Turma do Balão|A Mónica foi inspirada numa filha do autor.
+ART|0|Como se chamam as bandas desenhadas japonesas?|Manga|Anime|Haiku|Kabuki|Muitas leem-se da direita para a esquerda.
+ART|0|Que autor japonês criou "Dragon Ball"?|Akira Toriyama|Eiichiro Oda|Osamu Tezuka|Masashi Kishimoto|A história começou inspirada na lenda chinesa do Rei Macaco.
+ART|0|Que artista criou o rato Maus, um livro sobre o Holocausto que ganhou um Pulitzer?|Art Spiegelman|Will Eisner|Robert Crumb|Frank Miller|Os judeus são desenhados como ratos e os nazis como gatos.
+ART|1|Que museu de Paris está numa antiga estação de comboios?|Museu d'Orsay|Louvre|Centro Pompidou|Museu Rodin|Ainda lá estão os grandes relógios da estação.
+ART|0|Que museu de Paris mostra os seus canos coloridos do lado de fora?|Centro Pompidou|Museu d'Orsay|Grand Palais|Museu do Homem|Cada cor indica uma função: azul para o ar, verde para a água.
+ART|0|Em que cidade fica o museu Hermitage?|São Petersburgo|Moscovo|Viena|Praga|Há gatos a viver nas caves para afastar os ratos.
+ART|0|Em que cidade fica o museu do Prado?|Madrid|Barcelona|Sevilha|Valência|Guarda "As Meninas", de Velázquez.
+ART|1|Que museu de Lisboa mostra coches reais?|Museu Nacional dos Coches|Museu do Azulejo|Museu da Marinha|Museu do Oriente|Tem uma das coleções de coches mais importantes do mundo.
+ART|0|Que museu de Bilbau, coberto de titânio, é obra de Frank Gehry?|Guggenheim|Reina Sofía|Thyssen|Tate|O edifício transformou a imagem da cidade inteira.
+ART|0|Que museu londrino guarda a Pedra de Roseta?|Museu Britânico|National Gallery|Tate Modern|Victoria and Albert|A pedra foi a chave para decifrar os hieróglifos.
+ART|0|Quantas escritas tem a Pedra de Roseta?|Três|Duas|Quatro|Cinco|Hieróglifos, demótico e grego.
+ART|1|Para que servia a Torre Eiffel quando foi construída?|Entrada de uma exposição mundial|Farol para navios|Torre de prisão|Depósito de água|Era para ser desmontada ao fim de 20 anos; a rádio salvou-a.
+ART|0|Quem ofereceu a Estátua da Liberdade aos Estados Unidos?|A França|O Reino Unido|A Itália|A Espanha|A estrutura interior foi desenhada pela equipa de Eiffel.
+ART|1|De que metal é a "pele" da Estátua da Liberdade?|Cobre|Ferro|Bronze dourado|Alumínio|Ficou verde porque o cobre oxidou com o tempo.
+ART|0|Que arquiteto desenhou a famosa "Casa da Cascata"?|Frank Lloyd Wright|Le Corbusier|Oscar Niemeyer|Antoni Gaudí|A casa foi construída por cima de uma queda de água.
+ART|0|Que arquiteto desenhou os principais edifícios de Brasília?|Oscar Niemeyer|Lúcio Costa|Siza Vieira|Le Corbusier|Lúcio Costa fez o plano da cidade; Niemeyer os edifícios.
+ART|0|Que arquiteto português desenhou o Estádio de Braga, encostado a uma pedreira?|Eduardo Souto de Moura|Siza Vieira|Tomás Taveira|Carrilho da Graça|Também recebeu o prémio Pritzker, em 2011.
+ART|0|Que arquiteto holandês desenhou a Casa da Música do Porto?|Rem Koolhaas|Frank Gehry|Zaha Hadid|Norman Foster|O edifício parece um enorme diamante de betão com faces irregulares.
+ART|0|Que escritor escreveu "A Cidade e as Serras"?|Eça de Queirós|Camilo Castelo Branco|Júlio Dinis|Aquilino Ribeiro|O protagonista, Jacinto, troca Paris pelo campo.
+ART|0|Quantos cantos têm "Os Lusíadas"?|10|8|12|20|Cada estrofe tem oito versos.
+ART|0|Que escritor checo pediu que os seus manuscritos fossem queimados?|Kafka|Kundera|Rilke|Hašek|O amigo Max Brod desobedeceu e publicou-os.
+ART|0|Que autora britânica desapareceu durante 11 dias em 1926?|Agatha Christie|Virginia Woolf|Jane Austen|Enid Blyton|Foi encontrada num hotel, registada com outro nome.
+ART|0|Que escritor de "Alice" era também professor de matemática?|Lewis Carroll|Roald Dahl|J. M. Barrie|C. S. Lewis|O nome verdadeiro era Charles Dodgson.
+ART|1|Que escritor inglês escreveu "Matilda" e "O BFG"?|Roald Dahl|J. K. Rowling|C. S. Lewis|David Walliams|Escrevia numa cabana no jardim.
+ART|1|No conto, o que faz a princesa descobrir que dormiu sobre uma ervilha?|Fica com o corpo dorido|Sente o cheiro|Ouve um estalo|Vê a cama torta|Havia uma pilha de colchões por cima da ervilha.
+ART|1|Que flautista livrou uma cidade dos ratos com música?|O de Hamelin|O de Bremen|O de Sevilha|O de Viena|Como não lhe pagaram, levou as crianças atrás dele.
+ART|1|Que quatro animais formam os "Músicos de Bremen"?|Burro, cão, gato e galo|Vaca, porco, pato e rato|Cavalo, cabra, gato e ganso|Lobo, raposa, urso e galo|Na verdade, nunca chegam a ir a Bremen.
+ART|1|No conto de Perrault, quem herda o esperto Gato das Botas?|O filho mais novo de um moleiro|Um príncipe|Um caçador|Um lenhador|O gato inventa para o dono o título de Marquês de Carabás.
+ART|0|Que artista deixou um urinol assinado numa exposição e chamou-lhe "Fonte"?|Marcel Duchamp|Andy Warhol|Salvador Dalí|Man Ray|Assinou com o nome falso "R. Mutt".
+ART|0|Que artista anónimo britânico pinta grafítis com stencil nas ruas?|Banksy|Vhils|Keith Haring|Basquiat|Um quadro seu autodestruiu-se num leilão em 2018.
+ART|0|Que artista português cria retratos escavando paredes?|Vhils|Bordalo II|Banksy|Julião Sarmento|Vhils é o nome artístico de Alexandre Farto.
+ART|1|Que artista português faz animais gigantes com lixo?|Bordalo II|Vhils|Joana Vasconcelos|Cabrita Reis|O avô dele foi o pintor Real Bordalo.
+ART|0|Que artista portuguesa fez um lustre gigante com milhares de tampões?|Joana Vasconcelos|Paula Rego|Helena Almeida|Vieira da Silva|A obra chama-se "A Noiva".
+ART|0|Que pintor pintou retratos feitos de frutas e legumes?|Arcimboldo|Bruegel|Caravaggio|Goya|Alguns quadros viram retrato quando se viram ao contrário.
+ART|0|Que escultor suspendia peças que se mexem com o ar, os "móbiles"?|Alexander Calder|Henry Moore|Giacometti|Brâncuși|O nome "móbile" foi sugerido por Duchamp.
+ART|0|De que era feito o pigmento antigo "azul ultramarino"?|Pedra lápis-lazúli|Flores de anil|Conchas do mar|Vidro moído|Chegou a ser mais caro que o ouro.
+ART|0|De que língua vem a palavra portuguesa "azulejo"?|Árabe|Latim|Italiano|Francês|Vem de "az-zulaij", pedrinha polida: não vem de "azul".
+ART|0|Que palavra portuguesa vem do tripálio, um antigo instrumento de tortura?|Trabalho|Castigo|Cansaço|Tristeza|O "tripálio" era feito de três paus.
+ART|0|De onde vem a palavra "salário"?|Do sal|Da sala|Do salto|Da salsa|Em latim, "salarium" estava ligado ao sal.
+ART|0|De que palavra vem "companheiro"?|Quem partilha o pão|Quem partilha a tenda|Quem vai ao campo|Quem toca o sino|Em latim, "cum panis": com pão.
+ART|0|A que animal se liga a origem da palavra "vacina"?|À vaca|Ao cavalo|À galinha|Ao porco|A primeira vacina usou a varíola das vacas.
+ART|0|De que língua vem a palavra "biombo"?|Japonês|Chinês|Árabe|Hindi|Chegou com os navegadores portugueses.
+ART|0|Que cidade deu o nome ao tecido "ganga" azul em inglês, "denim"?|Nîmes|Génova|Manchester|Damasco|"Denim" vem de "de Nîmes"; "jeans" liga-se a Génova.
+ECR|1|Que animal é o herói de videojogos Sonic?|Ouriço|Raposa|Toupeira|Gato|Sonic é o ouriço azul da Sega.
+ECR|0|Como se chamava Mario na sua primeira aparição, em "Donkey Kong"?|Jumpman|Plumber|Luigi|Hero Boy|O nome Mario veio depois, inspirado no senhorio do armazém da Nintendo nos EUA.
+ECR|0|Porque tem o Mario bigode nos primeiros jogos?|Era mais fácil que desenhar a boca|Homenagem a um cantor|Pedido de uma loja|Para parecer velho|Com poucos píxeis, o bigode evitava desenhar a boca.
+ECR|1|Qual é o nome da princesa que Mario costuma salvar?|Peach|Zelda|Daisy Duck|Aurora|O nome Peach quer dizer "pêssego" em inglês.
+ECR|1|Como se chama o herói de "The Legend of Zelda"?|Link|Zelda|Ganon|Epona|Zelda é a princesa, não o herói.
+ECR|1|Que jogo de puzzle, criado na União Soviética, encaixa peças a cair?|Tetris|Pac-Man|Pong|Snake|Foi criado por Alexey Pajitnov em 1984.
+ECR|0|Que alimento inspirou a forma do Pac-Man, segundo o seu criador?|Uma pizza sem uma fatia|Um queijo|Um bolo|Uma maçã trincada|Pac-Man vem do japonês "paku", o som de abocanhar.
+ECR|0|Que jogo de 1972 imitava o ténis de mesa com duas barras?|Pong|Tetris|Breakout|Frogger|Foi um dos primeiros grandes sucessos da Atari.
+ECR|1|Que jogo permite construir um mundo inteiro com blocos?|Minecraft|Fortnite|Rocket League|Tetris|O "Creeper" nasceu de um erro ao desenhar um porco.
+ECR|1|Que criatura amarela é a mascote de Pokémon?|Pikachu|Eevee|Snorlax|Charmander|O nome junta sons japoneses de faísca elétrica e de guincho de rato.
+ECR|0|Que passatempo de infância inspirou o criador de Pokémon?|Colecionar insetos|Colecionar selos|Pescar|Observar aves|Satoshi Tajiri adorava apanhar bichos em criança.
+ECR|0|Que empresa japonesa, hoje dos videojogos, começou a fazer cartas de jogar?|Nintendo|Sega|Sony|Konami|Foi fundada em 1889.
+ECR|0|No filme "Star Wars", que som de animal ajudou a criar o rugido do Chewbacca?|Ursos e outros animais|Leões e elefantes|Cavalos|Galinhas|O som é uma mistura gravada de animais como ursos e morsas.
+ECR|0|Que ator deu o corpo, mas não a voz, a Darth Vader na trilogia original?|David Prowse|James Earl Jones|Peter Mayhew|Alec Guinness|A voz era de James Earl Jones.
+ECR|0|Que ator, escondido num fato de metal, fez de C-3PO?|Anthony Daniels|Kenny Baker|Peter Mayhew|Mark Hamill|R2-D2 era operado por Kenny Baker.
+ECR|0|Que dinossauro de "Parque Jurássico" ruge com ajuda de uma cria de elefante?|T-Rex|Velociraptor|Braquiossauro|Tricerátops|O som mistura elefante, tigre e jacaré.
+ECR|0|A máscara do vilão de "Halloween" era a cara de que personagem?|Capitão Kirk|Spock|Drácula|Frankenstein|Era uma máscara de William Shatner pintada de branco.
+ECR|0|Em "O Feiticeiro de Oz", que cão acompanha Dorothy?|Toto|Rex|Buster|Pipo|A cadela que fez de Toto ganhava mais que muitos figurantes.
+ECR|0|Em "O Feiticeiro de Oz", de que cor eram os sapatos no livro original?|Prateados|Vermelhos|Dourados|Verdes|O filme mudou-os para vermelho para brilharem a cores.
+ECR|0|Que desenho animado foi o primeiro nomeado para o Óscar de Melhor Filme?|A Bela e o Monstro|O Rei Leão|Toy Story|Up – Altamente|Foi nomeado nos Óscares de 1992.
+ECR|0|Que animal de casa inspirou muito os gestos do dragão Toothless?|Gato|Peixe|Hamster|Papagaio|Os animadores inspiraram-se muito em gatos.
+ECR|0|Quem faz a voz original do Burro em "Shrek"?|Eddie Murphy|Mike Myers|Will Smith|Chris Rock|Mike Myers faz o Shrek, com sotaque escocês.
+ECR|0|Que ator deu a voz original ao Génio de "Aladdin" (1992), quase sempre a improvisar?|Robin Williams|Jim Carrey|Billy Crystal|Danny DeVito|Os animadores desenharam muitas cenas a partir das suas improvisações.
+ECR|0|Que ator deu movimentos e voz a Gollum em "O Senhor dos Anéis"?|Andy Serkis|Elijah Wood|Ian Holm|Sean Astin|Atuava em cena e o computador transformava os movimentos.
+ECR|0|Em que país foi filmada a trilogia "O Senhor dos Anéis"?|Nova Zelândia|Irlanda|Escócia|Noruega|O cenário da aldeia dos hobbits ainda se pode visitar.
+ECR|0|Que ator recusou o papel de Neo em "Matrix" para fazer "Wild Wild West"?|Will Smith|Brad Pitt|Tom Cruise|Nicolas Cage|Keanu Reeves ficou com o papel.
+ECR|0|Em "Matrix", o que inspirou o código verde a cair no ecrã?|Receitas de sushi|Listas telefónicas|Partituras|Horários de comboios|O designer usou livros de cozinha japonesa.
+ECR|0|O que era a cabeça de cavalo em "O Padrinho"?|Uma cabeça verdadeira|Um boneco de cera|Uma máscara|Um desenho|Veio de uma fábrica de comida para animais.
+ECR|0|Que filme de Hitchcock quase não sai de um apartamento com vista para um pátio?|Janela Indiscreta|Vertigo|Rebecca|Os Pássaros|O enorme pátio foi construído em estúdio.
+ECR|0|Que realizador costumava aparecer em cameos nos próprios filmes?|Alfred Hitchcock|Orson Welles|John Ford|Billy Wilder|Em "Um Barco e Nove Destinos", aparece num anúncio num jornal.
+ECR|1|Que criador de super-heróis aparecia em muitos filmes da Marvel?|Stan Lee|Walt Disney|Bob Kane|Jim Henson|Foi cocriador do Homem-Aranha e dos X-Men.
+ECR|1|Que artista criou e dava voz ao sapo Cocas nos Marretas?|Jim Henson|Frank Oz|Walt Disney|Chuck Jones|Frank Oz fazia a Miss Piggy e depois o Yoda.
+ECR|1|Que ave gigante e amarela vive na "Rua Sésamo"?|Poupas|Piu-Piu|Zazu|Woodstock|O ator Caroll Spinney deu-lhe vida durante quase cinquenta anos.
+ECR|0|A melodia de "Parabéns a Você" nasceu como canção de quê?|De bom-dia na escola|De Natal|De embalar|De marinheiros|Chamava-se "Good Morning to All", das irmãs Hill.
+ECR|0|Com que título provisório escreveu Paul McCartney a canção "Yesterday"?|Scrambled Eggs|Sunday Morning|Tomorrow|Blue Coffee|"Ovos mexidos" servia só para segurar a melodia.
+ECR|0|A quem se dirigia Paul McCartney na origem de "Hey Jude"?|Ao filho de John Lennon|À sua mãe|A Ringo|A um cão|Era para consolar Julian; primeiro chamava-se "Hey Jules".
+ECR|0|A que se deve o nome da banda Pink Floyd?|A dois músicos de blues|A um flamingo|A um bar|A uma tinta|Pink Anderson e Floyd Council.
+ECR|0|De onde tiraram os Rolling Stones o seu nome?|De uma canção de Muddy Waters|De um filme|De um provérbio russo|De uma rua|A canção chama-se "Rollin' Stone".
+ECR|0|Que canção de Natal nasceu numa aldeia austríaca, tocada com guitarra?|Noite Feliz|Jingle Bells|Adeste Fideles|O Tannenbaum|Foi estreada em 1818, em Oberndorf.
+ECR|0|De que fala a letra de "Jingle Bells", que nem menciona o Natal?|De passeios de trenó|De uma ceia em família|De um presépio|Dos Reis Magos|Acabou por ficar ligada ao Natal.
+ECR|0|Que compositor escreveu a obra 4′33″, em que o músico não toca?|John Cage|Philip Glass|Erik Satie|Stravinsky|O que se ouve são os sons da sala.
+ECR|0|Que estreia de bailado de Stravinsky acabou em tumulto em Paris, em 1913?|A Sagração da Primavera|O Pássaro de Fogo|Petrushka|O Lago dos Cisnes|O público estranhou os ritmos e a coreografia de Nijinsky.
+ECR|0|Que instrumento inventou Adolphe Sax?|Saxofone|Clarinete|Tuba|Acordeão|Sax era belga e construtor de instrumentos.
+ECR|1|Que instrumento tem teclas e um fole que se abre e fecha?|Acordeão|Órgão|Cravo|Xilofone|O ar empurrado pelo fole faz vibrar pequenas palhetas de metal.
+ECR|0|De onde vem o nome "piano"?|De "suave", em italiano|Do nome de um inventor|De uma cidade|De "plano"|Vem de "pianoforte": suave e forte.
+ECR|0|De que são feitas tradicionalmente as cerdas do arco de um violino?|Crina de cavalo|Seda|Cabelo humano|Fio de nylon|Passa-se resina para as cerdas agarrarem as cordas.
+ECR|0|Que suporte de música antecedeu o CD e tinha dois lados com fita?|Cassete|Disco de vinil|Cartão perfurado|MiniDisc|Uma caneta ou um lápis servia para rebobinar.
+ECR|1|Como se chamam os dois esquilos da Disney?|Tico e Teco|Timão e Pumba|Zé e Nico|Pipo e Pepe|Em inglês chamam-se Chip e Dale.
+ECR|0|Que ator fazia as próprias cenas perigosas e partiu o tornozelo a saltar entre prédios?|Tom Cruise|Johnny Depp|Tom Hanks|Keanu Reeves|Aconteceu nas filmagens de "Missão Impossível – Fallout".
+ECR|0|Que ator engordou e perdeu muito peso durante a pausa de "O Náufrago"?|Tom Hanks|Matt Damon|Christian Bale|Leonardo DiCaprio|A produção parou cerca de um ano para ele emagrecer.
+ECR|1|Como se chama a bola de voleibol que é amiga do náufrago no filme?|Wilson|Bob|Spalding|Freddy|O nome vem da marca da bola.
+ECR|0|Que filme de 1993 é a preto e branco, com o casaco vermelho de uma menina?|A Lista de Schindler|O Pianista|A Vida é Bela|Cinema Paraíso|Spielberg ganhou com este filme o seu primeiro Óscar de melhor realizador.
+ECR|1|Em "E.T.", que doces atrai o extraterrestre?|Reese's Pieces|M&M's|Gomas|Smarties|A marca dos M&M's terá recusado aparecer no filme.
+ECR|0|Que máquina do tempo é um carro em "Regresso ao Futuro"?|DeLorean|Mustang|Cadillac|Ferrari|A primeira ideia era usar um frigorífico.
+DES|0|No polo aquático, o que é proibido aos jogadores de campo?|Agarrar a bola com as duas mãos|Nadar de costas|Usar touca|Passar pelo ar|Só o guarda-redes, dentro da sua zona, pode usar as duas mãos.
+DES|0|No curling, de que rocha são feitas tradicionalmente as pedras?|Granito|Mármore|Basalto|Ardósia|Muito vem da pequena ilha escocesa de Ailsa Craig.
+DES|0|Que desporto se chamava originalmente "mintonette"?|Voleibol|Badminton|Andebol|Ténis de mesa|Foi criado por William Morgan em 1895, como alternativa mais calma ao basquetebol.
+DES|0|Que objetos serviram de primeiros cestos no basquetebol?|Cestos de pêssegos|Baldes de água|Sacos de café|Chapéus|Ao início era preciso ir buscar a bola ao cesto.
+DES|0|De onde vem o nome "badminton"?|De uma casa de campo inglesa|De um rio indiano|De um jogador|De uma cidade chinesa|A casa Badminton pertence ao Duque de Beaufort.
+DES|0|De que ave são as penas preferidas nos melhores volantes de badminton?|Ganso|Galinha|Pombo|Pavão|Os melhores volantes levam 16 penas.
+DES|0|De que cidade veio o nome "râguebi"?|Rugby, em Inglaterra|Ragusa, em Itália|Riga, na Letónia|Ruão, em França|As regras foram fixadas por alunos dessa escola no século XIX.
+DES|1|Que desporto se joga com uma bola e um taco, chamado "stick", sobre relva?|Hóquei em campo|Críquete|Golfe|Polo|Só se pode jogar a bola com o lado plano do stick.
+DES|0|No hóquei em campo, que lado do stick se pode usar?|Só o lado plano|Os dois lados|Só o redondo|Só a ponta|Não existem sticks para canhotos.
+DES|0|No golfe, para que servem as covinhas da bola?|Para voar mais longe|Para não rolar|Para ser vista|Para pesar menos|As covinhas reduzem o arrasto do ar e ajudam a bola a subir.
+DES|0|Como se chama no golfe fazer um buraco com uma pancada a menos que o par?|Birdie|Eagle|Bogey|Albatross|Duas a menos chama-se "eagle", águia.
+DES|0|No ténis de mesa, a que altura mínima tem de ser lançada a bola no serviço?|16 cm|5 cm|30 cm|50 cm|E a mão tem de estar aberta.
+DES|1|No voleibol, como se chama o jogador com camisola de cor diferente?|Líbero|Capitão|Distribuidor|Pivô|É especialista em defesa e não pode rematar acima da rede.
+DES|0|No basquetebol, quantos segundos tem uma equipa para lançar ao cesto?|24|10|45|60|A regra surgiu nos anos 50 para acabar com jogos parados.
+DES|0|No andebol, quantos passos se podem dar com a bola na mão, sem driblar?|Três|Um|Cinco|Sete|E só se pode segurar três segundos.
+DES|0|No futebol, pode marcar-se golo diretamente de um lançamento lateral?|Não|Sim, sempre|Só de longe|Só no prolongamento|Se entrar na baliza adversária, há pontapé de baliza.
+DES|0|No futebol, há fora de jogo num pontapé de baliza?|Não|Sim|Só na área|Só no fim|Também não há num lançamento lateral ou canto.
+DES|1|Que sinal faz o árbitro de futebol para pedir a revisão do VAR?|Desenha um ecrã no ar|Levanta duas mãos|Cruza os braços|Aponta para o céu|O VAR estreou-se num Mundial em 2018, na Rússia.
+DES|0|No râguebi, para onde se pode passar a bola com as mãos?|Para trás ou para o lado|Só para a frente|Para onde quiser|Só para o capitão|Para avançar com a bola, corre-se ou chuta-se.
+DES|0|Como se chama o desporto escandinavo de correr com mapa e bússola?|Orientação|Triatlo|Trail|Peddy-paper|Nasceu como treino militar na Escandinávia.
+DES|0|Que coroa recebiam os vencedores dos Jogos antigos em Olímpia?|De ramos de oliveira|De louros de ouro|De flores|De penas|Os ramos eram cortados de uma oliveira sagrada.
+DES|0|Nos Jogos antigos, como competiam os atletas?|Nus|De túnica|De armadura|De sandálias e manto|A palavra "ginásio" vem do grego para "nu".
+DES|0|Que país entra sempre primeiro no desfile de abertura olímpico?|Grécia|O país anfitrião|França|O país campeão|E o anfitrião fecha o desfile.
+DES|1|Que país inventou o karaté moderno, a partir de Okinawa?|Japão|China|Coreia|Tailândia|"Karaté" significa "mão vazia".
+DES|0|De que país é o Muay Thai, o "boxe de oito membros"?|Tailândia|Vietname|Camboja|Japão|Usam-se punhos, cotovelos, joelhos e canelas.
+DES|1|De que país são os lutadores de "lucha libre" com máscaras?|México|Espanha|Peru|Cuba|Perder a máscara num combate é uma grande humilhação.
+DES|0|Em que desporto os atletas descem de cabeça num trenó individual?|Skeleton|Luge|Bobsleigh|Snowboard|No luge descem de costas, com os pés à frente.
+DES|1|Em que desporto se desce a pista de gelo num trenó fechado em equipa?|Bobsleigh|Biatlo|Curling|Skeleton|As equipas empurram o trenó a correr antes de saltar lá para dentro.
+DES|0|Que máquina alisa o gelo nos ringues, com o nome do seu inventor?|Zamboni|Caterpillar|Vespa|Bombardier|Frank Zamboni tinha um ringue de patinagem na Califórnia.
+DES|0|Que material tem o disco de hóquei no gelo?|Borracha|Plástico|Couro|Madeira|É congelado antes do jogo para saltar menos.
+DES|0|No beisebol, quantos "strikes" eliminam um batedor?|Três|Dois|Quatro|Cinco|Ao fim de três eliminações, as equipas trocam de papéis.
+DES|0|No críquete, que nome tem o jogador que lança a bola?|Bowler|Pitcher|Batter|Keeper|O lançador faz a bola saltar no chão antes de chegar ao batedor.
+DES|0|Quanto pode durar um jogo de críquete internacional do tipo "Test"?|Cinco dias|Duas horas|Um dia|Três horas|E há pausas para almoço e chá.
+DES|1|Em que desporto uma prancha no mar é puxada por um grande papagaio?|Kitesurf|Windsurf|Parapente|Canoagem|O vento no papagaio permite dar grandes saltos.
+DES|0|Que arquipélago é o berço do surf?|Havai|Fiji|Bali|Maurícia|Era praticado pela realeza havaiana.
+DES|0|Que praia portuguesa é famosa pelas ondas gigantes?|Praia do Norte, na Nazaré|Praia da Rocha|Praia da Figueirinha|Praia de Moledo|Um enorme canhão submarino ajuda a formar as ondas.
+DES|0|Que atleta portuguesa ganhou o ouro nos 10 000 m em Atlanta 1996?|Fernanda Ribeiro|Rosa Mota|Aurora Cunha|Naide Gomes|Fez a última volta a um ritmo impressionante e deixou a adversária chinesa para trás.
+DES|0|Que judoca portuguesa ganhou o bronze olímpico no Rio 2016?|Telma Monteiro|Rosa Mota|Patrícia Mamona|Vanessa Fernandes|Foi também várias vezes campeã da Europa.
+DES|0|Que triatleta portuguesa ganhou a prata em Pequim 2008?|Vanessa Fernandes|Telma Monteiro|Naide Gomes|Jéssica Augusto|Era filha de um ciclista profissional, Venceslau Fernandes.
+DES|0|Que português ganhou o ouro no triplo salto em Tóquio 2020?|Pedro Pichardo|Nélson Évora|Jorge Fonseca|Fernando Pimenta|Pichardo nasceu em Cuba e naturalizou-se português.
+DES|1|No jogo francês de atirar bolas de metal para perto de uma bola pequena, chama-se...|Petanca|Boccia|Croquet|Bowling|Em português, a bola pequena chama-se "cochonete".
+DES|0|Que desporto paralímpico de precisão é jogado sentado, com bolas macias?|Boccia|Petanca|Curling|Dardos|Portugal tem várias medalhas paralímpicas na modalidade.
+DES|0|No goalball, como sabem os jogadores onde está a bola?|Tem guizos lá dentro|Brilha|Cheira|Vibra com um motor|Todos usam vendas e o público deve ficar em silêncio.
+DES|0|No futebol para cegos, que palavra se diz ao ir disputar a bola?|"Voy"|"Bola"|"Gol"|"Stop"|"Voy" significa "vou" em espanhol e evita choques.
+DES|0|Que prova de resistência automóvel dura um dia inteiro em França?|24 Horas de Le Mans|Rali Dakar|Daytona 500|Indy 500|Vários pilotos revezam-se ao volante do mesmo carro.
+DES|0|Que bandeira avisa o fim de uma corrida de Fórmula 1?|Axadrezada|Branca|Verde|Azul|O padrão aos quadrados vê-se bem a grande velocidade.
+DES|0|No xadrez, como se chama a jogada em que rei e torre se movem juntos?|Roque|Xeque|Promoção|Gambito|É a única jogada que mexe duas peças do mesmo jogador.
+DES|0|Como se chama a captura especial de um peão "de passagem" no xadrez?|En passant|Roque|Gambito|Zugzwang|Só pode ser feita na jogada imediatamente a seguir.
+DES|1|Em que peça se pode transformar um peão que chega ao fim do tabuleiro?|Rainha, torre, bispo ou cavalo|Só rainha|Rei|Nenhuma|Assim pode haver duas rainhas do mesmo lado.
+COM|1|De que é feita a gelatina tradicional?|Colagénio de animais|Algas apenas|Fécula de batata|Claras de ovo|A versão vegetal usa muitas vezes ágar-ágar, de algas.
+COM|0|Porque é que o abacaxi faz "picar" a língua?|Tem uma enzima que ataca proteínas|Tem pimenta|É muito salgado|Tem espinhos microscópicos vivos|A enzima chama-se bromelina e impede a gelatina de solidificar.
+COM|1|Porque é que um ovo muito velho boia na água?|Tem mais ar lá dentro|A casca engrossa|A gema cresce|Ganha sal|Um ovo fresco fica deitado no fundo.
+COM|0|De que flor se colhe o açafrão?|Um croco|Uma orquídea|Uma rosa|Um girassol|Cada flor dá apenas três estigmas, apanhados à mão.
+COM|0|A que parte da planta chamamos alcaparra?|Botão de flor|Semente|Raiz|Folha|Se ficar na planta, o botão abre numa bela flor branca.
+COM|0|Que parte do ruibarbo se come, já que as folhas são tóxicas?|Os talos|As raízes|As flores|As sementes|As folhas têm muito ácido oxálico.
+COM|1|Qual destes cresce em cachos no tronco de uma erva gigante?|Banana|Coco|Manga|Papaia|A bananeira não é árvore: é uma erva gigante.
+COM|0|Em que fruto, botanicamente, se inclui a banana?|É uma baga|É uma noz|É um legume|É uma drupa|O morango, ao contrário, não é uma baga.
+COM|1|Onde crescem os amendoins?|Debaixo da terra|No alto de árvores|Em trepadeiras|Dentro de água|A flor, depois de fecundada, enterra-se no solo e forma a vagem.
+COM|0|Que fruto pode flutuar e viajar pelo mar até germinar noutra ilha?|Coco|Manga|Abacate|Figo|A casca fibrosa funciona como uma boia.
+COM|0|Que ingrediente japonês é feito de flocos secos de bonito?|Katsuobushi|Nori|Miso|Wakame|É a base do caldo "dashi", e os flocos parecem "dançar" sobre a comida quente.
+COM|0|De que peixe venenoso é o prato japonês "fugu"?|Peixe-balão|Peixe-leão|Peixe-pedra|Peixe-espada|Os cozinheiros precisam de licença especial.
+COM|0|Que prato japonês é massa em caldo, com vários toppings?|Ramen|Sushi|Tempura|Onigiri|O ramen chegou ao Japão a partir da China.
+COM|1|Que bolinho japonês de arroz se leva no lanche, muitas vezes com alga?|Onigiri|Mochi doce|Gyoza|Tamagoyaki|A forma triangular é a mais conhecida.
+COM|0|De que país é o "kimbap", rolo de arroz com alga?|Coreia|China|Tailândia|Japão|O arroz é temperado com óleo de sésamo, e não com vinagre como no sushi.
+COM|0|Que prato indiano é um folhado triangular frito, com recheio de legumes?|Samosa|Naan|Dosa|Paneer|Os portugueses têm uma prima: a chamuça.
+COM|0|O que é o "paneer" indiano?|Um queijo fresco|Um pão|Um molho|Um arroz|Não derrete ao cozinhar.
+COM|0|Como se chama a bebida indiana de iogurte batido?|Lassi|Chai|Kefir|Ayran|Pode ser doce, com manga, ou salgado.
+COM|1|De que país é o "pad thai", prato de massa de arroz salteada?|Tailândia|China|Índia|Japão|Foi promovido pelo governo tailandês nos anos 30 e 40.
+COM|0|Como se faz o leite de coco?|Espremendo a polpa ralada|Recolhendo a água de dentro|Moendo a casca|Fervendo as flores|A água de coco é outra coisa.
+COM|0|Que bolinhas fritas de grão ou fava são típicas do Médio Oriente?|Falafel|Kebab|Tabule|Baklava|É servido muitas vezes dentro de pão pita.
+COM|0|De que se faz o "tabule" libanês?|Salsa e trigo partido|Arroz e lentilhas|Couscous e carne|Grão e iogurte|Leva também tomate, hortelã e sumo de limão.
+COM|0|Que doce de massa folhada com mel e frutos secos se come na Grécia e Turquia?|Baklava|Cannoli|Churro|Strudel|São muitas camadas de massa fina como papel.
+COM|0|Que pão etíope esponjoso serve de prato e de talher?|Injera|Pita|Chapati|Focaccia|É feito de um cereal minúsculo, o teff.
+COM|0|Que país do Norte de África deu nome ao guisado feito em barro cónico, a "tajine"?|Marrocos|Egito|Sudão|Líbia|A tampa em cone faz o vapor condensar e voltar à comida.
+COM|0|Que prato da África Ocidental é arroz cozido com tomate, alvo de rivalidade?|Arroz jollof|Arroz jambalaya|Arroz biryani|Arroz pilau|Nigéria e Gana discutem há anos quem o faz melhor.
+COM|1|Que queijo francês é famoso por ter veios azuis e maturar em grutas?|Roquefort|Brie|Camembert|Emmental|Os veios são bolor do género Penicillium.
+COM|0|De que país é originário o queijo "gouda"?|Países Baixos|Bélgica|Dinamarca|Suíça|O nome vem da cidade onde era comercializado.
+COM|0|Que queijo italiano é chamado "rei dos queijos" e se rala sobre massa?|Parmigiano-Reggiano|Gorgonzola|Ricotta|Taleggio|As rodas pesam cerca de 40 kg.
+COM|0|De que país é a "poutine", batatas fritas com queijo e molho?|Canadá|Bélgica|Estados Unidos|Irlanda|Nasceu no Quebeque nos anos 50.
+COM|1|De que país são os "nachos"?|México|Espanha|Peru|Argentina|Foram criados por um homem chamado Ignacio, "Nacho".
+COM|1|Qual foi a origem do nome "hambúrguer"?|Da cidade de Hamburgo|Do fiambre|Do inventor Burger King|De uma erva|Apesar de "ham" ser fiambre em inglês, não vem daí.
+COM|1|De que cidade dos Estados Unidos vem a pizza "de massa funda"?|Chicago|Boston|Miami|Denver|Leva o queijo por baixo e o molho por cima.
+COM|0|Que cereal se usa na "polenta" italiana?|Milho|Trigo|Aveia|Cevada|Antes de o milho chegar da América, faziam-se papas parecidas com outros cereais.
+COM|0|Que sobremesa italiana significa "puxa-me para cima"?|Tiramisu|Panna cotta|Cannoli|Zabaione|Leva café, que ajuda a "puxar" a energia.
+COM|0|O que significa "panna cotta" em italiano?|Nata cozida|Pão doce|Creme frio|Leite gelado|É feita de natas aquecidas e gelatina.
+COM|1|Que sobremesa francesa tem uma crosta de açúcar queimado por cima?|Leite-creme|Mousse|Éclair|Macaron|Em francês chama-se "crème brûlée".
+COM|0|Que bolo francês em forma de concha um escritor tornou famoso?|Madalena|Éclair|Canelé|Financier|Proust escreveu sobre a memória ao molhá-la no chá.
+COM|0|Que bolo austríaco de chocolate leva compota de alperce?|Sachertorte|Strudel|Floresta Negra|Linzer|Foi alvo de disputa judicial entre duas casas de Viena.
+COM|0|De que país é o "strudel" de maçã, muito ligado a Viena?|Áustria|Suíça|Suécia|Polónia|A massa estica-se até ficar tão fina que se consegue ler através dela.
+COM|0|Que bolo alemão leva chantilly e cerejas?|Floresta Negra|Sacher|Stollen|Baumkuchen|Leva também "kirsch", uma aguardente de cereja.
+COM|0|Que pão doce alemão com frutas secas se come no Natal?|Stollen|Pretzel|Panettone|Kouglof|A forma, coberta de açúcar, lembra o Menino Jesus envolto em panos.
+COM|1|Que bolo italiano alto, com frutas, se come no Natal?|Panettone|Cannoli|Tiramisu|Biscotti|Nasceu em Milão.
+COM|1|Que pão alemão tem forma de nó e sal grosso por cima?|Pretzel|Bagel|Ciabatta|Baguete|Antes de ir ao forno, passa por um banho alcalino que lhe dá a cor castanha.
+COM|0|Que bolinho redondo com furo é cozido em água antes de ir ao forno?|Bagel|Donut|Churro|Brioche|A fervura dá-lhe a crosta brilhante e o miolo denso.
+COM|1|Em que país é típico o "churro" com chocolate quente?|Espanha|Itália|Grécia|Áustria|A massa é frita e passada em açúcar.
+COM|1|De que fruto é feita a marmelada portuguesa?|Marmelo|Maçã|Pera|Pêssego|A palavra inglesa "marmalade" vem da portuguesa "marmelada".
+COM|0|Que mineral era usado para conservar a carne e o peixe antes dos frigoríficos?|Sal|Cal|Gesso|Carvão|A palavra "salário" está ligada ao sal.
+COM|0|Que cozinheiro francês inventou a conservação em frascos fervidos?|Nicolas Appert|Louis Pasteur|Auguste Escoffier|Carême|Ganhou um prémio do governo de Napoleão.
+COM|1|Que doce gelado nasceu por um copo esquecido ao frio com um pauzinho?|Gelado de gelo no pau|Cone|Sorvete de bola|Granizado|Frank Epperson tinha 11 anos.
+COM|0|Que bebida com bolhas era vendida nas farmácias como tónico?|Refrigerante de cola|Cerveja|Leite com chocolate|Sumo de uva|A Coca-Cola foi criada por um farmacêutico em 1886.
+COM|0|Que cereal de pequeno-almoço nasceu de um sanatório nos Estados Unidos?|Flocos de milho|Granola de arroz|Papas de aveia|Muesli|Foi obra dos irmãos Kellogg.
+ART|1|Como se chama o pássaro amarelo amigo do Snoopy?|Woodstock|Piu-Piu|Zazu|Poupas|O nome vem do famoso festival de música.
+ECR|1|Como se chama o companheiro dinossauro verde do Mario?|Yoshi|Toad|Bowser|Wario|Estreou-se em "Super Mario World", de 1990.
+ECR|1|Como se chama o caracol de estimação do SpongeBob?|Gary|Larry|Patrick|Plankton|Faz "miau" como um gato.
+ECR|1|Que animal é o Patrick, amigo do SpongeBob?|Estrela-do-mar|Lula|Caranguejo|Esquilo|Vive debaixo de uma pedra.
+DES|1|No judo, o que se faz antes e depois do combate, como sinal de respeito?|Uma vénia|Um aperto de mão|Um salto|Um grito|O judo dá grande valor ao respeito pelo adversário.
+DES|0|Que desporto se joga numa piscina com sticks curtos e um disco no fundo?|Hóquei subaquático|Polo aquático|Natação sincronizada|Curling|Os jogadores usam barbatanas e tubo de respiração.
+DES|0|Que desporto junta rounds de xadrez com rounds de boxe?|Xadrez-boxe|Pentatlo moderno|Biatlo|Muay Thai|Ganha-se por xeque-mate ou por KO.
+DES|0|Em que país se disputa o campeonato do mundo de carregar a mulher às costas?|Finlândia|Noruega|Canadá|Áustria|O prémio tradicional é o peso da mulher em cerveja.
+DES|1|Em que desporto se salta numa cama elástica nos Jogos Olímpicos?|Trampolins|Saltos para a água|Atletismo|Esgrima|Os ginastas sobem a vários metros de altura enquanto fazem mortais.
+DES|0|Quantas disciplinas tem o heptatlo feminino?|Sete|Cinco|Nove|Dez|"Hepta" quer dizer sete em grego.
+DES|1|Que desporto olímpico se faz a saltar de uma prancha para a piscina?|Saltos para a água|Natação artística|Remo|Vela|Os juízes valorizam uma entrada na água quase sem salpicos.
+DES|0|Que arte de luta japonesa usa espadas de bambu e armadura?|Kendo|Aikido|Sumo|Judo|Os golpes são acompanhados de um grito, o "kiai".
+COM|1|Que legume faz a urina de algumas pessoas ter um cheiro forte?|Espargos|Cenoura|Alface|Pepino|Vem de compostos com enxofre, e nem toda a gente consegue cheirá-los.
+COM|1|Que legume pode deixar o xixi cor-de-rosa?|Beterraba|Pimento|Tomate|Rabanete|A cor vem de pigmentos chamados betalaínas.
+COM|0|De que se faz o "chucrute" alemão?|Couve fermentada|Pepino em vinagre|Nabo cozido|Batata ralada|A fermentação deixa-o ácido e ajuda a conservá-lo.
 `;
