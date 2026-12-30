@@ -1,6 +1,6 @@
 'use strict';
 // O anfitrião manda no jogo. Cada jogador recebe o estado público e o que é só dele.
-const BANCO = montarBanco(ESCOLHA, VF, EMOJI, PISTAS, ORDEM, QUEM);
+const BANCO = montarBanco(ESCOLHA + MAIS, VF, EMOJI, PISTAS, ORDEM, QUEM);
 const RAPIDO = +new URLSearchParams(location.search).get('rapido') || 1; // só para testes
 
 function criarMotor(sala, historico, guardarHistorico) {

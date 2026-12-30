@@ -20,7 +20,7 @@ const ANDARES = 5, MAX_PIRAMIDE = 15, MAX_JOGADORES = 8;
 const baralhar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 /* ---------- banco ---------- */
-const linhas = t => t.trim().split('\n').map(l => l.split('|'));
+const linhas = t => t.trim().split('\n').filter(Boolean).map(l => l.split('|'));
 function montarBanco(escolha, vf, emoji, pistas, ordem, quem) {
   return {
     mc: linhas(escolha).map(([tema, k, q, ...r]) => ({ tema, k: k === '1', q, ops: r.slice(0, 4), sabia: r[4] })),

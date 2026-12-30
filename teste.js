@@ -1,7 +1,7 @@
 const assert = require('assert'), fs = require('fs');
 const J = require('./jogo.js');
 const ler = f => fs.readFileSync(f, 'utf8');
-const d = new Function(ler('p-escolha.js') + ler('p-outras.js') + 'return [ESCOLHA,VF,EMOJI,PISTAS,ORDEM,QUEM]')();
+const d = new Function(['p-escolha.js', 'p-outras.js', 'p-mais.js'].map(ler).join('') + 'return [ESCOLHA + MAIS,VF,EMOJI,PISTAS,ORDEM,QUEM]')();
 const banco = J.montarBanco(...d);
 for (const [tipo, lista] of Object.entries(banco)) {
   for (const it of lista) {
