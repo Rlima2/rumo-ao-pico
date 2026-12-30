@@ -209,7 +209,9 @@ function entrar(code, perfil) {
   const peer = new Peer();
   let caiu = false;
   const perder = texto => { if (caiu) return; caiu = true; clearTimeout(desistir); peer.destroy(); falha(texto, () => entrar(code, perfil)); };
-  const desistir = setTimeout(() => perder('Não foi possível ligar à sala.'), 15000);
+  const desistir = setTimeout(() => perder(peer.open
+    ? 'Os dois aparelhos não se conseguiram ligar. Usem a mesma rede Wi-Fi e deixem o ecrã da sala aberto.'
+    : 'Não foi possível chegar ao servidor de salas. Verifica a internet.'), 15000);
   peer.on('error', () => perder('Sala não encontrada ou sem ligação.'));
   peer.on('open', () => {
     const conn = peer.connect(PREFIXO + code, { reliable: true });
