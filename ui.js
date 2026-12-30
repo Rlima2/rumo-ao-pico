@@ -207,14 +207,18 @@ function criarSala(modo, perfil, tentativa = 0) {
 function entrar(code, perfil) {
   mostrar(el('h2', {}, 'A ligar à sala ' + code + '…'));
   const peer = new Peer();
-  let caiu = false;
+  let caiu = false, pc;
+  const caminhos = new Set(); // host = rede local, srflx = internet direta, relay = retransmissão (TURN)
   const perder = texto => { if (caiu) return; caiu = true; clearTimeout(desistir); peer.destroy(); falha(texto, () => entrar(code, perfil)); };
   const desistir = setTimeout(() => perder(peer.open
     ? 'Os dois aparelhos não se conseguiram ligar. Usem a mesma rede Wi-Fi e deixem o ecrã da sala aberto.'
+     + ' [sala respondeu: ' + (pc?.remoteDescription ? 'sim' : 'não') + ' · estado: ' + pc?.iceConnectionState + ' · caminhos: ' + ([...caminhos].join(', ') || 'nenhum') + ']'
     : 'Não foi possível chegar ao servidor de salas. Verifica a internet.'), 15000);
   peer.on('error', () => perder('Sala não encontrada ou sem ligação.'));
   peer.on('open', () => {
     const conn = peer.connect(PREFIXO + code, { reliable: true });
+    pc = conn.peerConnection;
+    pc?.addEventListener('icecandidate', e => e.candidate && caminhos.add(e.candidate.type));
     enviarAcao = (seq, v) => conn.send({ t: 'acao', seq, v });
     conn.on('open', () => { clearTimeout(desistir); conn.send({ t: 'entrar', ...perfil }); });
     conn.on('data', m => m.erro ? perder(m.erro) : desenhar(m.s, m.s.modo === 'mesa' ? 'mesa' : 'comando', m));
