@@ -188,7 +188,7 @@ COM|1|O tofu é feito a partir de leite de vaca.|F|É feito a partir de soja.
 COM|0|A baunilha vem de uma orquídea.|V|As vagens são o fruto dessa planta.
 GEO|0|A França tem uma fronteira terrestre mais comprida com o Brasil do que com Espanha.|V|A fronteira da Guiana Francesa com o Brasil passa os 700 km.
 GEO|0|O ponto mais alto de Espanha fica na cordilheira dos Pirenéus.|F|É o Teide, um vulcão na ilha de Tenerife.
-GEO|0|Há uma ilha dentro de um lago que está numa ilha que está noutro lago.|V|O Canadá e as Filipinas têm bonecas russas geográficas deste género.
+GEO|0|Há uma ilha dentro de um lago que está numa ilha que está noutro lago.|V|No Canadá, na ilha Victoria, há um caso destes, com ainda mais camadas.
 GEO|0|O Japão é formado por cerca de cem ilhas.|F|Uma contagem de 2023 registou mais de 14 000.
 GEO|1|O Sara sempre foi um deserto desde que existem seres humanos.|F|Há poucos milhares de anos tinha lagos, pastagens e hipopótamos.
 GEO|0|Istambul é a capital da Turquia.|F|É Ancara, embora Istambul seja muito maior.
@@ -197,7 +197,7 @@ GEO|0|A cidade mais povoada do mundo dentro dos seus limites administrativos é 
 GEO|1|Na Noruega há sítios onde o Sol não se põe durante semanas no verão.|V|É o chamado sol da meia-noite, acima do Círculo Polar Ártico.
 GEO|1|Há um país onde se conduz pela esquerda num lado da fronteira e pela direita no outro.|V|Acontece, por exemplo, entre a Tailândia e o Laos, com cruzamentos para trocar de lado.
 GEO|0|O Lago Baikal guarda cerca de um quinto da água doce líquida à superfície da Terra.|V|É o lago mais fundo do mundo, com mais de 1600 metros.
-GEO|0|A Austrália é o único país do mundo sem vulcões.|F|Há vulcões ativos no seu território, na ilha Heard.
+GEO|0|A Austrália não tem nenhum vulcão ativo.|F|Há vulcões ativos no seu território, na ilha Heard.
 GEO|0|Reno, no estado do Nevada, fica mais a oeste do que Los Angeles.|V|A costa da Califórnia inclina-se muito para leste à medida que desce.
 CIE|0|Uma colher de chá de matéria de uma estrela de neutrões pesaria tanto como um carro.|F|Pesaria milhares de milhões de toneladas.
 CIE|0|O vidro é feito sobretudo a partir de areia.|V|A sílica da areia funde a temperaturas muito altas.
@@ -223,7 +223,7 @@ HIS|0|O Big Ben é o nome da torre do relógio de Londres.|F|É a alcunha do sin
 HIS|0|As estátuas gregas e romanas eram deixadas em mármore branco.|F|Muitas eram pintadas com cores vivas.
 HIS|0|O Código de Hamurabi, um dos conjuntos de leis mais antigos, foi escrito em papel.|F|Está gravado numa grande pedra escura, hoje no Louvre.
 HIS|0|A tulipa chegou a valer tanto como uma casa nos Países Baixos.|V|Foi a febre das tulipas, no século XVII.
-HIS|0|D. Sebastião morreu velho, em Lisboa.|F|Desapareceu aos 24 anos, em Alcácer-Quibir, em 1578.
+HIS|0|D. Sebastião desapareceu em combate com apenas 24 anos.|V|Foi em Alcácer-Quibir, no norte de África, em 1578.
 HIS|0|O Tratado de Tordesilhas dividiu o mundo por descobrir entre Portugal e França.|F|Foi entre Portugal e Castela, em 1494.
 NAT|0|Os ursos-polares têm a pele preta por baixo do pelo.|V|O pelo nem sequer é branco: é translúcido.
 NAT|0|Há rãs que conseguem sobreviver parcialmente congeladas.|V|A rã-da-floresta, na América do Norte, descongela na primavera.
@@ -234,7 +234,7 @@ NAT|0|Há peixes que mudam de sexo ao longo da vida.|V|Acontece em várias espé
 NAT|1|Uma minhoca cortada ao meio dá sempre duas minhocas.|F|Na melhor hipótese só a parte com a cabeça recupera.
 NAT|1|Os pinguins têm joelhos.|V|Estão escondidos dentro do corpo, debaixo das penas.
 NAT|0|As árvores de uma floresta podem estar ligadas entre si por fungos nas raízes.|V|Por essas redes podem passar açúcares e outras substâncias.
-NAT|0|O maior ser vivo conhecido em área é uma baleia.|F|É um fungo que se espalha por vários quilómetros quadrados no Oregon.
+NAT|0|O maior ser vivo conhecido em área é uma baleia.|F|Há ervas marinhas e fungos que, como um só indivíduo, ocupam quilómetros quadrados.
 NAT|1|Os esquilos hibernam todos durante o inverno inteiro.|F|Muitos continuam ativos e vão buscar a comida que guardaram.
 NAT|1|As cabras têm as pupilas retangulares.|V|Ajuda-as a vigiar os predadores num campo muito largo.
 NAT|0|Os morcegos-vampiros partilham sangue com companheiros que não conseguiram comer.|V|E têm mais tendência para ajudar quem já os ajudou.
@@ -251,7 +251,7 @@ ART|0|A música "Parabéns a Você" nasceu como canção de bons dias numa escol
 ART|0|Tchaikovsky escreveu "O Quebra-Nozes" para ser uma ópera.|F|É um bailado, estreado em 1892.
 ART|0|A Capela dos Ossos fica em Coimbra.|F|É em Évora, junto à igreja de São Francisco.
 ECR|0|Os fantasmas do Pac-Man comportam-se todos exatamente da mesma maneira.|F|Cada um tem a sua estratégia de perseguição.
-ECR|0|O rugido do leão da MGM foi feito por um tigre.|F|Foi mesmo gravado de leões, vários ao longo dos anos.
+ECR|0|O rugido atual do leão no genérico da MGM inclui sons de tigre.|V|Nos anos 80 o som foi refeito com tigres, considerados mais ameaçadores.
 ECR|0|O primeiro filme de "Toy Story" foi a primeira longa-metragem feita toda em computador.|V|Estreou em 1995.
 ECR|1|A voz original do Burro, em "Shrek", é de Eddie Murphy.|V|Muitas das suas falas foram improvisadas.
 ECR|0|A série "Os Simpsons" começou em episódios curtinhos dentro de outro programa.|V|Era o "The Tracey Ullman Show", em 1987.
@@ -263,8 +263,8 @@ ECR|0|A primeira emissão regular de televisão em Portugal foi a cores.|F|A RTP
 ECR|0|O boneco Yoda foi manipulado e teve voz de Frank Oz.|V|O mesmo artista deu voz à Miss Piggy.
 ECR|0|No filme "Psico", o sangue do chuveiro era molho de tomate.|F|Era xarope de chocolate, que ficava bem a preto e branco.
 DES|0|Uma partida de ténis profissional já durou mais de onze horas.|V|Isner e Mahut, em Wimbledon, em 2010, ao longo de três dias.
-DES|0|Numa maratona olímpica original a distância já era de 42,195 km.|F|Em 1896 eram cerca de 40 km; o valor atual vem de Londres 1908.
-DES|1|Os cavalos competem nos Jogos Olímpicos, em provas com cavaleiro.|V|No hipismo homens e mulheres competem juntos.
+DES|0|Na primeira maratona olímpica a distância já era de 42,195 km.|F|Em 1896 eram cerca de 40 km; o valor atual vem de Londres 1908.
+DES|1|No hipismo olímpico, homens e mulheres competem uns contra os outros.|V|É das poucas modalidades olímpicas sem separação por sexo.
 DES|0|No xadrez, o rei pode capturar outra peça.|V|Só não pode mover-se para uma casa atacada.
 DES|0|Portugal foi campeão europeu de futebol em 2004.|F|Perdeu a final com a Grécia; o título chegou em 2016.
 DES|0|O corta-mato já foi modalidade olímpica.|V|A última vez foi em Paris, em 1924, num dia de calor extremo.
@@ -273,17 +273,17 @@ DES|0|O surf é modalidade olímpica.|V|Estreou-se em Tóquio, em 2021.
 DES|0|No sumo, o lutador perde se tocar no chão com qualquer coisa além das solas dos pés.|V|Também perde se sair do círculo.
 DES|0|Os primeiros Jogos Olímpicos de inverno realizaram-se na Suíça.|F|Foram em Chamonix, em França, em 1924.
 DES|0|O badminton usa uma bola de borracha.|F|Usa um volante, muitas vezes feito com penas de ganso.
-DES|1|No ciclismo, a camisola amarela da Volta a França é do último classificado.|F|É do líder da classificação geral.
+DES|1|A camisola amarela da Volta a França deve a cor ao jornal que organizava a prova.|V|O jornal L'Auto era impresso em papel amarelo.
 COM|0|As maçãs flutuam na água porque têm muito ar no interior.|V|Cerca de um quarto do seu volume é ar.
 COM|0|A canela e a noz-moscada vêm da mesma árvore.|F|A canela é casca; a noz-moscada é a semente de outra árvore.
 COM|0|A noz-moscada e o macis vêm do mesmo fruto.|V|O macis é a rede vermelha que envolve a semente.
 COM|0|O croquete foi inventado em Portugal.|F|A palavra e a receita chegaram de França.
-COM|0|As batatas fritas francesas chamam-se french fries porque há certeza de que nasceram em Paris.|F|A origem é disputada entre belgas e franceses.
+COM|0|Está provado que as batatas fritas nasceram em Paris.|F|A origem é disputada entre belgas e franceses.
 COM|1|O pepino é um fruto, do ponto de vista botânico.|V|Tem sementes e nasce de uma flor.
 COM|0|As amêndoas são sementes de um fruto parente do pêssego.|V|São da mesma família das cerejas e das ameixas.
 COM|0|O café descafeinado não tem absolutamente nenhuma cafeína.|F|Fica sempre uma pequena quantidade.
 COM|0|O marshmallow tinha originalmente sumo de uma planta chamada malvaísco.|V|Hoje usa-se sobretudo gelatina.
-COM|1|A maior parte dos figos tem as flores escondidas dentro.|V|O figo é, na prática, um conjunto de flores viradas para dentro.
+COM|1|Os figos têm as flores escondidas lá dentro.|V|O figo é, na prática, um conjunto de flores viradas para dentro.
 COM|0|Comer muitas cenouras nunca muda a cor da pele.|F|Em excesso podem deixá-la alaranjada.
 COM|0|A pimenta-preta e a pimenta-branca vêm de plantas diferentes.|F|São o mesmo fruto, preparado de maneiras diferentes.
 `;
@@ -432,16 +432,16 @@ const EMOJI = `
 1|🐴🌧️🚫|Tirar o cavalinho da chuva|Cavalo de Troia|Chover no molhado|Apanhar uma molha|Quer dizer desistir da ideia.
 1|🌧️💦🌧️🔁|Chover no molhado|Chover a potes|Meter água|Água mole em pedra dura|Significa insistir no que já se sabe.
 1|🐷🕷️🕸️|A Teia da Carlota|Babe|A Quinta dos Animais|Os Três Porquinhos|A aranha escreve palavras na teia para salvar o porco.
-0|🐝👧🌼|A Abelha Maia|Vida de Inseto|A História de uma Abelha|Os Estrumpfes|A série nasceu de um livro alemão de 1912.
-0|🐭⭐🎹🇺🇸|Um Conto Americano|Stuart Little|Basílio, o Grande Rato Detetive|Ratatui|O rato Fievel emigra para a América.
-0|🐭🔎🎩🕯️|Basílio, o Grande Rato Detetive|Um Conto Americano|Bernardo e Bianca|Stuart Little|É um Sherlock Holmes em versão rato.
+0|🐝👧🌼|A Abelha Maia|Vida de Inseto|Heidi|Os Estrumpfes|A série nasceu de um livro alemão de 1912.
+0|🐭⭐🎹🇺🇸|Um Conto Americano|Stuart Little|Rato Basílio, o Grande Mestre dos Detetives|Ratatui|O rato Fievel emigra para a América.
+0|🐭🔎🎩🕯️|Rato Basílio, o Grande Mestre dos Detetives|Um Conto Americano|Bernardo e Bianca|Stuart Little|É um Sherlock Holmes em versão rato.
 1|🧒🦖🦕🥚|Em Busca do Vale Encantado|Parque Jurássico|A Idade do Gelo|O Bom Dinossauro|O protagonista é um pequeno dinossauro chamado Littlefoot.
 0|🦕🧒🌽🌾|O Bom Dinossauro|Os Flintstones|Parque Jurássico|A Idade do Gelo|No filme o asteroide falha a Terra.
-1|👧🐻🏹🧶|Brave|Mulan|Pocahontas|Valente e o Urso|A cabeleira ruiva da Merida deu muito trabalho a animar.
-1|👧🌿🦝🛶|Pocahontas|Vaiana|O Livro da Selva|Irmão Urso|Inspira-se numa figura histórica real.
-1|👦🐻🏔️🫎|Irmão Urso|Mogli|Paddington|Tarzan|O protagonista vira urso.
+1|👧🐻🏹🧶|Brave - Indomável|Mulan|Pocahontas|Frozen|A cabeleira ruiva da Merida deu muito trabalho a animar.
+1|👧🌿🦝🛶|Pocahontas|Vaiana|O Livro da Selva|Kenai e Koda|Inspira-se numa figura histórica real.
+1|👦🐻🏔️🫎|Kenai e Koda|Mogli|Paddington|Tarzan|O protagonista é transformado em urso.
 1|🐉👧🌧️💎|Raya e o Último Dragão|Mulan|Como Treinares o Teu Dragão|Shrek|A história inspira-se no Sudeste Asiático.
-0|🎤🐨🎭|Sing|Zootrópolis|Os Aristogatos|Madagáscar|O coala Buster Moon tenta salvar o teatro.
+0|🎤🐨🎭|Cantar!|Zootrópolis|Os Aristogatos|Madagáscar|O coala Buster Moon tenta salvar o teatro.
 1|🐶🦸⚡📺|Bolt|Patrulha Pata|Krypto|Os 101 Dálmatas|Um cão de série que pensa ter poderes.
 0|🐟🦈🤝🌊|O Gangue dos Tubarões|À Procura de Nemo|A Pequena Sereia|Luca|As personagens lembram os atores que lhes dão voz.
 1|🧒🛵🌊🇮🇹|Luca|Coco|Vaiana|Ratatui|Passa-se na Riviera italiana.
@@ -452,8 +452,8 @@ const EMOJI = `
 0|🦖⚔️🤖🌆|Pacific Rim: Batalha do Pacífico|Transformers|Godzilla|Gigantes de Aço|Realizado por Guillermo del Toro.
 0|🤖🚗🔄|Transformers|Carros|Gigantes de Aço|Big Hero 6|Começou como linha de brinquedos.
 1|👦🤖🎈🩺|Big Hero 6|WALL-E|Robôs|O Gigante de Ferro|O Baymax é um robô enfermeiro insuflável.
-0|🤖👦🌲🔩|O Gigante de Ferro|WALL-E|Robô Selvagem|Big Hero 6|Baseia-se num livro do poeta Ted Hughes.
-0|🤖🦆🏝️|Robô Selvagem|O Gigante de Ferro|WALL-E|Madagáscar|A robô Roz adota um gansinho.
+0|🤖👦🌲🔩|O Gigante de Ferro|WALL-E|Robot Selvagem|Big Hero 6|Baseia-se num livro do poeta Ted Hughes.
+0|🤖🦆🏝️|Robot Selvagem|O Gigante de Ferro|WALL-E|Madagáscar|A Roz, um robot, adota um gansinho.
 0|🚀👨‍🚀🌽🕳️|Interstellar|Gravidade|Perdido em Marte|Apollo 13|O buraco negro do filme teve cálculos de um físico premiado.
 0|🚀🥔🔴|Perdido em Marte|Interstellar|Gravidade|Apollo 13|O astronauta cultiva batatas em Marte.
 0|🌍🐒👑🗽|O Planeta dos Macacos|King Kong|Madagáscar|O Livro da Selva|O final do original é dos mais famosos do cinema.
@@ -463,7 +463,7 @@ const EMOJI = `
 0|🎃💀🎄🐕|O Estranho Mundo de Jack|O Grinch|Coco|A Noiva Cadáver|Foi feito fotograma a fotograma com bonecos.
 0|👰💀💍🌳|A Noiva Cadáver|O Estranho Mundo de Jack|Coco|Frankenweenie|O pretendente treina os votos na floresta.
 0|🧙🧹💚🫧|Wicked|O Feiticeiro de Oz|Hocus Pocus|Matilda|Conta a história da bruxa verde antes de Dorothy.
-0|🎬🐺🌕🩸|Um Lobisomem Americano em Londres|Drácula|Crepúsculo|Frankenstein|A transformação valeu o primeiro Óscar de caracterização atribuído regularmente.
+0|🎬🐺🌕🩸|Um Lobisomem Americano em Londres|Drácula|Crepúsculo|Frankenstein|A transformação deu a Rick Baker o primeiro Óscar da categoria regular de caracterização.
 0|🎪🎩🦁🎤|O Grande Showman|Dumbo|La La Land|Moulin Rouge|Inspira-se em P. T. Barnum.
 1|☂️👜🪁|Mary Poppins|Matilda|Serenata à Chuva|Chapéu Mágico|A autora do livro nasceu na Austrália.
 0|🎤⛪👩‍🦱🎶|Do Cabaré para o Convento|Música no Coração|A Freira Voadora|Mamma Mia!|O filme é de 1992, com Whoopi Goldberg.
@@ -479,7 +479,7 @@ const EMOJI = `
 0|🧊🛡️🇺🇸⭐|Capitão América|Homem de Ferro|Super-Homem|Os Incríveis|Passou décadas congelado.
 0|🌊🔱🐠👑|Aquaman|Vinte Mil Léguas Submarinas|A Pequena Sereia|Atlântida|O herói respira debaixo de água.
 0|🏰🌊🔎🗿|Atlântida: O Continente Perdido|Aquaman|Indiana Jones|Vaiana|O mito aparece em Platão.
-0|👦🪄🦉📜🐺|Monstros Fantásticos|Harry Potter|As Crónicas de Nárnia|Merlim|A mala do herói é maior por dentro.
+0|🧳🪄🦏🗽|Monstros Fantásticos|Harry Potter|As Crónicas de Nárnia|Merlim|A mala do herói é maior por dentro.
 0|🦁🧥❄️🚪|As Crónicas de Nárnia|O Rei Leão|O Feiticeiro de Oz|A Bússola Dourada|A entrada faz-se por um guarda-roupa.
 0|🧙‍♂️🐲💰🦶|O Hobbit|O Senhor dos Anéis|Como Treinares o Teu Dragão|Eragon|O dragão dorme sobre um tesouro.
 `;
@@ -622,33 +622,33 @@ const PISTAS = `
 1|Guardo o meu sono para metade do cérebro de cada vez.|Assobio nomes que identificam os amigos.|Salto fora de água e dou voltas no ar.|Golfinho|Foca|Tubarão|Orca|Cada golfinho-roaz tem um assobio próprio, como um nome.
 1|As minhas pegadas parecem mãos.|Tenho a fama de lavar a comida.|Uso uma máscara preta à volta dos olhos.|Guaxinim|Texugo|Doninha|Lémure|As minhas patas da frente são muito sensíveis ao tato.
 0|Posso enrolar a língua até aos olhos para os limpar.|Caminho sem fazer barulho nos tetos.|Canto à noite com um estalido agudo.|Lagartixa|Rã|Grilo|Morcego|Algumas espécies não têm pálpebras e limpam os olhos com a língua.
-0|Sou um parente do porco que come térmitas.|Tenho orelhas de coelho e nariz comprido.|Sou o primeiro animal no dicionário inglês.|Porco-formigueiro|Javali|Tatu|Pangolim|Em inglês chamo-me aardvark, palavra que vem do africâner.
+0|Tenho nome de porco, mas não sou parente dele, e como térmitas.|Tenho orelhas de coelho e nariz comprido.|Escavo tocas em África com garras fortes.|Porco-formigueiro|Javali|Tatu|Pangolim|Em inglês chamo-me aardvark, que vem do africâner e quer dizer porco da terra.
 0|Sou um mamífero coberto de escamas.|Enrolo-me numa bola quando me assustam.|Como formigas e sou dos animais mais traficados.|Pangolim|Tatu|Ouriço|Iguana|As minhas escamas são de queratina, como as unhas.
 0|Sou uma ave que imita motosserras e máquinas fotográficas.|Vivo na Austrália.|A minha cauda lembra um instrumento de cordas.|Ave-lira|Papagaio|Pavão|Quivi|Os machos imitam sons para impressionar as fêmeas.
 0|Durmo dentro de um casulo de muco.|Tenho um bico como o de uma ave.|Uma boa parte da areia branca passa por mim.|Peixe-papagaio|Peixe-palhaço|Baiacu|Raia|Trituro coral e devolvo-o em forma de areia.
 1|Tenho um saco no bico que leva mais do que o estômago.|Pesco aos grupos.|Sou grande e branco ou castanho.|Pelicano|Cegonha|Cisne|Albatroz|O saco escorre a água antes de engolir o peixe.
 0|Posso passar anos sem pousar em terra.|Plano durante horas quase sem bater asas.|Tenho a maior envergadura entre as aves.|Albatroz|Condor|Águia|Gaivota|Posso ultrapassar três metros de ponta a ponta das asas.
 0|Uso ferramentas, como pedras, para partir conchas no peito.|Sou marinha e flutuo de costas.|Tenho o pelo mais denso do reino animal.|Lontra-marinha|Foca|Castor|Morsa|Guardo a minha pedra preferida numa bolsa de pele.
-1|Sou um lagarto gigante de uma ilha da Indonésia.|Sigo cheiros com a língua.|Chamam-me dragão.|Dragão-de-komodo|Crocodilo|Iguana|Varano-do-nilo|Posso pesar mais de 70 quilos.
+1|Sou um lagarto gigante de algumas ilhas da Indonésia.|Sigo cheiros com a língua.|Chamam-me dragão.|Dragão-de-komodo|Crocodilo|Iguana|Varano-do-nilo|Posso pesar mais de 70 quilos.
 0|Posso regenerar patas, e até partes do coração.|Vivo num lago no México.|Pareço sorrir e tenho brânquias como plumas.|Axolote|Salamandra|Tritão|Enguia|Fico quase toda a vida com aspeto de larva.
 1|Sou um molusco que muda de cor e textura num instante.|Tenho uma concha interna usada em gaiolas de pássaros.|A minha tinta deu nome a um tom castanho.|Choco|Polvo|Lula|Náutilo|O tom sépia vem da minha tinta.
 1|Nasci a partir de um erro na procura de uma cola muito forte.|Colo e descolo sem estragar.|Sou um papelinho amarelo.|Post-it|Fita-cola|Autocolante|Marcador|A cola fraca da 3M ganhou utilidade anos depois de criada.
 0|Fui inventado por um engenheiro suíço ao passear o cão.|Tenho dois lados: ganchos e laços.|Fecho sapatos e casacos com um rasgão sonoro.|Velcro|Fecho de correr|Botão de mola|Elástico|A ideia veio dos carrapichos agarrados ao pelo.
 1|Nasci do susto de uma barra de chocolate derretida no bolso.|Aqueço a comida sem chama.|Faço o prato rodar.|Micro-ondas|Forno elétrico|Torradeira|Placa de indução|A descoberta veio de trabalhos com radares.
-1|Sou um material cheio de bolhas de ar.|Fui pensado para ser papel de parede.|Muita gente gosta de me rebentar.|Plástico-bolha|Esferovite|Borracha|Cortiça|Só depois percebi que servia para proteger embalagens.
+1|Sou um material cheio de bolhas de ar.|Fui pensado para ser papel de parede.|Muita gente gosta de me rebentar.|Plástico de bolhas|Esferovite|Borracha|Cortiça|Só depois percebi que servia para proteger embalagens.
 0|Sou um brinquedo que começou como massa para limpar paredes.|Venho em boiões.|Cheiro de forma inconfundível.|Plasticina Play-Doh|Slime|Argila|Areia cinética|O carvão deixou de se usar e as paredes já não se sujavam tanto.
 0|Nasci de um corante descoberto por acaso.|O meu descobridor tinha 18 anos.|Sou um tom de roxo.|Malva|Índigo|Carmim|Turquesa|William Perkin descobriu o corante ao tentar fazer quinino.
 1|Sou um tubo de cartão com vidrinhos coloridos.|Espreita-se para dentro.|Faço desenhos que nunca se repetem.|Caleidoscópio|Telescópio|Microscópio|Periscópio|O meu nome vem do grego: ver imagens belas.
 1|Sou um tubo com espelhos.|Permito ver por cima de um muro.|Os submarinos usam-me.|Periscópio|Caleidoscópio|Binóculo|Sonar|Dois espelhos paralelos inclinados chegam para me fazer.
 0|Meço a pressão do ar.|Ajudo a prever o tempo.|Tenho um mostrador que diz chuva ou bom tempo.|Barómetro|Termómetro|Higrómetro|Anemómetro|Torricelli criou o primeiro com mercúrio.
 0|Registo tremores que não sentes.|Desenho linhas aos ziguezagues.|Uso a escala de magnitude.|Sismógrafo|Barómetro|Contador Geiger|Radar|Na China antiga havia um com dragões que largavam bolas.
-0|Fui um enorme templo num vale e estou rodeado de água.|Nasci hindu e tornei-me budista.|Estou na bandeira do Camboja.|Angkor Wat|Borobudur|Petra|Cidade Proibida|É dos maiores monumentos religiosos do mundo.
+0|Sou um enorme templo rodeado por um largo fosso de água.|Nasci hindu e tornei-me budista.|Estou na bandeira do Camboja.|Angkor Wat|Borobudur|Petra|Cidade Proibida|É dos maiores monumentos religiosos do mundo.
 0|Sou uma fortaleza-palácio vermelha por fora.|Fui erguida por reis mouros.|Estou em Granada.|Alhambra|Alcázar de Sevilha|Castelo de São Jorge|Mesquita de Córdova|O nome árabe quer dizer a vermelha.
 0|Tenho uma cúpula enorme com um buraco no topo.|A chuva entra e escoa pelo chão.|Sou um templo romano, hoje igreja.|Panteão de Roma|Basílica de São Pedro|Santa Sofia|Partenon|A minha cúpula de betão sem armadura continua a ser um recorde.
 0|Sou uma igreja que virou mesquita, museu e outra vez mesquita.|Tenho uma cúpula imensa do século VI.|Estou em Istambul.|Santa Sofia|Mesquita Azul|Basílica de São Marcos|Kremlin|Fui construída no tempo do imperador Justiniano.
 1|Subo mais de 800 metros.|Tenho um hotel e apartamentos.|Estou no Dubai.|Burj Khalifa|Torre de Xangai|Empire State Building|Torres Petronas|O meu topo move-se ligeiramente com o vento.
 0|Fui pintada várias vezes para não enferrujar.|Sou laranja e estou em São Francisco.|Sou uma ponte famosa.|Golden Gate|Ponte de Brooklyn|Tower Bridge|Ponte 25 de Abril|A cor oficial chama-se laranja internacional.
-0|Levei décadas a ser esculpido numa montanha.|Tenho quatro presidentes.|Estou no Dacota do Sul.|Monte Rushmore|Esfinge|Cristo Redentor|Moais|Cada cara tem cerca de 18 metros.
+0|Levei 14 anos a ser esculpido numa montanha.|Tenho quatro presidentes.|Estou no Dacota do Sul.|Monte Rushmore|Esfinge|Cristo Redentor|Moais|Cada cara tem cerca de 18 metros.
 0|Sou um lago de sal no altiplano.|Depois da chuva viro um espelho gigante.|Fico na Bolívia.|Salar de Uyuni|Mar Morto|Lago Titicaca|Atacama|Debaixo de mim há muito lítio.
 0|Sou uma barreira viva que se vê do espaço.|Fico ao largo da Austrália.|Sou feita de coral.|Grande Barreira de Coral|Atol das Maldivas|Barreira de Belize|Mar de Sargaços|Estendo-me por mais de 2000 quilómetros.
 0|Sou um conjunto famoso de quedas de água.|Fico entre os Estados Unidos e o Canadá.|Há quem me atravessasse num barril.|Cataratas do Niágara|Cataratas Vitória|Cataratas do Iguaçu|Salto Ángel|Annie Taylor desceu-me num barril em 1901.
@@ -662,8 +662,8 @@ const PISTAS = `
 0|Caminhei até ao mar para apanhar sal.|Defendi a não violência.|Ajudei a Índia a tornar-se independente.|Gandhi|Mandela|Buda|Nehru|A Marcha do Sal durou 24 dias.
 0|Escrevi uma sinfonia já sem ouvir.|Nasci em Bona.|Para Elisa é meu.|Beethoven|Mozart|Bach|Schubert|A minha Nona inspirou o hino europeu.
 0|O meu quadro mais famoso é uma noite cheia de redemoinhos.|Pintei girassóis.|Vendi muito pouco em vida.|Van Gogh|Monet|Gauguin|Cézanne|O meu irmão Theo sustentou-me.
-0|Pintei lírios num jardim com uma ponte japonesa.|Dei nome a um movimento sem querer.|O quadro chamava-se Impressão, nascer do sol.|Claude Monet|Renoir|Degas|Manet|Pintei centenas de nenúfares.
-0|Assinava com o meu primeiro nome comprido e usava bigode pontiagudo.|Nasci em Figueres.|Pintei relógios moles.|Salvador Dalí|Picasso|Miró|Magritte|Passeei uma vez um papa-formigas em Paris.
+0|Pintei nenúfares num jardim com uma ponte japonesa.|Dei nome a um movimento sem querer.|O quadro chamava-se Impressão, nascer do sol.|Claude Monet|Renoir|Degas|Manet|Fiz cerca de 250 quadros de nenúfares.
+0|Usava um bigode comprido e pontiagudo.|Nasci em Figueres.|Pintei relógios moles.|Salvador Dalí|Picasso|Miró|Magritte|Passeei uma vez um papa-formigas em Paris.
 0|Sofri um acidente que me deixou em dores.|Pintei muitos autorretratos.|Sou mexicana.|Frida Kahlo|Diego Rivera|Georgia O'Keeffe|Paula Rego|Pintava também deitada, com um cavalete próprio.
 0|Fui uma pintora portuguesa que viveu em Londres.|As minhas histórias pintadas são intensas e estranhas.|Tenho um museu em Cascais.|Paula Rego|Vieira da Silva|Josefa de Óbidos|Aurélia de Sousa|A Casa das Histórias é o meu museu.
 0|Foi-me atribuído o primeiro programa de computador.|Era filha de um poeta famoso.|Trabalhei com Charles Babbage.|Ada Lovelace|Marie Curie|Grace Hopper|Hedy Lamarr|O meu pai era Lord Byron.
@@ -682,7 +682,7 @@ const PISTAS = `
 0|Dou flores raras e cheiro a carne podre.|Posso ter mais de um metro de largura.|Vivo nas florestas do Sudeste Asiático.|Rafflesia|Orquídea|Nenúfar-gigante|Girassol|Não tenho folhas nem caule visíveis: vivo como parasita.
 0|A minha casca é tirada sem me matar.|Demoro anos a voltar a tê-la.|Faço rolhas.|Sobreiro|Azinheira|Carvalho|Pinheiro|A tiragem faz-se de nove em nove anos, pelo menos.
 1|Sou um fruto que cheira tão mal que sou proibido em alguns transportes.|Tenho espinhos.|Sou popular no Sudeste Asiático.|Durião|Jaca|Lichia|Pitaya|Há quem adore o meu sabor cremoso.
-1|Tenho uma casca com bicos cor-de-rosa e polpa branca às pintinhas.|Nasço num cato.|Chamam-me fruta do dragão.|Pitaia|Lichia|Figo-da-índia|Maracujá|A minha flor abre à noite.
+1|Tenho uma casca cor-de-rosa com escamas e polpa branca às pintinhas.|Nasço num cato.|Chamam-me fruta do dragão.|Pitaia|Lichia|Figo-da-índia|Maracujá|A minha flor abre à noite.
 0|Fui a sobremesa batizada em homenagem a uma bailarina russa.|Sou de claras e crocante por fora.|A Austrália e a Nova Zelândia disputam-me.|Pavlova|Merengue|Tiramisu|Suspiro|O nome homenageia Anna Pavlova.
 0|O meu nome quer dizer puxa-me para cima.|Levo café e mascarpone.|Venho de Itália.|Tiramisu|Panna cotta|Cannoli|Zabaione|Apareci nos menus só na segunda metade do século XX.
 1|Fui criado para um conde que não queria largar o jogo.|Sou pão com coisas no meio.|Levo o nome dele.|Sanduíche|Hambúrguer|Cachorro-quente|Wrap|A lenda é sobre o conde de Sandwich.
@@ -692,11 +692,11 @@ const PISTAS = `
 1|Sou um jogo em que se compram ruas.|Uma mulher criou uma primeira versão para criticar os senhorios.|Há dinheiro de papel.|Monopólio|Cluedo|Risco|Jogo da Glória|Lizzie Magie patenteou o meu antepassado em 1904.
 1|Sou um jogo em que se descobre o assassino.|Há salas, armas e suspeitos.|Nasci em Inglaterra.|Cluedo|Monopólio|Scrabble|Mastermind|Fui inventado nos anos 40.
 0|Vivo dos pontos de letras.|Nasci durante a Grande Depressão.|O meu tabuleiro tem casas que duplicam palavras.|Scrabble|Palavras cruzadas|Boggle|Monopólio|O criador contou letras em jornais para definir os pontos.
-1|Os meus machos passam quase todo o ano de boca fechada sobre os ovos.|Vivo nas árvores das florestas húmidas e mal se me ouve voar.|Tenho uma cauda de penas verdes muito compridas e sou símbolo da Guatemala.|Quetzal|Tucano|Arara|Colibri|A moeda da Guatemala tem o meu nome.
+1|Tenho o peito vermelho e o dorso verde brilhante.|Vivo nas florestas de montanha da América Central.|Tenho uma cauda de penas verdes muito compridas e sou símbolo da Guatemala.|Quetzal|Tucano|Arara|Colibri|A moeda da Guatemala tem o meu nome.
 1|O meu bico é enorme mas muito leve.|Durmo com ele pousado nas costas.|Vivo nas florestas da América e o bico é muito colorido.|Tucano|Arara|Calau|Quetzal|O bico também me ajuda a libertar calor.
 0|Nasci como brincadeira de um professor de ginástica num inverno rigoroso.|Comecei com cestos pregados na parede.|Marca-se atirando uma bola ao aro.|Basquetebol|Voleibol|Andebol|Netball|James Naismith criou as primeiras regras em 1891.
 1|Fui um imperador que mandou fazer um exército de barro.|Unifiquei a China.|Procurei o elixir da vida eterna.|Qin Shi Huang|Gengis Khan|Kublai Khan|Confúcio|Os guerreiros foram achados por agricultores a abrir um poço, em 1974.
-0|Criei um dos maiores impérios terrestres da história.|Vim das estepes.|O meu nome de guerra significa algo como soberano universal.|Gengis Khan|Átila|Kublai Khan|Tamerlão|O local do meu túmulo continua desconhecido.
+0|Criei um dos maiores impérios terrestres da história.|Vim das estepes.|O meu título significa algo como soberano universal.|Gengis Khan|Átila|Kublai Khan|Tamerlão|O local do meu túmulo continua desconhecido.
 1|Sou um mamífero que dorme quase todo o inverno.|Tenho uma barriga redonda e moro em tocas.|Há um dia em fevereiro em que dizem que prevejo o tempo.|Marmota|Ouriço|Texugo|Castor|O Dia da Marmota celebra-se a 2 de fevereiro.
 0|Sou uma dança de salão nascida à beira do rio da Prata.|Danço-me agarrado, com pausas e cortes secos.|Buenos Aires e Montevideu reclamam-me.|Tango|Samba|Fado|Flamenco|A UNESCO reconheceu-me como património imaterial em 2009.
 `;
@@ -798,7 +798,7 @@ const ORDEM = `
 0|Ordena os lançamentos, do mais antigo para o mais recente|Rato de computador|Primeiro telemóvel portátil|Primeiro CD comercial|World Wide Web|O primeiro rato era de madeira.
 1|Ordena os lançamentos, do mais antigo para o mais recente|Wikipédia|Facebook|YouTube|Instagram|São 2001, 2004, 2005 e 2010.
 0|Ordena do mais antigo para o mais recente|Primeiros tubarões|Primeiras árvores|Primeiros dinossauros|Primeiras flores|Os tubarões são até anteriores às árvores.
-1|Ordena pela velocidade máxima a correr, do mais lento para o mais rápido|Elefante|Pessoa a sprintar|Leão|Chita|Um sprinter de elite passa os 40 km/h.
+1|Ordena pela velocidade máxima a correr, do mais lento para o mais rápido|Galinha|Pessoa a sprintar|Leão|Chita|Um sprinter de elite passa os 40 km/h.
 0|Ordena pela duração da gestação, da mais curta para a mais longa|Coelho|Cão|Vaca|Girafa|A girafa passa cerca de quinze meses à espera.
 0|Ordena pela vida máxima conhecida, da mais curta para a mais longa|Gato|Pessoa|Baleia-da-gronelândia|Tubarão-da-gronelândia|Estima-se que este tubarão possa viver séculos.
 0|Ordena pelo peso, do mais leve para o mais pesado|Cérebro de gato|Cérebro humano|Cérebro de elefante|Cérebro de cachalote|O cérebro do cachalote pesa cerca de 8 kg.
