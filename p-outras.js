@@ -112,6 +112,86 @@ COM|0|As cenouras fazem ver no escuro.|F|O mito foi ampliado pela propaganda bri
 COM|1|O ananás nasce pendurado em árvores.|F|Cresce numa planta baixa, junto ao chão.
 COM|0|O wasabi servido em muitos restaurantes é, na verdade, rábano-picante tingido.|V|O wasabi verdadeiro é caro e difícil de cultivar.
 COM|1|As pipocas fazem-se com qualquer tipo de milho.|F|É preciso um milho próprio, de casca dura, que guarda o vapor até rebentar.
+GEO|1|Portugal continental só faz fronteira terrestre com um país.|V|É a Espanha, numa das fronteiras mais antigas da Europa.
+GEO|1|A Suíça tem uma costa no mar Mediterrâneo.|F|Não tem mar, mas tem muitos lagos grandes.
+GEO|1|O Rio de Janeiro é a capital do Brasil.|F|É Brasília, inaugurada em 1960.
+GEO|1|A bandeira do Nepal não é retangular.|V|É formada por dois triângulos sobrepostos.
+GEO|1|A bandeira da Suíça é uma cruz vermelha sobre fundo branco.|F|É ao contrário: cruz branca sobre fundo vermelho.
+GEO|0|O Canadá é o país com a linha de costa mais comprida do mundo.|V|Muito se deve às suas milhares de ilhas.
+GEO|0|A China, por ser enorme, tem cinco horas oficiais diferentes.|F|Usa oficialmente uma só, a de Pequim.
+GEO|0|Contando os territórios ultramarinos, a França é o país com mais fusos horários.|V|Chegam a ser uma dúzia, ou mais.
+GEO|1|O rio Nilo corre de norte para sul.|F|Corre para norte e desagua no Mediterrâneo.
+GEO|0|A Holanda é o outro nome oficial de todo o país dos Países Baixos.|F|Holanda é apenas uma parte, com duas províncias.
+CIE|1|Uma pena e um martelo caem ao mesmo tempo na Lua.|V|Um astronauta da Apollo 15 fez a experiência em frente às câmaras.
+CIE|0|O som viaja mais depressa na água do que no ar.|V|É mais de quatro vezes mais rápido.
+CIE|1|O coração de um adulto bate só cerca de mil vezes por dia.|F|São cerca de cem mil batimentos.
+CIE|1|A pele é o maior órgão do corpo humano.|V|Num adulto pode cobrir perto de dois metros quadrados.
+CIE|0|A língua tem zonas separadas, e cada uma só sente um sabor.|F|Os vários sabores são sentidos em toda a língua.
+CIE|1|Uma criança tem mais dentes de leite do que um adulto tem definitivos.|F|São normalmente 20 de leite e até 32 definitivos.
+CIE|1|A água do mar ferve exatamente à mesma temperatura que a água pura.|F|O sal faz subir um pouco o ponto de ebulição.
+CIE|0|Vénus roda sobre si próprio no sentido contrário ao da Terra.|V|Lá o Sol nasce a oeste.
+CIE|0|Um dia em Vénus dura mais do que um ano em Vénus.|V|Roda sobre si mais devagar do que dá a volta ao Sol.
+CIE|0|O ouro enferruja quando fica muito tempo na água do mar.|F|Quase não reage, por isso há tesouros que saem a brilhar.
+CIE|1|Espirrar de olhos abertos faz os olhos saltarem das órbitas.|F|É um mito: fechar os olhos é só um reflexo.
+CIE|0|O ser humano adulto tem mais de 600 músculos.|V|Sorrir e franzir a testa põe vários a trabalhar.
+HIS|1|Os romanos usavam urina para ajudar a lavar roupa.|V|Ao envelhecer liberta amoníaco, que tira gordura.
+HIS|0|A Universidade de Oxford já dava aulas antes de existirem as pirâmides astecas de Tenochtitlán.|V|Ensina-se em Oxford desde o século XI; a cidade asteca é de 1325.
+HIS|0|Cleópatra viveu mais perto, no tempo, da chegada à Lua do que da construção da Grande Pirâmide.|V|Separam-na cerca de 2500 anos das pirâmides e 2000 da Lua.
+HIS|1|Os vikings usavam capacetes com cornos nas batalhas.|F|Não há provas disso; a imagem popularizou-se no século XIX.
+HIS|1|Os primeiros Jogos Olímpicos modernos realizaram-se em Paris.|F|Foram em Atenas, em 1896.
+HIS|0|O Titanic afundou na sua primeira viagem.|V|Foi em abril de 1912.
+HIS|0|A Guerra dos Cem Anos durou exatamente cem anos.|F|Durou 116, com várias pausas.
+HIS|0|Portugal foi o último país do mundo a abolir a pena de morte.|F|Foi dos primeiros: aboliu-a para crimes civis em 1867.
+HIS|1|Os relógios de pulso existem desde o tempo dos romanos.|F|Os romanos usavam relógios de sol e de água.
+HIS|1|No antigo Egito os gatos eram muito estimados.|V|Muitos foram mumificados.
+HIS|0|O fecho de correr foi inventado antes do ano 1000.|F|Desenvolveu-se entre o fim do século XIX e o início do XX.
+NAT|1|Os flamingos nascem já cor-de-rosa.|F|As crias são cinzentas ou brancas.
+NAT|1|Os pandas-vermelhos são a mesma espécie que os pandas-gigantes, só que em bebés.|F|São animais diferentes e nem sequer parentes próximos.
+NAT|1|As lontras-marinhas podem dar as mãos para não se afastarem a dormir.|V|Também se enrolam em algas como âncora.
+NAT|0|Os vombates fazem cocó em forma de cubos.|V|A forma nasce no intestino e ajuda a marcar território.
+NAT|1|Os corvos conseguem reconhecer caras de pessoas.|V|Em experiências lembraram-se de quem os incomodou durante anos.
+NAT|0|Há uma alforreca capaz de voltar à fase jovem.|V|Chama-se Turritopsis dohrnii.
+NAT|1|Os polvos têm o sangue azul.|V|Usam cobre em vez de ferro para transportar o oxigénio.
+NAT|1|Todas as abelhas morrem depois de picar.|F|Sobretudo as abelhas-do-mel deixam o ferrão; outras podem picar várias vezes.
+NAT|1|Os zangões das abelhas não têm ferrão.|V|O ferrão é um órgão que só as fêmeas possuem.
+NAT|1|Os leões são os maiores felinos do mundo.|F|O tigre costuma ser maior.
+NAT|0|Os coalas têm impressões digitais parecidas com as nossas.|V|Mesmo ao microscópio é difícil distingui-las.
+NAT|1|As toupeiras são completamente cegas.|F|Têm olhos muito pequenos e distinguem a luz.
+NAT|1|Os tubarões têm um esqueleto de ossos duros, como o do atum.|F|É de cartilagem, o material flexível das nossas orelhas.
+NAT|1|As plantas carnívoras só se alimentam de insetos e não fazem fotossíntese.|F|Fazem fotossíntese; os insetos dão-lhes sobretudo nutrientes.
+NAT|0|A banana nasce numa planta que é, na verdade, uma erva gigante.|V|O que parece tronco são folhas enroladas.
+ART|1|As pinturas rupestres do vale do Côa estão em Portugal.|V|Na verdade são sobretudo gravuras, feitas na rocha ao ar livre.
+ART|1|O azulejo português é sempre azul e branco.|F|Há azulejos de muitas cores.
+ART|1|Uma guitarra portuguesa tem doze cordas.|V|Estão agrupadas em seis pares.
+ART|0|O fado foi reconhecido pela UNESCO como Património Imaterial da Humanidade.|V|O reconhecimento chegou em 2011.
+ART|0|"O Grito" foi pintado por Salvador Dalí.|F|É do norueguês Edvard Munch.
+ART|1|Misturando tinta azul com tinta amarela obtém-se verde.|V|Com luzes a mistura funciona de outra maneira.
+ART|0|José Saramago recebeu o Prémio Nobel da Literatura.|V|Foi em 1998.
+ART|1|A Torre Eiffel tem a mesma altura no verão e no inverno.|F|O ferro dilata com o calor e a torre cresce vários centímetros.
+ART|0|O quadro "A Noite Estrelada" mostra o céu visto por Van Gogh de uma janela em Paris.|F|Foi inspirado na vista do quarto em Saint-Rémy, no sul de França.
+ECR|1|O Shrek é um ogre verde que vive num pântano.|V|O nome vem de uma palavra que significa medo ou susto.
+ECR|1|Em "Toy Story", o Buzz Lightyear sabe desde o início que é um brinquedo.|F|Acredita ser um verdadeiro patrulheiro espacial.
+ECR|1|O Simba é o tio do Scar em "O Rei Leão".|F|É ao contrário: o Scar é o tio do Simba.
+ECR|0|Os Minions apareceram pela primeira vez em "Gru, o Maldisposto".|V|O filme estreou em 2010.
+ECR|0|Walt Disney deu a primeira voz ao Mickey.|V|Fez a voz do rato durante quase vinte anos.
+ECR|1|Os Simpsons têm a pele amarela.|V|A cor ajuda a série a saltar à vista quando se muda de canal.
+ECR|1|O Super Mario é um eletricista.|F|É conhecido como canalizador.
+ECR|0|O Pikachu é um Pokémon do tipo fogo.|F|É do tipo elétrico.
+DES|1|No judo, o cinturão branco é o dos atletas mais experientes.|F|É o dos principiantes.
+DES|1|Um jogo de futebol normal tem duas partes de 45 minutos.|V|O árbitro pode juntar tempo de compensação.
+DES|0|A corda de saltar já foi modalidade dos Jogos Olímpicos.|F|O que já foi olímpico foi o jogo da corda, a puxar.
+DES|0|Já houve medalhas olímpicas para pintura e literatura.|V|Entre 1912 e 1948 houve concursos de arte.
+DES|1|No bowling joga-se com nove pinos na versão mais comum.|F|São dez.
+DES|1|Carlos Lopes ganhou a maratona olímpica para Portugal.|V|Foi em Los Angeles, em 1984.
+DES|0|O voleibol é um desporto em que a bola não pode tocar na rede no serviço.|F|Desde há anos o serviço pode roçar a rede.
+COM|1|O pão de ló leva muitos ovos.|V|É o ar batido nos ovos que o faz crescer.
+COM|1|O pastel de nata nasceu ligado aos conventos e a Belém.|V|Os Pastéis de Belém vendem-se desde 1837.
+COM|0|O ketchup já foi vendido como remédio.|V|No século XIX houve comprimidos de tomate para a digestão.
+COM|1|O queijo da Serra da Estrela é feito com leite de vaca.|F|É feito com leite de ovelha.
+COM|1|O morango tem as sementes do lado de fora.|V|Cada pontinho é, na verdade, um pequeno fruto com a sua semente.
+COM|0|Os amendoins crescem no topo de árvores altas.|F|Crescem debaixo da terra, numa planta rasteira.
+COM|1|O tofu é feito a partir de leite de vaca.|F|É feito a partir de soja.
+COM|0|A baunilha vem de uma orquídea.|V|As vagens são o fruto dessa planta.
 `;
 // Enigmas de emojis: k|enigma|certa|errada|errada|errada|sabias que
 const EMOJI = `
@@ -199,6 +279,66 @@ const EMOJI = `
 1|💧🪨🕳️|Água mole em pedra dura tanto bate até que fura|Meter água|Atirar pedras ao charco|Chorar sobre leite derramado|É um elogio à persistência.
 0|🥛🫗😭|Chorar sobre leite derramado|Meter água|Lágrimas de crocodilo|Azedar o leite|Diz-se de lamentar o que já não tem remédio.
 1|🐝🍯🐻|Winnie the Pooh|Abelha Maia|Os Ursinhos Carinhosos|Paddington|O urso foi inspirado num peluche do filho do autor.
+1|🐭🐭🕊️🧳|Bernardo e Bianca|Stuart Little|Ratatui|Um Conto Americano|Os heróis viajam às costas de um albatroz.
+1|🐕🍝🐩|A Dama e o Vagabundo|Os Aristogatos|Bolt|Balto|A cena do esparguete quase foi cortada.
+1|🐈🎹🗼|Os Aristogatos|O Gato Félix|Tom e Jerry|Garfield|A história passa-se em Paris.
+1|🦌🌲🦨|Bambi|O Rei Leão|Robin dos Bosques|Spirit|A palavra italiana "bambino" quer dizer menino.
+1|🦊👮🐰|Zootrópolis|Madagáscar|Sing|Os Robinsons|A preguiça que atende ao balcão é das cenas mais lembradas.
+1|👧💇‍♀️🗼🍳|Entrelaçados|Cinderela|Brave|Frozen|A personagem principal tem mais de vinte metros de cabelo.
+1|🐿️🌰❄️🦣|A Idade do Gelo|Madagáscar|Os Croods|Pular a Cerca|O esquilo Scrat passa os filmes atrás de uma bolota.
+1|🦁🦓🦒🚢|Madagáscar|O Rei Leão|Zootrópolis|Tarzan|Os pinguins do filme ganharam série própria.
+1|👨‍🦲🍌👓|Gru, o Maldisposto|Megamind|Os Incríveis|Monstros e Companhia|A língua dos Minions mistura palavras de várias línguas.
+1|🐢🥷🍕|Tartarugas Ninja|Power Rangers|O Panda do Kung Fu|Dragon Ball|Têm nomes de artistas do Renascimento.
+1|🍄👨‍🔧🏰🐢|Super Mario Bros.|Sonic|Zelda|Donkey Kong|O bigode ajudava a desenhar a cara com poucos píxeis.
+1|🟡👻🍒|Pac-Man|Tetris|Snake|Space Invaders|A forma é associada a uma piza sem uma fatia.
+1|🧽🍍🌊|SpongeBob|Phineas e Ferb|Patrulha Pata|Peixonauta|O criador tinha estudado biologia marinha.
+1|🐶🚒🚓👦|Patrulha Pata|Os 101 Dálmatas|Bolt|Scooby-Doo|Cada cachorro tem a sua profissão.
+1|🐷👧🌧️🥾|Porquinha Peppa|Os Três Porquinhos|Babe|Pocoyo|A personagem adora saltar em poças de lama.
+1|🔵👨‍🌾🍄🏘️|Os Estrumpfes|Os Sete Anões|Os Moomins|Os Ursinhos Carinhosos|Nasceram numa banda desenhada belga.
+1|🐕‍🦺👻🚐🥪|Scooby-Doo|Caça-Fantasmas|Patrulha Pata|Casper|O monstro costuma ser alguém mascarado.
+1|🐱🍝😴📅|Garfield|O Gato das Botas|Gato Félix|Tom e Jerry|Detesta segundas-feiras.
+1|👦💛🛹🍩|Os Simpsons|Family Guy|Os Flintstones|Phineas e Ferb|É uma das séries de animação mais longas de sempre.
+1|🐭🧀🐈🔨|Tom e Jerry|Stuart Little|Ratatui|Os Aristogatos|A dupla ganhou vários Óscares de curta-metragem.
+0|🦍🏙️✈️|King Kong|Tarzan|Godzilla|O Planeta dos Macacos|A cena no Empire State Building é das mais famosas do cinema.
+0|🚢🏴‍☠️💀🦜|Piratas das Caraíbas|A Ilha do Tesouro|Peter Pan|Sinbad|A saga nasceu de uma atração de parque de diversões.
+1|⚔️🌌👨‍👦|Star Wars|Star Trek|Dune|Flash Gordon|O som dos sabres de luz nasceu de um projetor e de uma televisão.
+0|🤠🐍🏺|Indiana Jones|A Múmia|Tomb Raider|Jumanji|O herói tem pavor de cobras.
+1|🎲🦏🐒🌿|Jumanji|O Livro da Selva|Zathura|Madagáscar|Começou por ser um livro ilustrado.
+1|👦🏠🎄🪤|Sozinho em Casa|O Grinch|Polar Express|Milagre na Rua 34|A armadilha da lata de tinta ficou famosa.
+1|💚🎄🐕😠|O Grinch|Shrek|Sozinho em Casa|O Estranho Mundo de Jack|A história original é do Dr. Seuss.
+1|👧📚🪄🏫|Matilda|Harry Potter|Mary Poppins|Pipi das Meias Altas|A menina lê livros de adultos muito pequena.
+1|👧🦰🐴🐒💪|Pipi das Meias Altas|Heidi|Matilda|Anita|A autora sueca começou a história para entreter a filha.
+1|👧⛰️🐐👴|Heidi|Marco|Música no Coração|Anita|A história passa-se nos Alpes suíços.
+1|👦👑🪐🌹|O Principezinho|A Bela e o Monstro|E.T.|Peter Pan|É dos livros mais traduzidos do mundo.
+0|👴🎣🦈🚣|O Velho e o Mar|Tubarão|A Vida de Pi|Robinson Crusoé|Hemingway recebeu o Nobel pouco depois.
+0|🏝️🧔🌴👣|Robinson Crusoé|O Náufrago|A Ilha do Tesouro|Lost|Inspirou-se em parte num marinheiro que viveu sozinho numa ilha.
+0|🐴⚔️🌬️🏚️|Dom Quixote|Os Três Mosqueteiros|Zorro|Ivanhoe|O cavaleiro tomou moinhos por gigantes.
+0|⚔️🤺🤺🤺|Os Três Mosqueteiros|Dom Quixote|Zorro|Robin dos Bosques|O quarto herói, D'Artagnan, é o mais famoso.
+0|🎈🌍🕰️80|A Volta ao Mundo em 80 Dias|Up: Altamente|Vinte Mil Léguas Submarinas|A Máquina do Tempo|No livro de Júlio Verne a viagem quase não usa balão.
+0|🐙🚢🔱🌊|Vinte Mil Léguas Submarinas|Moby Dick|Atlântida|A Pequena Sereia|O capitão Nemo viaja no submarino Nautilus.
+0|💚🧟⚡🔩|Frankenstein|Drácula|A Múmia|Hulk|Frankenstein é o nome do cientista, não da criatura.
+1|🐜🐜🌾🎻🦗|A Cigarra e a Formiga|A Lebre e a Tartaruga|O Corvo e a Raposa|Uma Vida de Insetos|É uma fábula atribuída a Esopo.
+1|🐇💤🐢🏁|A Lebre e a Tartaruga|A Cigarra e a Formiga|O Coelho Branco|Turbo|A moral é que devagar se vai ao longe.
+1|🦢🐣😢✨|O Patinho Feio|A Galinha Ruiva|O Lago dos Cisnes|Os Músicos de Bremen|É um conto de Andersen.
+1|🫘🌱☁️🏰|João e o Pé de Feijão|Hansel e Gretel|O Polegarzinho|Jack e a Fábrica|No topo vive um gigante.
+1|👦👧🍭🏚️🧙|Hansel e Gretel|O Capuchinho Vermelho|João e o Pé de Feijão|A Casa da Bruxa|As migalhas de pão foram comidas por pássaros.
+1|🐴🐕🐈🐓🎶|Os Músicos de Bremen|A Quinta dos Animais|Sing|A Arca de Noé|Há uma estátua dos quatro em Bremen.
+1|🗽🍔🏈|Estados Unidos|Canadá|Reino Unido|Austrália|A Estátua da Liberdade foi um presente de França.
+1|💂‍♂️☕🚌|Reino Unido|Irlanda|Canadá|Dinamarca|Os autocarros vermelhos de dois andares são um ícone.
+1|🐂💃🥘|Espanha|Portugal|Argentina|México|A paella vem da região de Valência.
+0|🥩💃⚽🧉|Argentina|Brasil|Espanha|Chile|O mate bebe-se muitas vezes partilhado.
+0|🦙🏔️🥔|Peru|Bolívia|Chile|Equador|O ceviche é um prato típico.
+0|🐑🥝🏉|Nova Zelândia|Austrália|Irlanda|Escócia|A dança haka tem origem maori.
+1|🧍‍♂️🍞🧀💰|Pão, pão, queijo, queijo|Comer o pão que o diabo amassou|Ter a faca e o queijo na mão|Pão nosso de cada dia|Quer dizer falar claro, sem rodeios.
+1|🔪🧀✋|Ter a faca e o queijo na mão|Meter a colher|Pão, pão, queijo, queijo|Cortar a direito|Significa ter todo o poder para decidir.
+1|🐘🏺💥|Elefante numa loja de porcelana|Elefante na sala|Partir a loiça toda|Cavalo de Troia|Descreve alguém muito desajeitado.
+1|🐊😢|Lágrimas de crocodilo|Chorar sobre leite derramado|Sorriso amarelo|Cara de pau|São lágrimas fingidas.
+1|🐑⚫👨‍👩‍👧|Ovelha negra da família|Bode expiatório|Patinho feio|Lobo em pele de cordeiro|A lã preta era mais difícil de tingir e valia menos.
+1|🐺🐑🥼|Lobo em pele de cordeiro|Ovelha negra|Vender gato por lebre|Lobo mau|A imagem já aparece na Bíblia.
+0|🐴🏛️🪖|Cavalo de Troia|Cavalo dado|Tirar o cavalinho da chuva|O Cavaleiro Andante|Hoje o nome também designa programas informáticos maliciosos.
+1|🐴🌧️🚫|Tirar o cavalinho da chuva|Cavalo de Troia|Chover no molhado|Apanhar uma molha|Quer dizer desistir da ideia.
+1|🌧️💦🌧️🔁|Chover no molhado|Chover a potes|Meter água|Água mole em pedra dura|Significa insistir no que já se sabe.
+1|🐷🕷️🕸️|A Teia da Carlota|Babe|A Quinta dos Animais|Os Três Porquinhos|A aranha escreve palavras na teia para salvar o porco.
 `;
 // Pistas: k|pista 1|pista 2|pista 3|certa|errada|errada|errada|sabias que
 const PISTAS = `
@@ -276,6 +416,66 @@ const PISTAS = `
 1|As minhas asas batem tão depressa que zumbem.|Consigo voar para trás.|Sou uma ave minúscula que bebe néctar.|Beija-flor|Pardal|Andorinha|Canário|O meu coração pode bater mais de mil vezes por minuto.
 1|Chamo-me como um deus romano da guerra.|Tenho o maior vulcão conhecido do Sistema Solar.|Chamam-me o planeta vermelho.|Marte|Vénus|Júpiter|Mercúrio|A cor vem de óxidos de ferro, como a ferrugem.
 0|Sou uma cidade que já teve três nomes famosos.|Fico em dois continentes.|Sou a maior cidade da Turquia.|Istambul|Ancara|Atenas|Cairo|Já fui Bizâncio e Constantinopla.
+1|O meu focinho comprido não tem um único dente.|A minha língua pode passar meio metro.|Como milhares de formigas por dia.|Papa-formigas|Tatu|Porco-formigueiro|Ouriço|Caminho sobre os nós dos dedos para proteger as garras.
+1|Ponho ovos, mas amamento as minhas crias.|Tenho patas com membranas e cauda achatada.|O meu bico parece o de um pato.|Ornitorrinco|Castor|Equidna|Lontra|O macho tem um esporão venenoso nas patas de trás.
+1|O meu pescoço tem sete vértebras, como o teu.|Durmo muito pouco.|Sou o animal mais alto do mundo.|Girafa|Camelo|Avestruz|Elefante|Os meus cornos chamam-se ossicones.
+1|Os meus bigodes medem a largura das passagens.|Vejo bem com muito pouca luz.|Ronrono e mio.|Gato|Coelho|Lontra|Lince|Passo boa parte do dia a lavar-me.
+1|Sou um mamífero que consegue voar de verdade.|Durmo de cabeça para baixo.|Saio à noite e oriento-me com ecos.|Morcego|Coruja|Esquilo-voador|Andorinha|Alguns de nós polinizam flores.
+1|Tenho uma tromba com milhares de músculos.|As minhas orelhas ajudam-me a arrefecer.|Sou o maior animal terrestre.|Elefante|Hipopótamo|Rinoceronte|Girafa|Consigo sentir vibrações do chão com as patas.
+1|Passo o dia na água para não me queimar ao sol.|Abro a boca de forma enorme para avisar rivais.|O meu nome significa "cavalo do rio".|Hipopótamo|Crocodilo|Búfalo|Rinoceronte|Apesar do tamanho, corro mais depressa do que muitas pessoas.
+1|Cresço com a ajuda de muitas mudas de pele.|A minha língua é bifurcada e serve para cheirar.|Rastejo sem patas.|Cobra|Minhoca|Lagarto|Enguia|Consigo engolir presas mais largas do que a minha cabeça.
+1|Mudo de cor sobretudo para comunicar e regular a temperatura.|Os meus olhos mexem-se de forma independente.|Apanho insetos com uma língua muito comprida.|Camaleão|Iguana|Osga|Rã|Muitas das minhas espécies vivem em Madagáscar.
+1|Sou um peixe que se pode encher de água e ficar redondo.|Há quem me considere um manjar perigoso no Japão.|Algumas espécies têm espinhos.|Peixe-balão|Peixe-lua|Ouriço-do-mar|Raia|O meu veneno é muito potente e só cozinheiros especializados me preparam.
+1|Os machos da minha família é que ficam grávidos.|Nado na vertical.|A minha cabeça lembra a de um cavalo.|Cavalo-marinho|Estrela-do-mar|Camarão|Peixe-agulha|Uso a cauda para me agarrar às plantas.
+1|Levo a casa às costas.|Ando sobre um único pé.|Deixo um rasto brilhante.|Caracol|Lesma|Tartaruga|Caranguejo|Posso fechar-me na concha quando está seco.
+1|Tenho muitos olhos e oito patas.|Produzo fios mais finos que um cabelo.|Faço teias.|Aranha|Escorpião|Bicho-da-seda|Carraça|Os meus fios são, para o peso, muito resistentes.
+1|Quando nasci era apenas um ovo pequeno numa folha.|Já fui lagarta.|Agora tenho asas coloridas.|Borboleta|Libélula|Joaninha|Abelha|Bebo néctar com uma tromba que se enrola.
+1|Danço para dizer às companheiras onde há flores.|Vivo numa colmeia.|Faço mel.|Abelha|Vespa|Formiga|Mosca|Cada uma de nós produz muito pouco mel ao longo da vida.
+1|Sou um anel gelado, visto de longe.|Tenho dezenas e dezenas de luas.|Os meus anéis são os mais vistosos.|Saturno|Júpiter|Urano|Neptuno|Sou tão pouco denso que flutuaria numa banheira gigante.
+1|Rodo deitado, quase de lado.|Fui descoberto por William Herschel.|Sou o sétimo planeta a contar do Sol.|Urano|Neptuno|Saturno|Plutão|A minha cor azul-esverdeada deve-se ao metano.
+1|Deixei de ser considerado planeta em 2006.|Fica difícil ver-me sem um grande telescópio.|Tenho o nome do deus romano do submundo.|Plutão|Mercúrio|Neptuno|Ceres|Uma sonda passou por mim em 2015 e viu uma mancha em forma de coração.
+1|Sou quase todo feito de gelo e poeira.|Quando me aproximo do Sol ganho uma cauda.|Halley é um dos meus mais famosos.|Cometa|Asteroide|Meteorito|Estrela cadente|O de Halley volta cerca de cada 76 anos.
+1|Sou um metal que os ímanes atraem.|Com a humidade fico cor de laranja.|Há quem me tenha de sobra nos espinafres, diz a fama.|Ferro|Alumínio|Cobre|Ouro|Misturado com carbono dou origem ao aço.
+1|Sou um gás muito leve.|Faço a voz ficar engraçada.|Encho balões que sobem.|Hélio|Oxigénio|Azoto|Metano|Sou o segundo elemento mais abundante do Universo.
+1|Fui descoberto por acaso num laboratório, a partir de um fungo.|Salvei milhões de vidas.|Sou um antibiótico famoso.|Penicilina|Aspirina|Vacina|Insulina|Alexander Fleming reparou em mim em 1928.
+0|Criei uma máquina capaz de falar à distância.|Fui professor de pessoas surdas.|Registei a patente do telefone em 1876.|Graham Bell|Thomas Edison|Marconi|Morse|Sugeri que se atendesse com "ahoy".
+0|Registei mais de mil patentes.|Aperfeiçoei a lâmpada elétrica.|Inventei o fonógrafo.|Thomas Edison|Nikola Tesla|Graham Bell|Benjamin Franklin|A primeira coisa que gravei foi uma rima infantil.
+0|Fui o primeiro rei de Portugal.|Lutei contra a minha mãe em São Mamede.|Chamam-me "o Conquistador".|D. Afonso Henriques|D. Dinis|D. João I|D. Manuel I|Reinei durante mais de quarenta anos como rei.
+0|Mandei plantar o Pinhal de Leiria, diz a tradição.|Fui poeta.|Chamam-me "o Lavrador".|D. Dinis|D. Pedro I|D. Sancho I|D. Duarte|Fundei a universidade que hoje está em Coimbra.
+0|Nasci no Porto e nunca fui o grande navegador que o nome sugere.|Apoiei viagens ao longo da costa de África.|Chamam-me "o Navegador".|Infante D. Henrique|Vasco da Gama|D. João II|Gil Eanes|O meu nome está ligado a Sagres.
+0|Trabalhei como correspondente comercial em Lisboa.|Criei outros poetas dentro de mim.|Escrevi "Mensagem".|Fernando Pessoa|José Saramago|Eça de Queirós|Almada Negreiros|Alberto Caeiro é um dos meus heterónimos.
+0|Cantei pelo mundo durante décadas.|Chamam-me a Rainha do Fado.|O meu nome próprio é Amália.|Amália Rodrigues|Mariza|Carmen Miranda|Florbela Espanca|Estou sepultada no Panteão Nacional.
+1|Nasci na Madeira.|Jogo com o número 7.|Sou um dos melhores marcadores da história do futebol.|Cristiano Ronaldo|Eusébio|Luís Figo|Lionel Messi|O aeroporto do Funchal tem o meu nome.
+1|Sou um monumento em Lisboa, à beira do Tejo.|Tenho guaritas e um rinoceronte esculpido.|Sou uma torre manuelina.|Torre de Belém|Padrão dos Descobrimentos|Torre dos Clérigos|Castelo de São Jorge|Servi para defender a entrada do rio.
+1|Fui construído como promessa de um rei.|Guardo os túmulos de Camões e Vasco da Gama.|Sou um mosteiro em Belém.|Mosteiro dos Jerónimos|Mosteiro da Batalha|Convento de Mafra|Mosteiro de Alcobaça|Sou Património Mundial da UNESCO.
+1|Sou uma torre alta no Porto.|Fui desenhada por Nicolau Nasoni.|Sobe-se por uma escada em caracol com mais de 200 degraus.|Torre dos Clérigos|Torre de Belém|Sé do Porto|Ponte da Arrábida|Do meu topo vê-se a cidade e o Douro.
+1|Levo vinho com o nome de uma cidade.|Nas minhas margens há vinhas em socalcos.|Desaguo no Porto.|Rio Douro|Rio Tejo|Rio Mondego|Rio Minho|Os barcos rabelos transportavam as pipas.
+1|Sou uma região portuguesa com praias e falésias.|Tenho amendoeiras em flor.|Fico no extremo sul do continente.|Algarve|Alentejo|Minho|Ribatejo|O meu nome vem do árabe e quer dizer "o ocidente".
+1|Sou um arquipélago de nove ilhas.|Tenho lagoas em crateras.|Fico no meio do Atlântico e pertenço a Portugal.|Açores|Madeira|Canárias|Cabo Verde|Há lá plantações de chá.
+1|Tenho milhares e milhares de lagos.|A minha bandeira é vermelha e branca.|Sou o país da folha de ácer.|Canadá|Estados Unidos|Suécia|Finlândia|Tenho duas línguas oficiais.
+1|Sou um país em forma de bota.|Tenho dois pequenos países dentro de mim.|A minha capital é Roma.|Itália|Grécia|Croácia|Espanha|Os dois são o Vaticano e São Marinho.
+0|Sou um país sem rios permanentes e muito rico em petróleo.|Ocupo a maior parte de uma grande península.|A minha capital é Riade.|Arábia Saudita|Iraque|Irão|Egito|Grande parte do meu território é deserto.
+1|Sou um alimento que nunca se estraga se bem guardado.|Sou doce e dourado.|As abelhas produzem-me.|Mel|Açúcar|Xarope de ácer|Melaço|Encontraram-me em túmulos antigos.
+1|Sou a especiaria mais cara do mundo.|Venho de uma flor roxa.|Dou cor amarela ao arroz.|Açafrão|Canela|Cominho|Pimentão|Cada flor dá apenas três fios.
+1|Sou a casca de uma árvore.|Enrolo-me em paus.|Polvilho o arroz-doce.|Canela|Baunilha|Noz-moscada|Cacau|Hoje sou vulgar, mas na Antiguidade era um luxo.
+1|Sou um fruto verde e peludo por fora.|Dentro tenho sementes pretas.|O meu nome é o mesmo de uma ave da Nova Zelândia.|Kiwi|Figo|Lima|Abacate|Venho originalmente da China.
+1|Sou redonda e tenho muitas camadas.|Faço chorar quem me corta.|Sou base de muitos refogados.|Cebola|Alho|Couve|Alface|Cortar-me liberta um gás que irrita os olhos.
+1|Sou um instrumento pequeno que se sopra.|Cabe num bolso.|Tenho vários buraquinhos em fila e toca-se a deslizar na boca.|Harmónica|Flauta|Ocarina|Apito|Chamam-me também gaita de beiços.
+1|Tenho quatro cordas e um arco.|Encosto-me ao queixo.|Sou o mais agudo da minha família numa orquestra.|Violino|Violoncelo|Contrabaixo|Viola|Stradivari construiu alguns dos meus exemplares mais famosos.
+1|Sou um jogo em que se chuta sem usar as mãos, salvo um.|Há dois postes e uma rede.|Tenho um Mundial de quatro em quatro anos.|Futebol|Andebol|Râguebi|Hóquei|O meu primeiro Mundial foi no Uruguai.
+1|Jogam-me sobre patins e com um stick.|Portugal é um dos meus campeões mais habituais.|A minha bola é pequena e dura.|Hóquei em patins|Hóquei no gelo|Polo|Golfe|O guarda-redes joga quase de joelhos.
+1|Jogam-me num campo enorme com buracos.|Conta-se o número de pancadas.|Usa-se um taco e uma bola pequena.|Golfe|Críquete|Basebol|Bilhar|Uma bola minha já foi batida na Lua.
+1|Sou um objeto com uma agulha magnética.|Ajudei navegadores.|Aponto para o norte.|Bússola|Astrolábio|Relógio|Sextante|Fui inventada na China.
+1|Sou um instrumento náutico em forma de disco.|Media a altura dos astros.|Fui muito usado pelos navegadores portugueses.|Astrolábio|Bússola|Luneta|Ampulheta|Em Portugal encontraram-se vários exemplares em naufrágios.
+1|Meço o tempo sem pilhas nem ponteiros.|Tenho dois bolbos de vidro.|Dentro de mim cai areia.|Ampulheta|Relógio de sol|Clepsidra|Cronómetro|Também me usam para cozer ovos.
+1|Fui inventada há séculos e mudei como os livros se fazem.|Uso letras móveis e tinta.|Gutenberg está ligado ao meu nome.|Imprensa|Máquina de escrever|Fotocopiadora|Telégrafo|Um dos primeiros grandes livros que fiz foi a Bíblia.
+0|Sou uma cidade sob cinzas há quase dois mil anos.|Fico perto de Nápoles.|Um vulcão chamado Vesúvio soterrou-me.|Pompeia|Atlântida|Troia|Cartago|As cinzas preservaram pinturas e até pães.
+0|Sou uma cidade talhada na rocha cor-de-rosa.|Fico na Jordânia.|Entra-se por um desfiladeiro estreito.|Petra|Luxor|Palmira|Capadócia|Fui construída pelos nabateus.
+0|Sou um templo na Grécia dedicado a uma deusa.|Fico numa colina de Atenas.|Tenho muitas colunas de mármore.|Partenon|Coliseu|Panteão|Olimpo|Já fui igreja e mesquita.
+1|Sou a mais dura das pedras preciosas.|Corto vidro.|Brilho em anéis de noivado.|Diamante|Rubi|Cristal|Esmeralda|Nasço a grande profundidade, sob enorme pressão.
+1|Posso dormir durante séculos.|Tenho uma cratera no topo.|Quando acordo deito lava.|Vulcão|Géiser|Montanha|Glaciar|No mar, posso criar ilhas novas.
+1|Caio em silêncio.|Cada um dos meus cristais tem seis pontas.|Comigo fazem-se bonecos.|Neve|Chuva|Granizo|Geada|Sou branca porque espalho a luz toda.
+1|Trabalho sobretudo de noite.|Vivo junto ao mar, no alto.|A minha luz avisa os barcos.|Farol|Boia|Moinho|Castelo|Em Alexandria houve um que foi maravilha do mundo antigo.
 `;
 // Ordenar: k|pergunta|1.º|2.º|3.º|4.º|sabias que
 const ORDEM = `
@@ -340,6 +540,56 @@ const ORDEM = `
 0|Ordena pelo número atómico, do menor para o maior|Hidrogénio|Carbono|Ferro|Ouro|São 1, 6, 26 e 79.
 1|Ordena pelo número de habitantes, da menos para a mais populosa|Aldeia|Vila|Cidade|Metrópole|A região de Tóquio tem dezenas de milhões de pessoas.
 1|Ordena pelo comprimento do animal adulto, do mais curto para o mais longo|Joaninha|Rato|Crocodilo|Baleia-azul|A baleia-azul pode chegar aos 30 metros.
+1|Ordena pelo número de lados ou cantos, de menos para mais|Heptágono|Octógono|Eneágono|Decágono|Os sinais de STOP têm oito lados.
+1|Ordena pelo tamanho do número, do menor para o maior|Cem|Mil|Milhão|Mil milhões|Contar até um milhão sem parar levaria mais de uma semana.
+1|Ordena as partes de um todo, da menor para a maior|Um décimo|Um quarto|Um terço|Metade|Quanto maior o número de fatias, menor cada uma.
+0|Ordena os prefixos informáticos, do menor para o maior|Quilobyte|Megabyte|Gigabyte|Terabyte|Cada passo é cerca de mil vezes maior.
+1|Ordena as idades de uma pessoa, da primeira para a última|Bebé|Criança|Adolescente|Adulto|O cérebro continua a amadurecer depois dos vinte anos.
+1|Ordena as refeições ao longo do dia, da primeira para a última|Pequeno-almoço|Almoço|Lanche|Jantar|Em muitos países o jantar é bem mais cedo do que em Portugal.
+1|Ordena os dias da semana a partir de domingo|Segunda-feira|Terça-feira|Quinta-feira|Sábado|Em português os dias úteis são numerados como "feiras".
+1|Ordena os meses pela ordem no calendário|Fevereiro|Maio|Agosto|Novembro|Agosto homenageia o imperador Augusto.
+1|Ordena as festas pela data no ano, a começar em janeiro|Dia de Reis|Carnaval|São João|Natal|O Carnaval muda de data todos os anos.
+1|Ordena os santos populares e festas pela data, de junho em diante|Santo António|São João|São Pedro|Assunção de Maria|São 13, 24 e 29 de junho e 15 de agosto.
+0|Ordena os feriados portugueses a começar em janeiro|Dia da Liberdade|Dia de Portugal|Implantação da República|Restauração da Independência|São 25 de abril, 10 de junho, 5 de outubro e 1 de dezembro.
+1|Ordena o crescimento de uma planta, do início para o fim|Semente|Rebento|Flor|Fruto|Nem todas as plantas dão flor.
+1|Ordena o ciclo da rã, do início para o fim|Ovo|Girino|Rã com cauda|Rã adulta|A cauda é reabsorvida pelo corpo.
+1|Ordena o caminho do pão, do início para o fim|Semear o trigo|Colher|Moer|Cozer|Antes havia moinhos de vento e de água.
+1|Ordena o caminho da comida no corpo, do início para o fim|Boca|Esófago|Estômago|Intestino|O intestino de um adulto mede vários metros.
+1|Ordena do mais pequeno para o maior|Aldeia|Concelho|País|Continente|Portugal tem mais de trezentos concelhos.
+1|Ordena do mais pequeno para o maior|Planeta|Sistema Solar|Galáxia|Universo|A nossa galáxia chama-se Via Láctea.
+1|Ordena as frutas pelo tamanho habitual, da menor para a maior|Mirtilo|Morango|Laranja|Melancia|A melancia é quase toda água.
+1|Ordena as aves pelo tamanho adulto, da menor para a maior|Pardal|Pombo|Cegonha|Avestruz|O ovo de avestruz pesa mais de um quilo.
+1|Ordena pelo peso do animal adulto, do mais leve para o mais pesado|Rato|Coelho|Ovelha|Vaca|Uma vaca pode pesar mais de 600 quilos.
+1|Ordena pelo tamanho do animal adulto, do menor para o maior|Abelha|Rã|Raposa|Urso|O urso-polar é dos maiores carnívoros terrestres.
+1|Ordena pelo número de patas ou pernas, de menos para mais|Cobra|Pessoa|Vaca|Abelha|Os insetos têm seis patas.
+1|Ordena pelo número de rodas, de menos para mais|Monociclo|Bicicleta|Triciclo|Automóvel|A bicicleta antiga tinha uma roda da frente enorme.
+1|Ordena pela quantidade, de menos para mais|Luzes de um semáforo|Anéis olímpicos|Cores do arco-íris|Autocolantes numa face do cubo de Rubik|São 3, 5, 7 e 9.
+0|Ordena pelo número de peças ou cartas, da menor para a maior quantidade|Peças de um jogador de xadrez|Peças de dominó|Cartas de um baralho francês|Casas do xadrez|São 16, 28, 52 e 64.
+1|Ordena pelo número de jogadores em campo por equipa, de menos para mais|Ténis de pares|Polo a cavalo|Futsal|Râguebi de 15|São 2, 4, 5 e 15.
+0|Ordena pela duração do jogo regulamentar, da mais curta para a mais longa|Basquetebol FIBA|Andebol|Râguebi|Futebol|São 40, 60, 80 e 90 minutos.
+1|Ordena as medalhas e prémios, do menos para o mais valioso|Participação|Bronze|Prata|Ouro|O quarto lugar fica sem medalha.
+1|Ordena os transportes pela velocidade habitual, do mais lento para o mais rápido|Bicicleta|Automóvel na autoestrada|Avião de passageiros|Foguetão a caminho da órbita|Um foguetão passa os 27 000 km/h para ficar em órbita.
+0|Ordena os planetas pela duração do ano, do mais curto para o mais longo|Mercúrio|Vénus|Marte|Júpiter|Um ano em Júpiter dura quase doze dos nossos.
+0|Ordena os planetas pela distância ao Sol, do mais perto para o mais longe|Júpiter|Saturno|Urano|Neptuno|Neptuno demora cerca de 165 anos a dar uma volta.
+0|Ordena os acontecimentos da exploração espacial, do mais antigo para o mais recente|Sputnik|Gagarin no espaço|Primeiros passos na Lua|Telescópio Hubble|São 1957, 1961, 1969 e 1990.
+0|Ordena os reis de Portugal, do mais antigo para o mais recente|D. Afonso Henriques|D. Dinis|D. Manuel I|D. José I|Foi no tempo de D. José I que houve o grande terramoto.
+0|Ordena os acontecimentos portugueses, do mais antigo para o mais recente|Chegada de Vasco da Gama à Índia|Restauração da Independência|Implantação da República|Entrada na CEE|São 1498, 1640, 1910 e 1986.
+0|Ordena os escritores por nascimento, do mais antigo para o mais recente|Gil Vicente|Camões|Eça de Queirós|Saramago|Eça também foi cônsul.
+0|Ordena por nascimento, do mais antigo para o mais recente|Galileu|Newton|Darwin|Einstein|Vão do século XVI ao XIX.
+1|Ordena pelo aparecimento, do mais antigo para o mais recente|Primeiros peixes|Primeiros dinossauros|Primeiros mamutes-lanosos|Primeiras pirâmides|Os peixes surgiram há centenas de milhões de anos.
+0|Ordena os materiais que dão nome a idades antigas, do mais antigo para o mais recente|Pedra|Cobre|Bronze|Ferro|O bronze é uma mistura de cobre e estanho.
+0|Ordena as formas de guardar música, da mais antiga para a mais recente|Disco de vinil LP|Cassete|CD|Streaming|São de 1948, anos 60, anos 80 e anos 2000.
+0|Ordena os lançamentos, do mais antigo para o mais recente|Game Boy|PlayStation|Nintendo Wii|Nintendo Switch|São 1989, 1994, 2006 e 2017.
+1|Ordena os filmes por estreia, do mais antigo para o mais recente|Aladino|Monstros e Companhia|Up: Altamente|Coco|São 1992, 2001, 2009 e 2017.
+1|Ordena os filmes por estreia, do mais antigo para o mais recente|Pinóquio da Disney|Cinderela da Disney|A Pequena Sereia|Vaiana|São 1940, 1950, 1989 e 2016.
+0|Ordena os livros de Harry Potter pela ordem de publicação|A Pedra Filosofal|A Câmara dos Segredos|O Cálice de Fogo|Os Talismãs da Morte|São o primeiro, o segundo, o quarto e o sétimo.
+0|Ordena as figuras musicais, da mais longa para a mais curta|Semibreve|Mínima|Semínima|Colcheia|Cada uma dura metade da anterior.
+1|Ordena os naipes da família do violino, do som mais grave para o mais agudo|Contrabaixo|Violoncelo|Viola de arco|Violino|Quanto maior o instrumento, mais grave o som.
+1|Ordena pela temperatura, da mais fria para a mais quente|Congelador|Frigorífico|Sala aquecida|Forno a cozer um bolo|Um congelador doméstico anda nos 18 graus negativos.
+0|Ordena as cidades portuguesas de norte para sul|Braga|Coimbra|Évora|Faro|Braga é das cidades mais antigas do país.
+0|Ordena os países europeus de oeste para leste, pela capital|Lisboa|Paris|Berlim|Varsóvia|Lisboa é a capital mais ocidental da Europa continental.
+0|Ordena os países pela área, do menor para o maior|Suíça|Espanha|Argentina|Estados Unidos|A Argentina é o segundo maior país da América do Sul.
+0|Ordena as pontes e obras de Lisboa e Porto, da mais antiga para a mais recente|Ponte Maria Pia|Ponte Luís I|Ponte 25 de Abril|Ponte Vasco da Gama|São 1877, 1886, 1966 e 1998.
 `;
 // Quem do grupo (só no público Amigos)
 const QUEM = ['Quem sobreviveria mais tempo numa ilha deserta?', 'Quem chega sempre atrasado?', 'Quem ganharia um concurso de cultura geral na televisão?', 'Quem adormece primeiro numa festa?', 'Quem seria o primeiro a fugir num filme de terror?', 'Quem gasta mais tempo a escolher no menu?', 'Quem tem mais probabilidade de ficar famoso?', 'Quem perde o telemóvel mais vezes?', 'Quem seria o melhor detetive?', 'Quem fala sozinho?', 'Quem adotaria dez gatos?', 'Quem daria o melhor presidente?'];
