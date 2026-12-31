@@ -22,7 +22,29 @@ function desenhar(s, vista, meu = {}) {
   const corpo = el('section', { className: 'palco ' + vista + (s.seq !== seqVista ? ' entra' : '') }, CENAS[s.fase](s, vista, meu, eu));
   seqVista = s.seq;
   const tempo = ['pergunta', 'tema', 'sabotagem', 'aposta'].includes(s.fase) && el('div', { className: 'tempo ' + (s.ronda === 'vf' ? 'mare' : '') }, el('i', { style: `animation-duration:${s.dur}ms;animation-delay:${s.resto - s.dur}ms` }));
-  app.replaceChildren(...[topo(s, eu), tempo, corpo, plantel(s, meu), meu.efeito && s.fase === 'pergunta' && !eu?.feito ? sabotado(meu.efeito) : null].filter(Boolean));
+  app.replaceChildren(...[topo(s, eu), tempo, corpo, plantel(s, meu), eu && vista !== 'tv' && companheiro(s, eu), meu.efeito && s.fase === 'pergunta' && !eu?.feito ? sabotado(meu.efeito) : null].filter(Boolean));
+}
+
+// o boneco de quem joga acompanha o telemóvel e reage ao que acontece
+function companheiro(s, eu) {
+  const um = lista => lista[Math.floor(Math.random() * lista.length)];
+  const lugar = [...s.jogadores].sort((a, b) => b.pts - a.pts).findIndex(j => j.pid === eu.pid) + 1;
+  const falas = {
+    sala: 'Estou dentro! Vamos a isto?',
+    paragem: 'Chegámos a uma nova paragem!',
+    intro: 'Atenção, que vem aí outra ronda.',
+    tema: eu.feito ? 'Voto feito!' : 'Que tema te dá mais jeito?',
+    sabotagem: eu.feito ? 'Hehehe…' : 'Quem vamos atrapalhar?',
+    aposta: eu.feito ? 'Está apostado!' : 'Quanto arriscamos?',
+    pergunta: eu.feito ? 'Já está. Figas!' : um(['Depressa, qual é?', 'Tu consegues!', 'Pensa bem…']),
+    resposta: eu.ok ? um(['Boa!', 'Na mouche!', 'Somos os maiores!']) : um(['Ai…', 'Essa escapou.', 'À próxima é nossa!']),
+    placar: lugar === 1 ? 'Vamos à frente!' : 'Estamos em ' + lugar + '.º. Ainda dá!',
+    fim: classificar(s.jogadores)[0]?.pid === eu.pid ? 'Ganhámos!' : 'Que bela subida!'
+  };
+  const humor = s.fase === 'resposta' ? (eu.ok ? 'salta' : 'treme') : s.fase === 'fim' ? 'salta' : '';
+  const eco = el('div', { className: 'eco ' + humor }, monstro(eu.monstro, eu.acess), el('p', {}, falas[s.fase] || '…'));
+  eco.onclick = () => { eco.classList.remove('salta', 'treme'); void eco.offsetWidth; eco.classList.add('salta'); };
+  return eco;
 }
 
 // na sala só muda o que mudou, para não recomeçar animações nem redesenhar o QR
@@ -82,12 +104,15 @@ const CENAS = {
     let qr = null;
     if (motor && typeof qrcode !== 'undefined') { const q = qrcode(0, 'M'); q.addData(link); q.make(); qr = el('img', { className: 'qr', src: q.createDataURL(5, 8), alt: 'Código QR para entrar na sala' }); }
     return [el('h1', { className: 'logo' }, 'Rumo ao Pico'),
-      motor ? el('div', { className: 'convite' }, qr, el('div', {}, el('p', {}, 'Lê o QR, abre o link ou escreve o código'), el('div', { className: 'codigo' }, s.code),
-        botao('Copiar link', e => navigator.clipboard?.writeText(link).then(() => { e.target.textContent = 'Copiado!'; }), { className: 'pequeno' }))) : espera('Estás dentro! À espera que o jogo comece…'),
-      el('div', { className: 'plantel' }),
-      el('div', { className: 'lobby' }, s.jogadores.map(fichaSala)),
-      el('h2', {}, 'Público'), opcoes('publico', PUBLICOS), el('h2', {}, 'Duração'), opcoes('duracao', Object.fromEntries(Object.entries(DURACOES).map(([k, v]) => [k, v[0]]))),
-      motor && botao('▶ Começar', () => motor.jogar(), { className: 'grande', disabled: !s.jogadores.length })];
+      el('div', { className: 'sala-cols' },
+        el('div', {},
+          motor ? el('div', { className: 'convite' }, qr, el('div', {}, el('p', {}, 'Lê o QR, abre o link ou escreve o código'), el('div', { className: 'codigo' }, s.code),
+            botao('Copiar link', e => navigator.clipboard?.writeText(link).then(() => { e.target.textContent = 'Copiado!'; }), { className: 'pequeno' }))) : espera('Estás dentro! À espera que o jogo comece…'),
+          el('div', { className: 'plantel' }),
+          el('div', { className: 'lobby' }, s.jogadores.map(fichaSala))),
+        el('div', {},
+          el('h2', {}, 'Público'), opcoes('publico', PUBLICOS), el('h2', {}, 'Duração'), opcoes('duracao', Object.fromEntries(Object.entries(DURACOES).map(([k, v]) => [k, v[0]]))),
+          motor && botao('▶ Começar', () => motor.jogar(), { className: 'grande', disabled: !s.jogadores.length })))];
   },
   paragem: s => titulo(['🏖️', '🌲', '🕯️'][s.paragem], PARAGENS[s.paragem][0], 'Paragem ' + (s.paragem + 1) + ' de ' + PARAGENS.length),
   tema: (s, vista, meu, eu) => [el('h1', {}, 'Escolham o tema'), el('div', { className: 'grelha temas' }, s.temas.map((t, i) =>
