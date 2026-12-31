@@ -21,4 +21,10 @@ assert.strictEqual(J.chave(J.tirar(banco.mc, h)), primeira[0], 'repete a mais an
 assert.strictEqual(J.pontosRapidez(0), 1000); assert.strictEqual(J.pontosRapidez(9), 500);
 assert.deepStrictEqual([0, .5, .9].map(J.pontosPistas), [1000, 700, 400]);
 assert.strictEqual(J.tempoPiramide(1), 15); assert.strictEqual(J.tempoPiramide(30), 7);
+// cada boneco, acessório, humor e cenário tem a sua imagem
+const A = new Function('document', ler('arte.js') + 'return { CORES, ACESSORIOS, HUMORES, fonteMonstro }')({ getElementById() {} });
+const imagens = ['trio', 'bau', 'bandeira'].map(x => `arte/${x}.webp`);
+A.CORES.forEach((_, i) => A.ACESSORIOS.forEach((_, a) => Object.keys(A.HUMORES).forEach(h => imagens.push(A.fonteMonstro(i, a, h)))));
+for (const c of ['praia', 'floresta', 'gruta', 'pico', 'final']) imagens.push(`arte/${c}-l.webp`, `arte/${c}-r.webp`);
+assert.deepStrictEqual(imagens.filter(f => !fs.existsSync(f)), [], 'imagens em falta');
 console.log('ok', Object.fromEntries(Object.entries(banco).map(([k, v]) => [k, v.length])), Object.values(banco).reduce((s, v) => s + v.length, 0));

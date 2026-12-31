@@ -6,7 +6,12 @@ const guarda = {
 };
 let motor = null, enviarAcao = null, relogios = [], chaveVista = '', faseVista = '', seqVista = 0;
 const limpar = () => { relogios.forEach(clearTimeout); relogios = []; };
-const mostrar = (...f) => { limpar(); chaveVista = ''; app.replaceChildren(...f.flat(Infinity).filter(Boolean)); };
+// ecrãs fora do jogo: logótipo, trio e um painel ao centro
+const mostrar = (...f) => {
+  limpar(); chaveVista = ''; cenario('praia'); app.className = 'ecra fora com-trio';
+  app.replaceChildren(el('header', {}, logo()), trio(), el('section', { className: 'palco entra inicio' }, el('div', { className: 'cartao' }, f)));
+};
+const aguardar = texto => mostrar(el('div', { className: 'roda' }), el('h2', {}, texto));
 const botao = (texto, onclick, extra = {}) => el('button', { onclick, ...extra }, texto);
 
 /* ---------- ecrã de jogo: serve a TV, o comando e o modo mesa ---------- */
@@ -14,15 +19,18 @@ const botao = (texto, onclick, extra = {}) => el('button', { onclick, ...extra }
 function desenhar(s, vista, meu = {}) {
   const eu = s.jogadores.find(j => j.pid === meu.eu);
   const chave = [s.fase, s.seq, meu.cortar?.length, eu?.feito].join();
-  document.body.dataset.cenario = s.fase === 'sala' ? 'sala' : PARAGENS[s.paragem]?.[1] || 'pico';
+  cenario(s.fase === 'sala' ? 'praia' : s.fase === 'fim' ? 'final' : PARAGENS[s.paragem]?.[1] || 'pico');
   if (s.fase !== faseVista) { som(s, vista, eu); faseVista = s.fase; }
   if (chave === chaveVista) return s.fase === 'sala' ? atualizarSala(s) : app.querySelector('.plantel')?.replaceWith(plantel(s, meu));
   limpar(); chaveVista = chave;
+  prepararArte(s);
   // a entrada só se anima num ecrã novo, não quando se responde ou se usa uma ajuda
-  const corpo = el('section', { className: 'palco ' + vista + (s.seq !== seqVista ? ' entra' : '') }, CENAS[s.fase](s, vista, meu, eu));
+  const corpo = el('section', { className: ['palco', vista, 'f-' + s.fase, s.ronda && 'r-' + s.ronda, s.seq !== seqVista && 'entra'].filter(Boolean).join(' ') }, CENAS[s.fase](s, vista, meu, eu));
   seqVista = s.seq;
-  const tempo = ['pergunta', 'tema', 'sabotagem', 'aposta'].includes(s.fase) && el('div', { className: 'tempo ' + (s.ronda === 'vf' ? 'mare' : '') }, el('i', { style: `animation-duration:${s.dur}ms;animation-delay:${s.resto - s.dur}ms` }));
-  app.replaceChildren(...[topo(s, eu), tempo, corpo, plantel(s, meu), eu && vista !== 'tv' && companheiro(s, eu), meu.efeito && s.fase === 'pergunta' && !eu?.feito ? sabotado(meu.efeito) : null].filter(Boolean));
+  // na TV o trio acompanha a viagem, menos quando a Pirâmide ou o pódio precisam do espaço
+  const comTrio = vista === 'tv' && s.fase !== 'fim' && s.ronda !== 'piramide';
+  app.className = 'ecra ' + vista + (comTrio ? ' com-trio' : '');
+  app.replaceChildren(...[topo(s, vista), comTrio && trio(), mare(s), corpo, plantel(s, meu), eu && vista !== 'tv' && companheiro(s, eu), meu.efeito && s.fase === 'pergunta' && !eu?.feito ? sabotado(meu.efeito) : null].filter(Boolean));
 }
 
 // o boneco de quem joga acompanha o telemóvel e reage ao que acontece
@@ -41,8 +49,9 @@ function companheiro(s, eu) {
     placar: lugar === 1 ? 'Vamos à frente!' : 'Estamos em ' + lugar + '.º. Ainda dá!',
     fim: classificar(s.jogadores)[0]?.pid === eu.pid ? 'Ganhámos!' : 'Que bela subida!'
   };
-  const humor = s.fase === 'resposta' ? (eu.ok ? 'salta' : 'treme') : s.fase === 'fim' ? 'salta' : '';
-  const eco = el('div', { className: 'eco ' + humor }, monstro(eu.monstro, eu.acess), el('p', {}, falas[s.fase] || '…'));
+  const contente = s.fase === 'fim' || s.fase === 'resposta' && eu.ok, triste = s.fase === 'resposta' && !eu.ok;
+  const eco = el('div', { className: 'eco ' + (contente ? 'salta' : triste ? 'treme' : '') }, monstro(eu.monstro, eu.acess, contente ? 'feliz' : triste ? 'triste' : 'normal'),
+    el('div', {}, el('p', {}, falas[s.fase] || '…'), s.fase !== 'sala' && el('b', { className: 'meus' }, eu.nome + ' · ' + eu.pts + ' pts')));
   eco.onclick = () => { eco.classList.remove('salta', 'treme'); void eco.offsetWidth; eco.classList.add('salta'); };
   return eco;
 }
@@ -54,6 +63,7 @@ function atualizarSala(s) {
   [...lobby.children].forEach(f => pids.includes(f.dataset.pid) || f.remove());
   const la = [...lobby.children].map(f => f.dataset.pid);
   lobby.append(...s.jogadores.filter(j => !la.includes(String(j.pid))).map(fichaSala));
+  app.querySelector('.conta').textContent = contaJogadores(s);
   const comecar = app.querySelector('.grande');
   if (comecar) comecar.disabled = !s.jogadores.length;
 }
@@ -72,25 +82,6 @@ function som(s, vista, eu) {
   if (s.fase === 'intro' && s.ronda === 'piramide') SOM.musica(true);
 }
 
-function topo(s, eu) {
-  const nomes = [...PARAGENS.map(p => p[0]), 'Pirâmide'];
-  return el('header', {},
-    s.fase === 'sala' ? null : el('nav', {}, nomes.map((n, i) => el('span', { className: i === s.paragem ? 'aqui' : i < s.paragem ? 'feito' : '' }, n))),
-    eu && s.fase !== 'sala' ? el('b', { className: 'meus' }, eu.pts + ' pts') : null,
-    botao(SOM.on ? '🔊' : '🔇', e => { SOM.on = !SOM.on; e.target.textContent = SOM.on ? '🔊' : '🔇'; }, { className: 'mudo', ariaLabel: 'Ligar ou desligar o som' }));
-}
-
-function plantel(s, meu) {
-  if (['sala', 'fim', 'placar'].includes(s.fase) || s.ronda === 'piramide' && s.fase !== 'intro') return el('div', { className: 'plantel' });
-  return el('div', { className: 'plantel' }, s.jogadores.map(j => el('div', { className: ['ficha', j.pid === meu.eu && 'eu', !j.on && 'fora', s.fase === 'resposta' && (j.ok ? 'salta' : 'treme')].filter(Boolean).join(' ') },
-    monstro(j.monstro, j.acess), el('span', {}, j.nome), el('small', {}, s.fase === 'pergunta' || s.fase === 'tema' ? (j.feito ? '✔' : '…') : j.pts + (j.ganho ? ` (${j.ganho > 0 ? '+' : ''}${j.ganho})` : '')))));
-}
-
-const piramide = s => el('div', { className: 'piramide' }, Array.from({ length: ANDARES + 1 }, (_, i) => ANDARES - i).map(a =>
-  el('div', { className: 'andar', style: `width:${100 - a * 11}%` }, el('small', {}, a === ANDARES ? '👑' : a || ''),
-    s.jogadores.filter(j => j.andar === a).map(j => el('div', { title: j.nome }, monstro(j.monstro, j.acess), el('span', {}, j.nome))))));
-
-const titulo = (icone, texto, sub) => [el('div', { className: 'icone' }, icone), el('h1', {}, texto), sub && el('p', {}, sub)];
 const espera = texto => el('p', { className: 'espera' }, texto);
 
 const CENAS = {
@@ -103,26 +94,27 @@ const CENAS = {
     }));
     let qr = null;
     if (motor && typeof qrcode !== 'undefined') { const q = qrcode(0, 'M'); q.addData(link); q.make(); qr = el('img', { className: 'qr', src: q.createDataURL(5, 8), alt: 'Código QR para entrar na sala' }); }
-    return [el('h1', { className: 'logo' }, 'Rumo ao Pico'),
-      el('div', { className: 'sala-cols' },
-        el('div', {},
+    return [el('h1', { className: 'so-leitores' }, 'Rumo ao Pico: sala ' + s.code),
+      el('div', { className: 'cartao sala-cols' },
+        el('div', { className: 'sala-quem' },
           motor ? el('div', { className: 'convite' }, qr, el('div', {}, el('p', {}, 'Lê o QR, abre o link ou escreve o código'), el('div', { className: 'codigo' }, s.code),
             botao('Copiar link', e => navigator.clipboard?.writeText(link).then(() => { e.target.textContent = 'Copiado!'; }), { className: 'pequeno' }))) : espera('Estás dentro! À espera que o jogo comece…'),
-          el('div', { className: 'plantel' }),
+          el('p', { className: 'conta' }, contaJogadores(s)),
           el('div', { className: 'lobby' }, s.jogadores.map(fichaSala))),
-        el('div', {},
+        el('div', { className: 'sala-regras' },
           el('h2', {}, 'Público'), opcoes('publico', PUBLICOS), el('h2', {}, 'Duração'), opcoes('duracao', Object.fromEntries(Object.entries(DURACOES).map(([k, v]) => [k, v[0]]))),
           motor && botao('▶ Começar', () => motor.jogar(), { className: 'grande', disabled: !s.jogadores.length })))];
   },
   paragem: s => titulo(['🏖️', '🌲', '🕯️'][s.paragem], PARAGENS[s.paragem][0], 'Paragem ' + (s.paragem + 1) + ' de ' + PARAGENS.length),
-  tema: (s, vista, meu, eu) => [el('h1', {}, 'Escolham o tema'), el('div', { className: 'grelha temas' }, s.temas.map((t, i) =>
-    botao(TEMAS[t][1] + ' ' + TEMAS[t][0], () => enviarAcao(s.seq, i), { disabled: !eu || eu.feito })))],
+  tema: (s, vista, meu, eu) => [el('p', { className: 'cab' }, '⚡ Votação do tema'), el('h1', {}, 'Escolham o tema'), el('div', { className: 'grelha temas' }, s.temas.map((t, i) =>
+    botao([el('i', { className: 'icone-tema' }, TEMAS[t][1]), el('span', {}, TEMAS[t][0])], () => enviarAcao(s.seq, i), { className: 'op c' + i, disabled: !eu || eu.feito }))),
+    vista === 'tv' ? espera('Votem no telemóvel!') : eu?.feito && espera('Voto enviado!')],
   sabotagem(s, vista, meu, eu) {
     const t = titulo('😈', 'Sabotagem!', 'O tema é ' + TEMAS[s.tema][0] + '. Quem queres atrapalhar?');
     if (!eu || eu.feito) return [t, espera(eu ? 'Ataque preparado…' : 'Escolham no telemóvel!')];
     const armas = [['nevoeiro', '🌫️ Nevoeiro'], ['gelo', '🧊 Gelo'], ['assalto', '🦝 Assalto (200 pts)']];
     let alvo = null;
-    const zona = el('div', { className: 'grelha' }, armas.map(([id, n]) => botao(n, () => enviarAcao(s.seq, { alvo, arma: id }), { disabled: true })));
+    const zona = el('div', { className: 'grelha armas' }, armas.map(([id, n]) => botao(n, () => enviarAcao(s.seq, { alvo, arma: id }), { disabled: true })));
     const alvos = el('div', { className: 'lobby' }, s.jogadores.filter(j => j.pid !== eu.pid).map(j => botao('', null, { className: 'ficha' })));
     [...alvos.children].forEach((b, i) => {
       const j = s.jogadores.filter(x => x.pid !== eu.pid)[i];
@@ -132,17 +124,15 @@ const CENAS = {
     return [t, alvos, zona];
   },
   intro: s => [titulo(RONDAS[s.ronda][1], RONDAS[s.ronda][0], RONDAS[s.ronda][2]), s.ronda === 'piramide' ? piramide(s) : null],
-  aposta: (s, vista, meu, eu) => [el('h1', {}, '💰 Quanto apostas?'), el('p', {}, 'Pergunta ' + s.n + ' de ' + s.total),
-    !eu ? espera('Apostem no telemóvel!') : eu.feito ? espera('Aposta feita!') : el('div', { className: 'grelha' }, [100, 300, 500].map(v => botao(v + ' pts', () => enviarAcao(s.seq, v))))],
+  aposta: (s, vista, meu, eu) => [el('p', { className: 'cab' }, '💰 Bónus: O Tesouro'), adereco('bau'), el('h1', {}, 'Quanto apostas?'), el('p', {}, 'Pergunta ' + s.n + ' de ' + s.total),
+    !eu ? espera('Apostem no telemóvel!') : eu.feito ? espera('Aposta feita!') : el('div', { className: 'grelha apostas' }, [100, 300, 500].map(v => botao(v + ' pts', () => enviarAcao(s.seq, v))))],
   pergunta: (s, vista, meu, eu) => pergunta(s, vista, meu, eu),
   resposta: (s, vista, meu, eu) => pergunta(s, vista, meu, eu),
-  placar: s => [el('h1', {}, 'Classificação'), el('ol', { className: 'placar' }, [...s.jogadores].sort((a, b) => b.pts - a.pts).map((j, i) =>
-    el('li', { style: `animation-delay:${i * .12}s` }, el('b', {}, i + 1 + '.º'), monstro(j.monstro, j.acess), el('span', {}, j.nome), el('em', {}, j.pts))))],
+  placar: s => [el('h1', {}, 'Classificação'), tabela([...s.jogadores].sort((a, b) => b.pts - a.pts), 1)],
   fim(s) {
     const c = classificar(s.jogadores);
-    return [el('h1', { className: 'logo' }, (c[0]?.nome || '') + ' chegou ao Pico!'),
-      el('div', { className: 'podio' }, [1, 0, 2].filter(i => c[i]).map(i => el('div', { className: 'p' + i }, monstro(c[i].monstro, c[i].acess), el('span', {}, c[i].nome), el('b', {}, i + 1 + '.º')))),
-      piramide(s), motor && botao('Jogar outra vez', () => motor.jogar(), { className: 'grande' })];
+    return [el('h1', {}, (c[0]?.nome || '') + ' chegou ao Pico!'), podio(c), c.length > 3 && tabela(c.slice(3), 4),
+      motor && botao('↻ Jogar outra vez', () => motor.jogar(), { className: 'grande' })];
   }
 };
 
@@ -150,7 +140,7 @@ function pergunta(s, vista, meu, eu) {
   const r = RONDAS[s.ronda], tipo = r[3], q = s.q, revela = s.fase === 'resposta';
   const joga = eu && !revela && !eu.feito;
   const cab = el('p', { className: 'cab' }, r[1] + ' ' + r[0] + ' · ' + (s.ronda === 'piramide' ? 'pergunta ' + s.n : s.n + '/' + s.total + (s.tema && tipo === 'mc' || s.tema && tipo === 'vf' ? ' · ' + TEMAS[s.tema][0] : '')));
-  let texto = el('h2', { className: tipo === 'emo' ? 'enunciado emojis' : 'enunciado' }, q.texto);
+  let texto = el('h2', { className: 'enunciado' + (tipo === 'emo' ? ' emojis' : q.texto?.length > 80 ? ' longo' : '') }, q.texto);
   if (tipo === 'pis') {
     const lis = q.pistas.map(p => el('li', {}, p));
     const passado = s.dur - s.resto;
@@ -171,21 +161,21 @@ function pergunta(s, vista, meu, eu) {
       ordem.push(i); bs[i].disabled = true; bs[i].dataset.n = ordem.length;
       if (ordem.length === 4) enviarAcao(s.seq, ordem);
     }, { className: 'op', disabled: !joga }));
-    opcoes = el('div', { className: 'grelha' }, revela ? q.certa.map((i, n) => el('div', { className: 'op certa' }, n + 1 + '. ' + q.ops[i])) : bs);
+    opcoes = el('div', { className: 'grelha' + compridas(q.ops) }, revela ? q.certa.map((i, n) => el('div', { className: 'op certa' }, el('i', { className: 'simbolo' }), el('span', {}, n + 1 + '. ' + q.ops[i]))) : bs);
   } else {
-    opcoes = el('div', { className: 'grelha' }, q.ops.map((o, i) => {
+    opcoes = el('div', { className: 'grelha' + (tipo === 'vf' ? ' duas' : '') + compridas(q.ops) }, q.ops.map((o, i) => {
       const certa = revela && i === q.certa, minha = revela && meu.resp?.v === i && !certa;
       const rotulo = el('span', {}, s.ronda === 'letras' && !revela ? o.replace(/[\p{L}\p{N}]/gu, '_') : o);
       if (s.ronda === 'letras' && !revela) revelarLetras(rotulo, o, s);
-      return botao(rotulo, () => enviarAcao(s.seq, i), { className: 'op c' + i + (certa ? ' certa' : '') + (minha ? ' falhou' : '') + (meu.resp?.v === i ? ' sel' : ''), disabled: !joga || meu.cortar?.includes(i) });
+      return botao([el('i', { className: 'simbolo' }), rotulo], () => enviarAcao(s.seq, i), { className: 'op c' + i + (certa ? ' certa' : '') + (minha ? ' falhou' : '') + (meu.resp?.v === i ? ' sel' : ''), disabled: !joga || meu.cortar?.includes(i) });
     }));
   }
 
   const ajudas = s.ronda === 'piramide' && joga && el('div', { className: 'seg' },
     botao('🔦 50/50 (' + eu.ajudas.lanterna + ')', () => enviarAcao(s.seq, 'lanterna'), { disabled: !eu.ajudas.lanterna || meu.cortar.length > 0 }),
     botao('🪢 Corda: sobe 2 (' + eu.ajudas.corda + ')', e => { e.target.disabled = true; enviarAcao(s.seq, 'corda'); }, { disabled: !eu.ajudas.corda }));
-  const depois = revela && el('aside', {},
-    eu ? el('strong', {}, eu.ok ? (eu.ganho ? '+' + eu.ganho + ' pts!' : 'Certo!') : eu.ganho ? eu.ganho + ' pts' : 'Desta vez não.') : null,
+  const depois = revela && el('aside', { className: eu ? (eu.ok ? 'bem' : 'mal') : '' },
+    eu ? el('strong', {}, eu.ok ? (eu.ganho ? '+' + eu.ganho + ' pts!' : 'Certo!') : eu.ganho ? eu.ganho + ' pts' : meu.resp ? 'Desta vez não.' : 'O tempo acabou.') : null,
     q.sabia && el('p', {}, el('b', {}, 'Sabias que… '), q.sabia));
   return [cab, texto, ajudas, opcoes, eu && eu.feito && !revela ? espera('Resposta enviada!') : null, depois, s.ronda === 'piramide' && vista !== 'comando' ? piramide(s) : null];
 }
@@ -207,7 +197,7 @@ function sabotado(efeito) {
 /* ---------- ligação ---------- */
 function criarSala(modo, perfil, tentativa = 0) {
   const code = Array.from({ length: 4 }, () => 'ABCDEFGHJKLMNPQRSTUVWXYZ'[Math.floor(Math.random() * 24)]).join('');
-  mostrar(el('h2', {}, 'A criar a sala…'));
+  aguardar('A criar a sala…');
   const peer = new Peer(PREFIXO + code);
   peer.on('error', e => {
     if (e.type === 'unavailable-id' && tentativa < 5) { peer.destroy(); criarSala(modo, perfil, tentativa + 1); }
@@ -230,7 +220,7 @@ function criarSala(modo, perfil, tentativa = 0) {
 }
 
 function entrar(code, perfil) {
-  mostrar(el('h2', {}, 'A ligar à sala ' + code + '…'));
+  aguardar('A ligar à sala ' + code + '…');
   const peer = new Peer();
   let caiu = false, pc;
   const caminhos = new Set(); // host = rede local, srflx = internet direta, relay = retransmissão (TURN)
@@ -251,11 +241,10 @@ function entrar(code, perfil) {
   });
 }
 
-function falha(texto, repetir) { mostrar(el('h2', {}, texto), repetir && botao('Tentar de novo', repetir), botao('Início', inicio)); }
+function falha(texto, repetir) { mostrar(el('div', { className: 'aviso' }, '🧭'), el('p', { className: 'erro', role: 'alert' }, texto), repetir && botao('Tentar de novo', repetir), botao('Início', inicio, { className: repetir ? 'discreto' : '' })); }
 
 function inicio() {
   if (typeof Peer === 'undefined') return mostrar(el('h2', {}, 'Não foi possível carregar o jogo. Verifica a internet e recarrega a página.'));
-  document.body.dataset.cenario = 'sala';
   let id = guarda.ler('pico_id', null);
   if (!id) guarda.por('pico_id', id = Math.random().toString(36).slice(2));
   const p = { monstro: guarda.ler('pico_monstro', 0), acess: guarda.ler('pico_acess', 0) };
@@ -268,13 +257,11 @@ function inicio() {
   };
 
   // um cartão de cada vez, ao centro: criar ou entrar, depois o modo ou o código, e no fim o boneco
-  const passo = (titulo, ...filhos) => mostrar(el('section', { className: 'palco entra inicio' },
-    el('div', { className: 'cartao' }, titulo && el('h2', {}, titulo), ...filhos)));
+  const passo = (titulo, ...filhos) => mostrar(titulo && el('h1', {}, titulo), ...filhos);
   const voltar = destino => botao('← Voltar', destino, { className: 'discreto' });
 
   const passoInicio = () => passo(null,
-    el('div', { className: 'bando' }, [0, 1, 2, 3, 6].map((i, n) => monstro(i, [4, 2, 0, 3, 1][n]))),
-    el('h1', { className: 'logo' }, 'Rumo ao Pico'), el('p', {}, 'O quiz das curiosidades que ficam na cabeça'),
+    el('h1', {}, 'Vamos subir?'), el('p', {}, 'O quiz das curiosidades que ficam na cabeça'),
     botao('🎮 Criar jogo', passoModo), botao('📱 Entrar num jogo', passoCodigo));
 
   const passoModo = () => {
@@ -304,19 +291,19 @@ function inicio() {
     const galeria = (chave, n, desenho, rotulo) => {
       const g = el('div', { className: 'galeria g-' + chave }, Array.from({ length: n }, (_, i) =>
         botao('', () => { p[chave] = i; pintar(); }, { type: 'button', ariaLabel: rotulo(i) })));
-      g.pintar = () => [...g.children].forEach((b, i) => { b.replaceChildren(desenho(i)); b.className = p[chave] === i ? 'sel' : ''; });
+      g.pintar = () => [...g.children].forEach((b, i) => { b.replaceChildren(desenho(i)); b.className = p[chave] === i ? 'sel' : ''; b.setAttribute('aria-pressed', p[chave] === i); });
       return g;
     };
     const monstros = galeria('monstro', CORES.length, i => monstro(i), i => 'Monstro ' + (i + 1));
-    const acessorios = galeria('acess', ACESSORIOS.length, i => monstro(p.monstro, i), i => ACESSORIOS[i][0]);
-    const pintar = () => { monstros.pintar(); acessorios.pintar(); previa.replaceChildren(monstro(p.monstro, p.acess)); };
+    const acessorios = galeria('acess', ACESSORIOS.length, i => monstro(p.monstro, i), i => ACESSORIOS[i]);
+    const pintar = () => { monstros.pintar(); acessorios.pintar(); previa.replaceChildren(monstro(p.monstro, p.acess, 'feliz')); };
     pintar();
-    passo(null, el('form', { onsubmit: e => {
+    passo('Quem vai subir?', el('form', { className: 'form-boneco', onsubmit: e => {
       e.preventDefault();
       nome = input.value.trim();
       if (!nome) return input.focus();
       seguir();
-    } }, previa, input, el('h3', {}, 'Boneco'), monstros, el('h3', {}, 'Acessório'), acessorios, el('button', { className: 'pronto' }, 'Pronto!')),
+    } }, el('div', { className: 'quem' }, previa, input), el('div', { className: 'roupa' }, el('h3', {}, 'Boneco'), monstros, el('h3', {}, 'Acessório'), acessorios), el('button', { className: 'pronto' }, 'Pronto!')),
       voltar(anterior));
     if (!nome) input.focus();
   };
