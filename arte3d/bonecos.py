@@ -34,7 +34,7 @@ def folha(p, comp, larg, mat, pai, rot):
     o.modifiers.new('g', 'SOLIDIFY').thickness = .05; o.modifiers.new('s', 'SUBSURF').render_levels = 1
     return o
 
-def boneco(i, acess=0, humor='normal', pai=None, bracos=True, mochila=False, olhar=(0, 0), direita=None, esquerda=None):
+def boneco(i, acess=0, humor='normal', pai=None, bracos=True, olhar=(0, 0), direita=None, esquerda=None):
     G = vazio(); G.parent = pai
     pele = material('pele', CORES[i], .58, .3, 10, sss=.12)
     creme, preto, branco = material('creme', '#fbe6b8', .55, .2), material('preto', PRETO, .16, 0), material('branco', BRANCO, .14, 0)
@@ -119,7 +119,6 @@ def boneco(i, acess=0, humor='normal', pai=None, bracos=True, mochila=False, olh
         if i == 4:
             for s in (-1, 1): torno([(.055, 0), (.03, -.08), (.003, -.13)], branco, G, 12, sobre(s * .12, yb - .1, .03))
     acessorio(acess, i, G, sobre)
-    if mochila: por_mochila(G, sobre)
     return G
 
 def acessorio(a, i, G, sobre):
@@ -162,14 +161,6 @@ def acessorio(a, i, G, sobre):
     elif a == 6:  # explorador
         p = material('chapeu', '#c79a5b', .75, .35, 16)
         torno([(0, -.16), (.9, -.2), (.95, -.16), (.9, -.12), (.6, -.05), (.57, .12), (.46, .34), (.2, .45), (0, .46)], p, H); torno([(.6, -.06), (.625, -.03), (.605, .07), (.57, .08)], material('fita2', '#6f4a26', .6, .2), H)
-
-def por_mochila(G, sobre):
-    c, f = material('couro', '#6b3a26', .65, .4, 12), material('rolo', '#d9982f', .7, .3, 12)
-    esfera((0, .85, -.05), (.72, .42, .78), c, G)
-    for s in (-1, 1): tubo([(s * .55, .5, .75), sobre(s * .74, .5, .02), sobre(s * .87, .12, .02), sobre(s * .84, -.3, .02), (s * .7, .4, -.72)], .075, c, G)
-    n = [(.17 * t / 14 * math.cos(t * .9) * 1.7, 0, .17 * t / 14 * math.sin(t * .9) * 1.7) for t in range(2, 16)]
-    r = vazio((-.98, .55, -.5)); r.parent = G
-    torno([(0, -.3), (.27, -.3), (.31, -.25), (.31, .25), (.27, .3), (0, .3)], f, r, rot=(math.pi / 2, 0, 0)); o = tubo([(x, -.31, z) for x, _, z in n], .028, material('rolo2', '#9c6516', .7, .2), r)
 
 def luzes_boneco():
     s = bpy.context.scene; s.world.node_tree.nodes['Background'].inputs[0].default_value = cor('#9db8d8'); s.world.node_tree.nodes['Background'].inputs[1].default_value = .55

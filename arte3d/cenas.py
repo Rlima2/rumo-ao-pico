@@ -276,9 +276,9 @@ def trio():
     limpar(900, 1240, 56); B.luzes_boneco()
     rs = material('rochaT', '#8f7464', .85, .7, 5, h2='#5d4a42')
     rocha((0, .7, -2.55), (2.05, 1.5, 1.75), rs, 3, facetas=.2); rocha((-1.75, .3, -3.2), (1.1, .9, .9), rs, 5); rocha((1.75, .2, -3.25), (1.15, .9, .85), rs, 8)
-    B.boneco(1, 0, 'feliz', vazio((-.95, 1.5, 1.25), (0, 0, -.12), .92), mochila=True, olhar=(.35, 0), esquerda='cima', direita='normal')
-    B.boneco(2, 1, 'normal', vazio((1.0, 1.35, .95), (0, 0, .22), .95), mochila=True, olhar=(-.5, .1))
-    B.boneco(0, 2, 'feliz', vazio((0, -.1, -.35), (0, .04, 0), 1.0), mochila=True)
+    B.boneco(1, 0, 'feliz', vazio((-.95, 1.5, 1.25), (0, 0, -.12), .92), olhar=(.35, 0), esquerda='cima', direita='normal')
+    B.boneco(2, 1, 'normal', vazio((1.0, 1.35, .95), (0, 0, .22), .95), olhar=(-.5, .1))
+    B.boneco(0, 2, 'feliz', vazio((0, -.1, -.35), (0, .04, 0), 1.0))
     # marca do trilho pintada na pedra
     bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); cam = Vector((0, -20, 1.0)); cr, vm = material('tinta', '#f5eddc', .9, .4, 14), material('tintav', '#d6352f', .9, .4, 14)
     def pinta(x, z):
