@@ -95,3 +95,11 @@ aside { max-width:860px; margin:12px auto; padding:10px 18px; animation:entra .4
 @keyframes cai { to { transform:translateY(105vh) rotate(720deg); } }
 @media (max-width:600px) { .grelha { gap:8px; } .plantel .ficha { min-width:0; font-size:.75em; } .plantel .monstro { width:34px; } }
 @media (prefers-reduced-motion:reduce) { *:not(.tempo i) { animation:none !important; } }
+
+/* início em passos */
+.inicio .cartao { padding:18px 12px; }
+.inicio .cartao > button { display:block; margin:10px auto; min-width:14em; }
+.inicio .cartao > button.discreto, .eu-mesmo button.discreto { min-width:0; }
+button.discreto { background:transparent; box-shadow:none; color:var(--txt); text-decoration:underline; }
+.eu-mesmo { margin:8px 0; } .eu-mesmo strong { display:block; font-size:1.2em; }
+.inicio .galeria { max-width:290px; margin:6px auto; }

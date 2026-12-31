@@ -234,31 +234,72 @@ function inicio() {
   let id = guarda.ler('pico_id', null);
   if (!id) guarda.por('pico_id', id = Math.random().toString(36).slice(2));
   const p = { monstro: guarda.ler('pico_monstro', 0), acess: guarda.ler('pico_acess', 0) };
-  const code = el('input', { placeholder: 'CÓDIGO', maxLength: 4, className: 'cod', value: new URLSearchParams(location.search).get('sala') || '', ariaLabel: 'Código da sala' });
-  const nome = el('input', { placeholder: 'O teu nome', maxLength: 12, value: guarda.ler('pico_nome', ''), ariaLabel: 'O teu nome' });
-  const previa = el('div', { className: 'previa salta' });
-  const galeria = (campo, n, desenho, rotulo) => {
-    const g = el('div', { className: 'galeria' }, Array.from({ length: n }, (_, i) => botao('', () => { p[campo] = i; pintar(); }, { ariaLabel: rotulo(i) })));
-    g.pintar = () => [...g.children].forEach((b, i) => { b.replaceChildren(desenho(i)); b.className = p[campo] === i ? 'sel' : ''; });
-    return g;
-  };
-  const monstros = galeria('monstro', CORES.length, i => monstro(i), i => 'Monstro ' + (i + 1));
-  const acessorios = galeria('acess', ACESSORIOS.length, i => monstro(p.monstro, i), i => ACESSORIOS[i][0]);
-  const pintar = () => { monstros.pintar(); acessorios.pintar(); previa.replaceChildren(monstro(p.monstro, p.acess)); };
-  pintar();
+  let nome = String(guarda.ler('pico_nome', '')).trim();
+  const link = (new URLSearchParams(location.search).get('sala') || '').trim().toUpperCase().slice(0, 4);
   const perfil = () => {
     SOM.iniciar();
-    guarda.por('pico_nome', nome.value); guarda.por('pico_monstro', p.monstro); guarda.por('pico_acess', p.acess);
-    return { id, nome: nome.value, ...p };
+    guarda.por('pico_nome', nome); guarda.por('pico_monstro', p.monstro); guarda.por('pico_acess', p.acess);
+    return { id, nome, ...p };
   };
-  mostrar(el('section', { className: 'palco inicio' },
-    el('h1', { className: 'logo' }, 'Rumo ao Pico'), el('p', {}, 'O quiz das curiosidades que ficam na cabeça'),
-    el('div', { className: 'cartao' }, previa, nome, monstros, acessorios),
-    el('div', { className: 'cartao' }, el('h2', {}, 'Entrar num jogo'), code, botao('Entrar', () => {
-      if (code.value.trim().length !== 4) return code.focus();
-      entrar(code.value.trim().toUpperCase(), perfil());
-    })),
-    el('div', { className: 'cartao' }, el('h2', {}, 'Criar jogo'),
-      botao('📺 Modo TV', () => { perfil(); criarSala('tv'); }), botao('🍽️ Modo Mesa', () => criarSala('mesa', perfil())))));
+
+  // um passo de cada vez
+  const passo = (titulo, ...filhos) => mostrar(el('section', { className: 'palco entra inicio' },
+    el('h1', { className: 'logo' }, 'Rumo ao Pico'),
+    el('div', { className: 'cartao' }, el('h2', {}, titulo), ...filhos)));
+  const voltar = destino => botao('← Voltar', destino, { className: 'discreto' });
+  const campo = (props, valida, seguir) => {
+    const input = el('input', props);
+    const form = el('form', { onsubmit: e => { e.preventDefault(); const v = input.value.trim(); if (!valida(v)) return input.focus(); seguir(v); } },
+      input, el('button', {}, 'Continuar'));
+    return { input, form };
+  };
+
+  const passoNome = () => {
+    const { input, form } = campo({ placeholder: 'O teu nome', maxLength: 12, value: nome, ariaLabel: 'O teu nome' }, v => v, v => { nome = v; passoBoneco(); });
+    passo('Como te chamas?', form);
+    input.focus();
+  };
+
+  const passoBoneco = () => {
+    const previa = el('div', { className: 'previa salta' });
+    const galeria = (chave, n, desenho, rotulo) => {
+      const g = el('div', { className: 'galeria' }, Array.from({ length: n }, (_, i) => botao('', () => { p[chave] = i; pintar(); }, { ariaLabel: rotulo(i) })));
+      g.pintar = () => [...g.children].forEach((b, i) => { b.replaceChildren(desenho(i)); b.className = p[chave] === i ? 'sel' : ''; });
+      return g;
+    };
+    const monstros = galeria('monstro', CORES.length, i => monstro(i), i => 'Monstro ' + (i + 1));
+    const acessorios = galeria('acess', ACESSORIOS.length, i => monstro(p.monstro, i), i => ACESSORIOS[i][0]);
+    const pintar = () => { monstros.pintar(); acessorios.pintar(); previa.replaceChildren(monstro(p.monstro, p.acess)); };
+    pintar();
+    passo('Escolhe o teu boneco', previa, monstros, acessorios, botao('Continuar', () => { perfil(); destino(); }), voltar(passoNome));
+  };
+
+  // quem já escolheu nome e boneco vê só o resumo, com a opção de mudar
+  const eu = () => el('div', { className: 'eu-mesmo' }, monstro(p.monstro, p.acess), el('strong', {}, nome),
+    botao('Mudar', passoNome, { className: 'discreto' }));
+
+  const destino = () => {
+    if (link) return passo('Entrar na sala ' + link + '?', eu(),
+      botao('Entrar', () => entrar(link, perfil())),
+      botao('Outra sala ou criar', passoEscolha, { className: 'discreto' }));
+    passoEscolha();
+  };
+  const passoEscolha = () => passo('O que queres fazer?', eu(),
+    botao('🚪 Entrar numa sala', passoCodigo), botao('✨ Criar uma sala', passoCriar));
+  const passoCriar = () => passo('Onde vão jogar?',
+    botao('📺 Modo TV', () => { perfil(); criarSala('tv'); }),
+    el('p', {}, 'Este ecrã mostra o jogo e cada um responde no seu telemóvel.'),
+    botao('🍽️ Modo Mesa', () => criarSala('mesa', perfil())),
+    el('p', {}, 'Só telemóveis. Tu crias a sala e também jogas.'),
+    voltar(passoEscolha));
+  const passoCodigo = () => {
+    const { input, form } = campo({ placeholder: 'CÓDIGO', maxLength: 4, className: 'cod', ariaLabel: 'Código da sala' },
+      v => v.length === 4, v => entrar(v.toUpperCase(), perfil()));
+    passo('Qual é o código da sala?', form, voltar(passoEscolha));
+    input.focus();
+  };
+
+  if (nome) destino(); else passoNome();
 }
+
 inicio();
