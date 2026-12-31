@@ -164,6 +164,7 @@ function criarMotor(sala, historico, guardarHistorico) {
     const n = DURACOES[J.duracao][1];
     for (J.paragem = 0; J.paragem < PARAGENS.length; J.paragem++) {
       J.tema = null; J.ronda = null;
+      for (const j of J.jogadores) j.resp = null; // senão a última resposta passava por voto já feito
       await esperar('paragem', 5);
       J.temas = baralhar(Object.keys(TEMAS)).slice(0, 3);
       await esperar('tema', 10, todos('voto'));

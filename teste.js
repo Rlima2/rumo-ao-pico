@@ -27,4 +27,19 @@ const imagens = ['trio', 'bau', 'bandeira'].map(x => `arte/${x}.webp`);
 A.CORES.forEach((_, i) => A.ACESSORIOS.forEach((_, a) => Object.keys(A.HUMORES).forEach(h => imagens.push(A.fonteMonstro(i, a, h)))));
 for (const c of ['praia', 'floresta', 'gruta', 'pico', 'final']) imagens.push(`arte/${c}-l.webp`, `arte/${c}-r.webp`);
 assert.deepStrictEqual(imagens.filter(f => !fs.existsSync(f)), [], 'imagens em falta');
-console.log('ok', Object.fromEntries(Object.entries(banco).map(([k, v]) => [k, v.length])), Object.values(banco).reduce((s, v) => s + v.length, 0));
+// partida inteira só com o motor: em todas as paragens dá para votar e o tema votado é o que sai
+const motorTeste = new Function('document', 'location', ['p-escolha.js', 'p-outras.js', 'p-mais.js', 'arte.js', 'jogo.js', 'motor.js'].map(ler).join('\n').replace(/if \(typeof module[^\n]*/, '') + '\nreturn criarMotor')({ getElementById() {} }, { search: '?rapido=100' });
+const votos = [], conn = { send(m) {
+  const { fase, seq, temas, tema, ronda } = m.s, eu = m.s.jogadores[0];
+  if (fase === 'tema' && !votos.some(v => v.seq === seq)) {
+    assert(!eu.feito, 'já aparece como tendo votado, na paragem ' + (m.s.paragem + 1));
+    votos.push({ seq, tema: temas[1] }); setTimeout(() => motor.receber(conn, { t: 'acao', seq, v: 1 }));
+  }
+  if (fase === 'intro' && tema) assert.strictEqual(tema, votos.at(-1).tema);
+  if (fase === 'pergunta' && !eu.feito) setTimeout(() => motor.receber(conn, { t: 'acao', seq, v: ronda === 'ordem' ? [0, 1, 2, 3] : 0 }));
+  if (fase === 'fim') { assert.strictEqual(votos.length, 3); fimTeste(); }
+} };
+const motor = motorTeste({ code: 'AAAA', modo: 'tv', ecra() {} }, [], () => {});
+motor.receber(conn, { t: 'entrar', id: 'a', nome: 'Ana', monstro: 0, acess: 0 });
+const fimTeste = () => console.log('ok', Object.fromEntries(Object.entries(banco).map(([k, v]) => [k, v.length])), Object.values(banco).reduce((s, v) => s + v.length, 0));
+motor.jogar();

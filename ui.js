@@ -18,7 +18,7 @@ const botao = (texto, onclick, extra = {}) => el('button', { onclick, ...extra }
 // vista: 'tv' (só mostra), 'comando' (só joga), 'mesa' (mostra e joga)
 function desenhar(s, vista, meu = {}) {
   const eu = s.jogadores.find(j => j.pid === meu.eu);
-  const chave = [s.fase, s.seq, meu.cortar?.length, eu?.feito].join();
+  const chave = [s.fase, s.seq, meu.cortar?.length, eu?.feito, s.fase === 'tema' && eu?.feito && faltaVotar(s)].join();
   cenario(s.fase === 'sala' ? 'praia' : s.fase === 'fim' ? 'final' : PARAGENS[s.paragem]?.[1] || 'pico');
   if (s.fase !== faseVista) { som(s, vista, eu); faseVista = s.fase; }
   if (chave === chaveVista) return s.fase === 'sala' ? atualizarSala(s) : app.querySelector('.plantel')?.replaceWith(plantel(s, meu));
@@ -82,6 +82,7 @@ function som(s, vista, eu) {
   if (s.fase === 'intro' && s.ronda === 'piramide') SOM.musica(true);
 }
 
+const faltaVotar = s => s.jogadores.filter(j => j.on && !j.feito).map(j => j.nome).join(', ');
 const espera = texto => el('p', { className: 'espera' }, texto);
 
 const CENAS = {
@@ -108,7 +109,7 @@ const CENAS = {
   paragem: s => titulo(['🏖️', '🌲', '🕯️'][s.paragem], PARAGENS[s.paragem][0], 'Paragem ' + (s.paragem + 1) + ' de ' + PARAGENS.length),
   tema: (s, vista, meu, eu) => [el('p', { className: 'cab' }, '⚡ Votação do tema'), el('h1', {}, 'Escolham o tema'), el('div', { className: 'grelha temas' }, s.temas.map((t, i) =>
     botao([el('i', { className: 'icone-tema' }, TEMAS[t][1]), el('span', {}, TEMAS[t][0])], () => enviarAcao(s.seq, i), { className: 'op c' + i, disabled: !eu || eu.feito }))),
-    vista === 'tv' ? espera('Votem no telemóvel!') : eu?.feito && espera('Voto enviado!')],
+    vista === 'tv' ? espera('Votem no telemóvel!') : eu?.feito && espera('Voto enviado! Falta votar: ' + faltaVotar(s))],
   sabotagem(s, vista, meu, eu) {
     const t = titulo('😈', 'Sabotagem!', 'O tema é ' + TEMAS[s.tema][0] + '. Quem queres atrapalhar?');
     if (!eu || eu.feito) return [t, espera(eu ? 'Ataque preparado…' : 'Escolham no telemóvel!')];
