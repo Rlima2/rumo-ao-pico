@@ -59,7 +59,7 @@ function cronometro(s) {
   c.setAttribute('role', 'timer'); c.append(n, leitura ? el('small', {}, 'A seguir') : '');
   return c;
 }
-// Verdade ou Treta: a maré sobe no ecrã enquanto os pontos descem
+// Verdadeiro ou Falso: a maré sobe no ecrã enquanto os pontos descem
 const mare = s => s.ronda === 'vf' && s.fase === 'pergunta' ? el('div', { className: 'mare', style: `animation-duration:${s.dur}ms;animation-delay:${s.resto - s.dur}ms` }) : null;
 
 function topo(s, vista) {

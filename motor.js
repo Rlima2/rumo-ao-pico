@@ -92,7 +92,7 @@ function criarMotor(sala, historico, guardarHistorico) {
     guardarHistorico(historico);
     if (tipo === 'quem') return { ...it, ops: [], certa: null, sabia: null };
     if (tipo === 'ord') { const ops = baralhar(it.ops); return { ...it, ops, certa: it.ops.map(o => ops.indexOf(o)), sabia: it.sabia }; }
-    const ops = tipo === 'vf' ? ['Verdade', 'Treta'] : baralhar(it.ops);
+    const ops = tipo === 'vf' ? ['Verdadeiro', 'Falso'] : baralhar(it.ops);
     return { ...it, ops, certa: ops.indexOf(it.ops[0]) };
   }
   const acertou = j => j.resp && (Array.isArray(J.q.certa) ? J.q.certa.every((x, i) => j.resp.v[i] === x) : j.resp.v === J.q.certa);
