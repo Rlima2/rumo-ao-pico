@@ -267,28 +267,43 @@ function inicio() {
     return { id, nome, ...p };
   };
 
-  // um passo de cada vez
+  // um cartão de cada vez, ao centro: criar ou entrar, depois o modo ou o código, e no fim o boneco
   const passo = (titulo, ...filhos) => mostrar(el('section', { className: 'palco entra inicio' },
-    el('h1', { className: 'logo' }, 'Rumo ao Pico'),
-    el('div', { className: 'cartao' }, el('h2', {}, titulo), ...filhos)));
+    el('div', { className: 'cartao' }, titulo && el('h2', {}, titulo), ...filhos)));
   const voltar = destino => botao('← Voltar', destino, { className: 'discreto' });
-  const campo = (props, valida, seguir) => {
-    const input = el('input', props);
-    const form = el('form', { onsubmit: e => { e.preventDefault(); const v = input.value.trim(); if (!valida(v)) return input.focus(); seguir(v); } },
-      input, el('button', {}, 'Continuar'));
-    return { input, form };
+
+  const passoInicio = () => passo(null,
+    el('div', { className: 'bando' }, [0, 1, 2, 3, 6].map((i, n) => monstro(i, [4, 2, 0, 3, 1][n]))),
+    el('h1', { className: 'logo' }, 'Rumo ao Pico'), el('p', {}, 'O quiz das curiosidades que ficam na cabeça'),
+    botao('🎮 Criar jogo', passoModo), botao('📱 Entrar num jogo', passoCodigo));
+
+  const passoModo = () => {
+    const modo = (titulo, texto, ir) => el('button', { className: 'modo', onclick: ir }, el('b', {}, titulo), el('small', {}, texto));
+    passo('Como vão jogar?',
+      modo('📺 Modo TV', 'Este ecrã (PC ou TV) mostra o jogo. Cada jogador usa o telemóvel como comando.', () => { SOM.iniciar(); criarSala('tv'); }),
+      modo('🍽️ Modo Mesa', 'Só telemóveis. Este telemóvel cria a sala e também joga.', () => passoBoneco(() => criarSala('mesa', perfil()), passoModo)),
+      voltar(passoInicio));
   };
 
-  const passoNome = () => {
-    const { input, form } = campo({ placeholder: 'O teu nome', maxLength: 12, value: nome, ariaLabel: 'O teu nome' }, v => v, v => { nome = v; passoBoneco(); });
-    passo('Como te chamas?', form);
+  const passoCodigo = () => {
+    const input = el('input', { placeholder: 'CÓDIGO', maxLength: 4, className: 'cod', ariaLabel: 'Código da sala' });
+    passo('Entrar na sala', el('p', {}, 'Escreve o código de 4 letras que aparece no ecrã da sala.'),
+      el('form', { onsubmit: e => {
+        e.preventDefault();
+        const code = input.value.trim().toUpperCase();
+        if (code.length !== 4) return input.focus();
+        passoBoneco(() => entrar(code, perfil()), passoCodigo);
+      } }, input, el('button', {}, 'Ligar')),
+      voltar(passoInicio));
     input.focus();
   };
 
-  const passoBoneco = () => {
+  const passoBoneco = (seguir, anterior) => {
     const previa = el('div', { className: 'previa salta' });
+    const input = el('input', { placeholder: 'O teu nome', maxLength: 12, value: nome, ariaLabel: 'O teu nome' });
     const galeria = (chave, n, desenho, rotulo) => {
-      const g = el('div', { className: 'galeria' }, Array.from({ length: n }, (_, i) => botao('', () => { p[chave] = i; pintar(); }, { ariaLabel: rotulo(i) })));
+      const g = el('div', { className: 'galeria g-' + chave }, Array.from({ length: n }, (_, i) =>
+        botao('', () => { p[chave] = i; pintar(); }, { type: 'button', ariaLabel: rotulo(i) })));
       g.pintar = () => [...g.children].forEach((b, i) => { b.replaceChildren(desenho(i)); b.className = p[chave] === i ? 'sel' : ''; });
       return g;
     };
@@ -296,35 +311,17 @@ function inicio() {
     const acessorios = galeria('acess', ACESSORIOS.length, i => monstro(p.monstro, i), i => ACESSORIOS[i][0]);
     const pintar = () => { monstros.pintar(); acessorios.pintar(); previa.replaceChildren(monstro(p.monstro, p.acess)); };
     pintar();
-    passo('Escolhe o teu boneco', previa, monstros, acessorios, botao('Continuar', () => { perfil(); destino(); }), voltar(passoNome));
+    passo(null, el('form', { onsubmit: e => {
+      e.preventDefault();
+      nome = input.value.trim();
+      if (!nome) return input.focus();
+      seguir();
+    } }, previa, input, el('h3', {}, 'Boneco'), monstros, el('h3', {}, 'Acessório'), acessorios, el('button', { className: 'pronto' }, 'Pronto!')),
+      voltar(anterior));
+    if (!nome) input.focus();
   };
 
-  // quem já escolheu nome e boneco vê só o resumo, com a opção de mudar
-  const eu = () => el('div', { className: 'eu-mesmo' }, monstro(p.monstro, p.acess), el('strong', {}, nome),
-    botao('Mudar', passoNome, { className: 'discreto' }));
-
-  const destino = () => {
-    if (link) return passo('Entrar na sala ' + link + '?', eu(),
-      botao('Entrar', () => entrar(link, perfil())),
-      botao('Outra sala ou criar', passoEscolha, { className: 'discreto' }));
-    passoEscolha();
-  };
-  const passoEscolha = () => passo('O que queres fazer?', eu(),
-    botao('🚪 Entrar numa sala', passoCodigo), botao('✨ Criar uma sala', passoCriar));
-  const passoCriar = () => passo('Onde vão jogar?',
-    botao('📺 Modo TV', () => { perfil(); criarSala('tv'); }),
-    el('p', {}, 'Este ecrã mostra o jogo e cada um responde no seu telemóvel.'),
-    botao('🍽️ Modo Mesa', () => criarSala('mesa', perfil())),
-    el('p', {}, 'Só telemóveis. Tu crias a sala e também jogas.'),
-    voltar(passoEscolha));
-  const passoCodigo = () => {
-    const { input, form } = campo({ placeholder: 'CÓDIGO', maxLength: 4, className: 'cod', ariaLabel: 'Código da sala' },
-      v => v.length === 4, v => entrar(v.toUpperCase(), perfil()));
-    passo('Qual é o código da sala?', form, voltar(passoEscolha));
-    input.focus();
-  };
-
-  if (nome) destino(); else passoNome();
+  if (link) passoBoneco(() => entrar(link, perfil()), passoInicio); else passoInicio();
 }
 
 inicio();

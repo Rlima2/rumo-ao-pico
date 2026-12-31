@@ -96,13 +96,20 @@ aside { max-width:860px; margin:12px auto; padding:10px 18px; animation:entra .4
 @media (max-width:600px) { .grelha { gap:8px; } .plantel .ficha { min-width:0; font-size:.75em; } .plantel .monstro { width:34px; } }
 @media (prefers-reduced-motion:reduce) { *:not(.tempo i) { animation:none !important; } }
 
-/* início em passos */
-.inicio .cartao { padding:18px 12px; }
-.inicio .cartao > button { display:block; margin:10px auto; min-width:14em; }
-.inicio .cartao > button.discreto, .eu-mesmo button.discreto { min-width:0; }
+/* início: um cartão ao centro do ecrã */
+main:has(> .inicio) { min-height:100dvh; display:flex; flex-direction:column; justify-content:center; }
+.inicio .cartao { max-width:460px; width:100%; margin:auto; padding:14px 16px; }
+.inicio .cartao > button { display:block; width:100%; margin:10px 0; }
+.inicio button.discreto { display:inline-block; width:auto; min-width:0; }
 button.discreto { background:transparent; box-shadow:none; color:var(--txt); text-decoration:underline; }
-.eu-mesmo { margin:8px 0; } .eu-mesmo strong { display:block; font-size:1.2em; }
-.inicio .galeria { max-width:290px; margin:6px auto; }
+.bando { display:flex; justify-content:center; gap:6px; } .bando .monstro { width:52px; margin:0; }
+button.modo { text-align:left; } .modo b { display:block; } .modo small { display:block; font-size:.75em; font-weight:600; }
+.inicio .logo { font-size:clamp(28px,7vw,40px); }
+.inicio h3 { margin:6px 0 0; font-size:.7em; text-transform:uppercase; letter-spacing:.1em; opacity:.8; }
+.inicio .previa .monstro { width:clamp(64px,11vh,110px); }
+.inicio .galeria { display:grid; gap:6px; margin:4px auto; width:100%; max-width:340px; } .inicio .g-monstro { grid-template-columns:repeat(4,1fr); } .inicio .g-acess { grid-template-columns:repeat(7,1fr); }
+.inicio .galeria button { margin:0; padding:4px; } .inicio .galeria .monstro { width:100%; max-width:44px; } .inicio .g-acess .monstro { max-width:36px; }
+.inicio .pronto { width:100%; margin:10px 0 0; }
 
 /* sala em duas colunas num ecrã largo */
 .sala-cols { display:grid; gap:24px; align-items:start; }
@@ -128,3 +135,35 @@ main:has(> .eco) { display:flex; flex-direction:column; min-height:100dvh; }
 .eco .monstro { width:76px; margin:0; flex:none; }
 .eco p { position:relative; margin:0 0 22px; padding:10px 16px; border-radius:18px; background:#fff; color:#1b1b3a; animation:entra .3s; }
 .eco p::before { content:""; position:absolute; left:-8px; bottom:10px; border:8px solid transparent; border-right-color:#fff; border-left:0; }
+
+/* TV: o conteúdo preenche o ecrã, para se ler do sofá */
+body:has(.palco.tv:not(.inicio)) { font-size:clamp(16px,min(2vw,3.3vh),44px); }
+main:has(> .palco.tv) { max-width:96vw; min-height:100dvh; display:flex; flex-direction:column; }
+.palco.tv { flex:1; display:flex; flex-direction:column; justify-content:center; }
+.tv h1 { font-size:2.4em; } .tv h2 { font-size:1.7em; } .tv .icone { font-size:20vh; line-height:1.15; }
+.tv .grelha { grid-template-columns:1fr 1fr; width:100%; max-width:none; }
+.tv .grelha > * { min-height:2.6em; }
+.tv .enunciado, .tv aside { max-width:none; }
+.tv .emojis { font-size:18vh; }
+.tv .grelha button:disabled, .tv .lobby button:disabled { opacity:1; }
+.tv ~ .plantel .monstro, .tv .lobby .monstro { width:min(6vw,11vh); }
+.tv .placar { width:60%; max-width:none; }
+.tv .qr { width:min(18vw,26vh); }
+.tv .codigo, .tv .sala-cols .codigo { font-size:min(8vw,11vh); line-height:1.1; }
+.tv:has(.sala-cols) .logo { font-size:min(4vw,7vh); margin:0; }
+.tv .sala-cols .cartao { padding:1vh 1vw; margin:0; }
+.tv .podio .p0 { height:30vh; } .tv .podio .p1 { height:26vh; } .tv .podio .p2 { height:23vh; } .tv .podio .monstro { width:min(7vw,12vh); }
+/* na Pirâmide a pergunta fica à esquerda e a subida à direita */
+.palco.tv:has(> .piramide):has(> .grelha, > .podio) { display:grid; grid-template-columns:3fr 2fr; column-gap:3vw; align-content:center; }
+.palco.tv:has(> .piramide):has(> .grelha, > .podio) > * { grid-column:1; }
+.palco.tv:has(> .piramide):has(> .grelha, > .podio) > .piramide { grid-column:2; grid-row:1 / span 7; align-self:center; width:100%; }
+.tv .piramide .andar { min-height:8vh; } .tv .piramide .monstro { width:min(4vw,7vh); margin-top:-2vh; }
+
+/* telemóvel no Modo Mesa: Começar sempre à vista e Pirâmide mais baixa */
+@media (max-width:600px) {
+  .mesa .sala-cols .grande { position:fixed; left:12px; right:12px; bottom:10px; z-index:5; margin:0; }
+  main:has(.mesa .sala-cols .grande) { padding-bottom:90px; }
+  .mesa .piramide { margin:6px auto; } .mesa .piramide .andar { min-height:30px; } .mesa .piramide .andar span { display:none; }
+  .mesa .piramide .monstro { width:30px; margin-top:-8px; }
+  .mesa:has(> .piramide) .grelha > .op { min-height:8vh; } .mesa:has(> .piramide) .op span::before { font-size:1em; }
+}
