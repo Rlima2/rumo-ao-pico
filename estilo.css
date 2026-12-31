@@ -38,7 +38,13 @@ nav .feito { opacity:.9; } nav .aqui { opacity:1; background:var(--sol); color:#
 .convite { display:inline-flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:20px; padding:14px 24px; }
 .qr { width:min(46vw,190px); image-rendering:pixelated; border-radius:12px; }
 .codigo { font:900 clamp(44px,7vw,90px)/1 ui-monospace,monospace; letter-spacing:.15em; color:var(--sol); }
-.monstro { width:clamp(44px,5vw,72px); aspect-ratio:12/11; shape-rendering:crispEdges; display:block; margin:auto; }
+.monstro { width:clamp(48px,4.8vw,68px); aspect-ratio:10/13; display:block; margin:-6px auto 0; overflow:visible; }
+@media (prefers-reduced-motion:no-preference) {
+  .monstro .bicho { animation:folego 2.6s ease-in-out infinite; transform-origin:50px 108px; }
+  .monstro .olhos { animation:pisca 4.5s infinite; transform-box:fill-box; transform-origin:center; }
+}
+@keyframes folego { 50% { transform:scale(1.03,.97); } }
+@keyframes pisca { 0%,94%,100% { transform:scaleY(1); } 97% { transform:scaleY(.1); } }
 .previa .monstro { width:120px; }
 .galeria button { background:var(--vidro); box-shadow:none; padding:6px; margin:3px; } .galeria .monstro { width:44px; }
 .lobby,.plantel { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:12px 0; align-items:flex-end; }
@@ -71,8 +77,8 @@ aside { max-width:860px; margin:12px auto; padding:10px 18px; animation:entra .4
 .placar li { display:flex; align-items:center; gap:14px; padding:4px 16px; margin:6px 0; animation:entra .4s both; } .placar .monstro { margin:0; width:48px; } .placar em { margin-left:auto; font-style:normal; color:var(--sol); }
 .piramide { max-width:760px; margin:14px auto; }
 .andar { margin:3px auto; min-height:52px; display:flex; justify-content:center; align-items:flex-end; gap:8px; position:relative; border-radius:8px; background:linear-gradient(#e0a458,#a4662b); box-shadow:inset 0 -5px 0 rgba(0,0,0,.25); }
-.andar small { position:absolute; left:8px; bottom:4px; } .andar .monstro { width:40px; animation:salta .8s; } .andar span { font-size:.6em; display:block; line-height:1; padding-bottom:3px; }
-.tv .piramide .andar { min-height:44px; } .tv .piramide .monstro { width:32px; }
+.andar small { position:absolute; left:8px; bottom:4px; } .andar .monstro { width:48px; margin-top:-14px; animation:salta .8s; } .andar span { font-size:.6em; display:block; line-height:1; padding-bottom:3px; }
+.tv .piramide .andar { min-height:44px; } .tv .piramide .monstro { width:44px; margin-top:-16px; }
 .podio { display:flex; justify-content:center; align-items:flex-end; gap:10px; }
 .podio div { min-width:100px; display:flex; flex-direction:column; justify-content:flex-end; background:var(--vidro); border-radius:14px 14px 0 0; padding:8px; }
 .podio .p0 { height:190px; background:rgba(255,207,77,.35); } .podio .p1 { height:160px; } .podio .p2 { height:140px; }
