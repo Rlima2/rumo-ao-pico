@@ -50,12 +50,13 @@ const percurso = s => el('nav', { ariaLabel: 'Percurso' }, ETAPAS.map(([n, d], i
 
 /* ---------- GameTimer: mostra o tempo que o anfitrião enviou ---------- */
 function cronometro(s) {
-  if (!['pergunta', 'tema', 'sabotagem', 'aposta'].includes(s.fase)) return null;
-  const c = svg('cronometro' + (s.ronda === 'vf' && s.fase === 'pergunta' ? ' agua' : ''), '0 0 100 100', `<circle class="pista" cx="50" cy="50" r="43"/><circle class="arco" cx="50" cy="50" r="43" pathLength="100" style="animation-duration:${s.dur}ms;animation-delay:${s.resto - s.dur}ms"/>`);
+  if (s.fase === 'sala' || s.fase === 'fim') return null;
+  const leitura = !['pergunta', 'tema', 'sabotagem', 'aposta'].includes(s.fase); // só conta até avançar: sem alarme
+  const c = svg('cronometro' + (s.ronda === 'vf' && s.fase === 'pergunta' ? ' agua' : leitura ? ' leitura' : ''), '0 0 100 100', `<circle class="pista" cx="50" cy="50" r="43"/><circle class="arco" cx="50" cy="50" r="43" pathLength="100" style="animation-duration:${s.dur}ms;animation-delay:${s.resto - s.dur}ms"/>`);
   const n = el('b', {}), ate = Date.now() + s.resto;
-  const contar = () => { const f = Math.max(0, Math.ceil((ate - Date.now()) / 1000)); n.textContent = f; c.classList.toggle('pouco', f <= 5); };
+  const contar = () => { const f = Math.max(0, Math.ceil((ate - Date.now()) / 1000)); n.textContent = f; c.classList.toggle('pouco', !leitura && f <= 5); };
   contar(); relogios.push(setInterval(contar, 200)); // limpar() também para intervalos
-  c.setAttribute('role', 'timer'); c.append(n);
+  c.setAttribute('role', 'timer'); c.append(n, leitura ? el('small', {}, 'A seguir') : '');
   return c;
 }
 // Verdade ou Treta: a maré sobe no ecrã enquanto os pontos descem

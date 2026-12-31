@@ -24,8 +24,8 @@ function desenhar(s, vista, meu = {}) {
   if (chave === chaveVista) return s.fase === 'sala' ? atualizarSala(s) : app.querySelector('.plantel')?.replaceWith(plantel(s, meu));
   limpar(); chaveVista = chave;
   prepararArte(s);
-  // a entrada só se anima num ecrã novo, não quando se responde ou se usa uma ajuda
-  const corpo = el('section', { className: ['palco', vista, 'f-' + s.fase, s.ronda && 'r-' + s.ronda, s.seq !== seqVista && 'entra'].filter(Boolean).join(' ') }, CENAS[s.fase](s, vista, meu, eu));
+  // a entrada só se anima num ecrã novo: responder, usar uma ajuda ou revelar mantém a mesma pergunta à vista
+  const corpo = el('section', { className: ['palco', vista, 'f-' + s.fase, s.ronda && 'r-' + s.ronda, s.seq !== seqVista && s.fase !== 'resposta' && 'entra'].filter(Boolean).join(' ') }, CENAS[s.fase](s, vista, meu, eu));
   seqVista = s.seq;
   // na TV o trio acompanha a viagem, menos quando a Pirâmide ou o pódio precisam do espaço
   const comTrio = vista === 'tv' && s.fase !== 'fim' && s.ronda !== 'piramide';
