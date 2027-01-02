@@ -24,6 +24,7 @@ assert.strictEqual(J.tempoPiramide(1), 15); assert.strictEqual(J.tempoPiramide(3
 // cada boneco, acessório, humor e cenário tem a sua imagem
 const A = new Function('document', ler('arte.js') + 'return { CORES, ACESSORIOS, HUMORES, fonteMonstro }')({ getElementById() {} });
 const imagens = ['trio', 'bau', 'bandeira', 'gelo', 'nevoa', 'logo'].map(x => `arte/${x}.webp`);
+imagens.push('arte/favicon.svg', 'arte/icone-180.png');
 A.CORES.forEach((_, i) => A.ACESSORIOS.forEach((_, a) => Object.keys(A.HUMORES).forEach(h => imagens.push(A.fonteMonstro(i, a, h)))));
 for (const c of ['praia', 'floresta', 'gruta', 'pico', 'final']) imagens.push(`arte/${c}-l.webp`, `arte/${c}-r.webp`);
 assert.deepStrictEqual(imagens.filter(f => !fs.existsSync(f)), [], 'imagens em falta');
