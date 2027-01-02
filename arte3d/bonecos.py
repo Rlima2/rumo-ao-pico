@@ -75,7 +75,7 @@ def boneco(i, acess=0, humor='normal', pai=None, bracos=True, olhar=(0, 0), dire
         poses = {'feliz': 'cima', 'triste': 'baixo'}
         for s, pose in ((1, direita), (-1, esquerda)):
             pose = pose or poses.get(humor, 'normal')
-            pts = {'cima': [(s * .85, -.1, .05), (s * 1.2, -.22, .3), (s * 1.3, -.3, .75)], 'baixo': [(s * .85, -.1, -.1), (s * 1.05, -.2, -.4), (s * .98, -.32, -.68)],
+            pts = {'cima': [(s * .85, -.1, .05), (s * 1.14, -.24, .3), (s * 1.14, -.32, .78)], 'baixo': [(s * .85, -.1, -.1), (s * 1.05, -.2, -.4), (s * .98, -.32, -.68)],
                    'normal': [(s * .88, -.12, -.12), (s * 1.12, -.28, -.3), (s * 1.12, -.5, -.42)], 'anca': [(s * .85, -.1, .02), (s * 1.28, -.15, -.18), (s * .92, -.55, -.42)]}[pose]
             tubo(pts, 1, pe, G, [.17, .165, .17]); esfera(pts[-1], .215, pe, G)
     # olhos
