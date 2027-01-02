@@ -44,7 +44,7 @@ const SOM = {
     }, tensa ? 150 : 220);
   },
   efeito(nome) {
-    const seq = { certo: [72, 76, 79, 84], errado: [55, 50], tic: [84], fanfarra: [67, 72, 76, 79, 76, 84], inicio: [60, 67, 72] }[nome] || [];
+    const seq = { certo: [72, 76, 79, 84], errado: [55, 50], tic: [84], fanfarra: [67, 72, 76, 79, 76, 84], inicio: [60, 67, 72], roubo: [72, 67, 76, 71, 60], estala: [103, 96, 108], parte: [108, 101, 94, 87, 80] }[nome] || [];
     seq.forEach((n, i) => this.nota(n, i * .1, .2, nome === 'errado' ? 'sawtooth' : 'square', .06));
   }
 };

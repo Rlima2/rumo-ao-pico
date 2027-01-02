@@ -13,11 +13,11 @@ function criarMotor(sala, historico, guardarHistorico) {
     const revela = J.fase === 'resposta';
     return {
       modo: J.modo, code: J.code, publico: J.publico, duracao: J.duracao, fase: J.fase, seq: J.seq, paragem: J.paragem, ronda: J.ronda, n: J.n, total: J.total,
-      temas: J.temas, tema: J.tema, dur, resto: Math.max(0, fim - Date.now()),
+      temas: J.temas, tema: J.tema, ataques: J.fase === 'ataques' ? J.ataques : null, dur, resto: Math.max(0, fim - Date.now()),
       q: J.q && ['pergunta', 'resposta', 'aposta'].includes(J.fase)
         ? { texto: J.fase === 'aposta' ? null : J.q.q, pistas: J.q.pistas, ops: J.fase === 'aposta' ? [] : J.q.ops, certa: revela ? J.q.certa : null, sabia: revela ? J.q.sabia : null }
         : null,
-      jogadores: J.jogadores.map(j => ({ pid: j.pid, nome: j.nome, monstro: j.monstro, acess: j.acess, pts: j.pts, andar: j.andar, on: j.on, ajudas: j.ajudas, feito: j.resp != null || j.voto != null, ok: revela ? j.ok : null, ganho: j.ganho, chegada: j.chegada }))
+      jogadores: J.jogadores.map(j => ({ pid: j.pid, nome: j.nome, monstro: j.monstro, acess: j.acess, pts: j.pts, andar: j.andar, on: j.on, ajudas: j.ajudas, feito: j.resp != null || j.voto != null, ok: revela ? j.ok : null, ganho: j.ganho, chegada: j.chegada, efeito: J.fase === 'pergunta' ? j.efeito : null }))
     };
   }
   function enviar() {
@@ -130,7 +130,7 @@ function criarMotor(sala, historico, guardarHistorico) {
     for (const j of J.jogadores) { j.resp = null; j.ganho = 0; }
     await esperar('intro', 5);
     for (J.n = 1; J.n <= quantas; J.n++) {
-      for (const j of J.jogadores) Object.assign(j, { resp: null, ok: null, ganho: 0, cortar: [], corda: false, aposta: null, efeito: efeitoNa === J.n ? j.marcado : null });
+      for (const j of J.jogadores) Object.assign(j, { resp: null, ok: null, ganho: 0, cortar: [], corda: false, aposta: null, efeito: efeitoNa === J.n && j.marcado?.length ? j.marcado : null });
       J.q = preparar(RONDAS[tipo][3]);
       if (tipo === 'tesouro') await esperar('aposta', 8, todos('voto'));
       let t = tipo === 'piramide' ? tempoPiramide(J.n) : RONDAS[tipo][4];
@@ -147,14 +147,18 @@ function criarMotor(sala, historico, guardarHistorico) {
 
   async function sabotar() {
     if (ligados().length < 2) return;
-    for (const j of J.jogadores) { j.ataque = null; j.marcado = null; }
+    for (const j of J.jogadores) { j.ataque = null; j.marcado = []; }
+    J.ataques = [];
     await esperar('sabotagem', 14, todos('voto'));
     for (const j of J.jogadores) {
       if (!j.ataque) continue;
       const { alvo, arma } = j.ataque;
-      if (arma === 'assalto') { const x = Math.min(200, alvo.pts); alvo.pts -= x; j.pts += x; }
-      else alvo.marcado = arma;
+      const x = arma === 'assalto' ? Math.min(200, alvo.pts) : 0;
+      alvo.pts -= x; j.pts += x;
+      if (arma !== 'assalto' && !alvo.marcado.includes(arma)) alvo.marcado.push(arma);
+      J.ataques.push({ de: j.pid, a: alvo.pid, arma, pontos: x });
     }
+    if (J.ataques.length) await esperar('ataques', 5 + J.ataques.length / 2);
   }
 
   async function jogar() {

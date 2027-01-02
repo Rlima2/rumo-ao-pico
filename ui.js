@@ -30,7 +30,7 @@ function desenhar(s, vista, meu = {}) {
   // na TV o trio acompanha a viagem, menos quando a Pirâmide ou o pódio precisam do espaço
   const comTrio = vista === 'tv' && s.fase !== 'fim' && s.ronda !== 'piramide';
   app.className = 'ecra ' + vista + (comTrio ? ' com-trio' : '');
-  app.replaceChildren(...[topo(s, vista), comTrio && trio(), mare(s), corpo, plantel(s, meu), eu && vista !== 'tv' && companheiro(s, eu), meu.efeito && s.fase === 'pergunta' && !eu?.feito ? sabotado(meu.efeito) : null].filter(Boolean));
+  app.replaceChildren(...[topo(s, vista), comTrio && trio(), mare(s), corpo, plantel(s, meu), eu && vista !== 'tv' && companheiro(s, eu), ...(meu.efeito && s.fase === 'pergunta' && !eu?.feito ? meu.efeito.map(x => x === 'gelo' ? gelo() : nevoeiro()) : [])].filter(Boolean));
 }
 
 // o boneco de quem joga acompanha o telemóvel e reage ao que acontece
@@ -43,6 +43,7 @@ function companheiro(s, eu) {
     intro: 'Atenção, que vem aí outra ronda.',
     tema: eu.feito ? 'Voto feito!' : 'Que tema te dá mais jeito?',
     sabotagem: eu.feito ? 'Hehehe…' : 'Quem vamos atrapalhar?',
+    ataques: s.ataques?.some(x => x.a === eu.pid) ? 'Isto não fica assim!' : s.ataques?.some(x => x.de === eu.pid) ? 'Hehehe… apanhei!' : 'Escapámos desta!',
     aposta: eu.feito ? 'Está apostado!' : 'Quanto arriscamos?',
     pergunta: eu.feito ? 'Já está. Figas!' : um(['Depressa, qual é?', 'Tu consegues!', 'Pensa bem…']),
     resposta: eu.ok ? um(['Boa!', 'Na mouche!', 'Somos os maiores!']) : um(['Ai…', 'Essa escapou.', 'À próxima é nossa!']),
@@ -77,6 +78,7 @@ function som(s, vista, eu) {
   if (vista === 'comando') return;
   if (s.fase === 'resposta') SOM.efeito(!eu || eu.ok ? 'certo' : 'errado');
   else if (s.fase === 'fim') { SOM.efeito('fanfarra'); confetes(); }
+  else if (s.fase === 'ataques') SOM.efeito('roubo');
   else if (s.fase === 'paragem' || s.fase === 'intro') SOM.efeito('inicio');
   if (s.fase === 'paragem') SOM.musica(false);
   if (s.fase === 'intro' && s.ronda === 'piramide') SOM.musica(true);
@@ -124,6 +126,7 @@ const CENAS = {
     });
     return [t, alvos, zona];
   },
+  ataques: s => [el('h1', {}, 'Ataques!'), ataques(s)],
   intro: s => [titulo(RONDAS[s.ronda][1], RONDAS[s.ronda][0], RONDAS[s.ronda][2]), s.ronda === 'piramide' ? piramide(s) : null],
   aposta: (s, vista, meu, eu) => [el('p', { className: 'cab' }, '💰 Bónus: O Tesouro'), adereco('bau'), el('h1', {}, 'Quanto apostas?'), el('p', {}, 'Pergunta ' + s.n + ' de ' + s.total),
     !eu ? espera('Apostem no telemóvel!') : eu.feito ? espera('Aposta feita!') : el('div', { className: 'grelha apostas' }, [100, 300, 500].map(v => botao(v + ' pts', () => enviarAcao(s.seq, v))))],
@@ -185,14 +188,6 @@ function revelarLetras(alvo, texto, s) {
   const chars = [...texto], posicoes = baralhar(chars.map((_, i) => i).filter(i => /[\p{L}\p{N}]/u.test(chars[i])));
   const escondido = chars.map(c => (/[\p{L}\p{N}]/u.test(c) ? '_' : c));
   posicoes.forEach((p, n) => relogios.push(setTimeout(() => { escondido[p] = chars[p]; alvo.textContent = escondido.join(''); }, Math.max(0, (n + 1) / posicoes.length * s.dur * .75 - (s.dur - s.resto)))));
-}
-
-function sabotado(efeito) {
-  let toques = efeito === 'gelo' ? 10 : 8;
-  const n = el('b', {}, toques);
-  const d = el('button', { className: 'efeito ' + efeito }, el('span', {}, efeito === 'gelo' ? '🧊 Congelaram-te! Parte o gelo.' : '🌫️ Nevoeiro! Toca para o afastar.'), n);
-  d.onclick = () => { n.textContent = --toques; d.style.opacity = .4 + toques / 16; if (!toques) d.remove(); };
-  return d;
 }
 
 /* ---------- ligação ---------- */

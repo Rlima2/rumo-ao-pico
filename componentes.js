@@ -71,13 +71,13 @@ function topo(s, vista) {
 /* ---------- PlayerCard ---------- */
 const contaJogadores = s => s.jogadores.length + (s.jogadores.length === 1 ? ' jogador' : ' jogadores');
 function plantel(s, meu) {
-  if (['sala', 'fim', 'placar'].includes(s.fase) || s.ronda === 'piramide' && s.fase !== 'intro') return el('div', { className: 'plantel' });
+  if (['sala', 'fim', 'placar', 'ataques'].includes(s.fase) || s.ronda === 'piramide' && s.fase !== 'intro') return el('div', { className: 'plantel' });
   const responde = s.fase === 'pergunta' || s.fase === 'tema';
   return el('div', { className: 'plantel' + (s.jogadores.length > 4 ? ' muitos' : '') }, s.jogadores.map(j => {
     const revela = s.fase === 'resposta';
     return el('div', { className: ['ficha', j.pid === meu.eu && 'eu', !j.on && 'fora', responde && j.feito && 'pronta', revela && (j.ok ? 'salta' : 'treme')].filter(Boolean).join(' ') },
       monstro(j.monstro, j.acess, revela ? (j.ok ? 'feliz' : 'triste') : 'normal'),
-      el('div', {}, el('span', {}, j.nome), el('small', {}, !j.on ? 'sem ligação' : responde ? (j.feito ? '✔' : '…') : [j.pts + ' pts', j.ganho ? el('em', { className: j.ganho > 0 ? 'mais' : 'menos' }, ` ${j.ganho > 0 ? '+' : ''}${j.ganho}`) : null])));
+      el('div', {}, el('span', {}, j.nome), el('small', {}, !j.on ? 'sem ligação' : responde ? (j.feito ? '✔' : j.efeito ? j.efeito.map(x => ATAQUES[x][0]).join('') : '…') : [j.pts + ' pts', j.ganho ? el('em', { className: j.ganho > 0 ? 'mais' : 'menos' }, ` ${j.ganho > 0 ? '+' : ''}${j.ganho}`) : null])));
   }));
 }
 
@@ -100,3 +100,75 @@ const podio = c => el('div', { className: 'podio' }, adereco('bandeira'), [1, 0,
 
 const titulo = (icone, texto, sub) => [el('div', { className: 'icone' }, icone), el('h1', {}, texto), sub && el('p', { className: 'sub' }, sub)];
 const compridas = ops => ops.some(o => o.length > 26) ? ' compridas' : '';
+
+/* ---------- Ataques: quem fez o quê a quem, e o que a vítima tem de desfazer ---------- */
+const ATAQUES = {
+  assalto: ['🦝', (de, a, pts) => pts ? `${de} roubou ${pts} pts a ${a}` : `${de} tentou roubar ${a}, mas não havia pontos`],
+  gelo: ['🧊', (de, a) => `${de} vai congelar ${a}`],
+  nevoeiro: ['🌫️', (de, a) => `${de} vai cobrir ${a} de nevoeiro`]
+};
+function ataques(s) {
+  const quem = pid => s.jogadores.find(j => j.pid === pid);
+  return el('ul', { className: 'ataques' + (s.ataques.length > 3 ? ' muitos' : '') }, s.ataques.map((x, i) => {
+    const de = quem(x.de), a = quem(x.a);
+    return el('li', { className: x.arma, style: `--n:${i}` }, el('div', { className: 'duelo' }, monstro(de.monstro, de.acess, 'feliz'),
+      el('span', { className: 'seta' }, el('i', {}, x.pontos ? '💰' : x.arma === 'nevoeiro' ? el('img', { src: 'arte/nevoa.webp', alt: '' }) : ATAQUES[x.arma][0]), x.pontos ? el('b', {}, '−' + x.pontos) : null), monstro(a.monstro, a.acess, 'triste')),
+    el('p', {}, ATAQUES[x.arma][1](de.nome, a.nome, x.pontos)));
+  }));
+}
+
+// devolve a posição do toque no ecrã; com o teclado não há posição e serve um resto ao acaso
+const alvoDoToque = (e, restos) => { const r = restos[Math.floor(Math.random() * restos.length)]; return e.detail ? [e.clientX, e.clientY] : [r.x, r.y]; };
+const maisPerto = (restos, [x, y]) => [...restos].sort((a, b) => Math.hypot(a.x - x, a.y - y) - Math.hypot(b.x - x, b.y - y));
+
+// a parede de gelo é cortada em cacos: cada pancada deita abaixo os que estão perto e racha os vizinhos
+function gelo() {
+  const W = innerWidth, H = innerHeight, lado = Math.max(W, H), cel = Math.sqrt(W * H / 48), nx = Math.ceil(W / cel), ny = Math.ceil(H / cel), PANCADAS = 8;
+  const meio = (i, n) => i > 0 && i < n ? (Math.random() - .5) * .7 : 0;
+  const pts = Array.from({ length: ny + 1 }, (_, j) => Array.from({ length: nx + 1 }, (_, i) => [(i + meio(i, nx)) * W / nx, (j + meio(j, ny)) * H / ny]));
+  const tri = [];
+  for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+    const [a, b, c, d] = [pts[j][i], pts[j][i + 1], pts[j + 1][i + 1], pts[j + 1][i]];
+    tri.push(...(Math.random() < .5 ? [[a, b, c], [a, c, d]] : [[a, b, d], [b, c, d]]));
+  }
+  const f = svg('cacos', `0 0 ${W} ${H}`, `<defs><pattern id="gelo" patternUnits="userSpaceOnUse" width="${lado}" height="${lado}"><image href="arte/gelo.webp" width="${lado}" height="${lado}"/></pattern></defs>`
+    + tri.map(t => `<polygon points="${t.map(p => p.map(Math.round).join()).join(' ')}"/>`).join(''));
+  let restos = [...f.querySelectorAll('polygon')].map((no, i) => ({ no, x: (tri[i][0][0] + tri[i][1][0] + tri[i][2][0]) / 3, y: (tri[i][0][1] + tri[i][1][1] + tri[i][2][1]) / 3 }));
+  const quantos = Math.ceil(restos.length / PANCADAS), aviso = el('b', {}, 'Congelaram-te!'), d = el('button', { className: 'efeito gelo' }, f, el('span', { className: 'ordem' }, aviso, el('small', {}, 'Bate no gelo até o partir todo')));
+  d.onclick = e => {
+    const p = alvoDoToque(e, restos), ordem = maisPerto(restos, p);
+    ordem.slice(0, quantos).forEach(c => { c.no.style.setProperty('--dx', (c.x - p[0]) * .6 + 'px'); c.no.style.setProperty('--r', (Math.random() - .5) * 160 + 'deg'); c.no.classList.add('cai'); });
+    restos = ordem.slice(quantos);
+    restos.slice(0, quantos * 2).forEach(c => c.no.classList.add('rachado'));
+    const picareta = el('i', { className: 'picareta', style: `left:${p[0]}px;top:${p[1]}px` }, '⛏️');
+    picareta.onanimationend = () => picareta.remove();
+    d.append(picareta); d.classList.remove('abana'); void d.offsetWidth; d.classList.add('abana');
+    navigator.vibrate?.(restos.length ? 30 : 90); SOM.efeito(restos.length ? 'estala' : 'parte');
+    if (!restos.length) { d.classList.add('acabou'); d.disabled = true; setTimeout(() => d.remove(), 350); }
+  };
+  return d;
+}
+
+// as nuvens fogem do dedo; cada toque (ou Enter) também sopra algumas
+function nevoeiro() {
+  const W = innerWidth, H = innerHeight, cel = Math.sqrt(W * H / 20), nx = Math.ceil(W / cel), ny = Math.ceil(H / cel);
+  let restos = [];
+  const d = el('button', { className: 'efeito nevoeiro' });
+  for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+    const x = (i + .5 + (Math.random() - .5) * .4) * W / nx, y = (j + .5 + (Math.random() - .5) * .4) * H / ny;
+    const no = el('img', { src: 'arte/nevoa.webp', alt: '', draggable: false, style: `left:${x}px;top:${y}px;width:${cel * 2.9}px;--n:${i + j * nx}` });
+    d.append(no); restos.push({ no, x, y });
+  }
+  const total = restos.length;
+  d.append(el('span', { className: 'ordem' }, el('b', {}, 'Nevoeiro!'), el('small', {}, 'Passa o dedo para afastar as nuvens')));
+  const sopra = (lista, x) => {
+    if (!lista.length) return;
+    lista.forEach(c => { c.no.style.setProperty('--dx', (c.x < x ? -1 : 1) * W * .7 + 'px'); c.no.classList.add('foge'); });
+    restos = restos.filter(c => !lista.includes(c));
+    d.style.setProperty('--veu', restos.length / total);
+    if (!restos.length) { d.classList.add('acabou'); d.disabled = true; setTimeout(() => d.remove(), 450); }
+  };
+  d.onpointermove = e => { if (e.pointerType === 'mouse' || e.buttons) sopra(restos.filter(c => Math.hypot(c.x - e.clientX, c.y - e.clientY) < cel * .55), e.clientX); };
+  d.onclick = e => { if (restos.length) { const p = alvoDoToque(e, restos); sopra(maisPerto(restos, p).slice(0, 3), p[0]); } };
+  return d;
+}

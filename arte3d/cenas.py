@@ -312,14 +312,32 @@ def bandeira():
     P = lambda x, z: (x, Y(x + 1.12) - .07, z - .06 * (x + 1.12) / 2.35 - .1 * math.sin((x + 1.12) / 2.35 * 5)); tubo([P(*q) for q in [(-.62, 1.25), (-.35, 1.62), (-.2, 1.5), (.08, 2.02), (.3, 1.65), (.55, 1.25)]], .05, material('tinta', '#f5eddc', .9, .2)); rocha((-1.2, 0, -2.6), (.8, .6, .5), ROCHA(), 3)
     camara((0, -20, .6), (0, 0, .02), orto=6)
 
+def gelo():  # parede de gelo facetada: o jogo corta-a em cacos
+    limpar(1000, 1000, 48, False); r = random.Random(4); n = 11; passo = 9 / n
+    m = material('gelo', '#8fd3ee', .16, .12, 4, .22, h2='#d3f2fb'); v = []
+    for j in range(n + 1):
+        for i in range(n + 1): v.append((-4.5 + (i + r.uniform(-.38, .38)) * passo * (1 if 0 < i < n else 1.2), r.uniform(-.34, .3), -4.5 + (j + r.uniform(-.38, .38)) * passo * (1 if 0 < j < n else 1.2)))
+    fs = []
+    for j in range(n):
+        for i in range(n):
+            a, b, c, d = j * (n + 1) + i, j * (n + 1) + i + 1, (j + 1) * (n + 1) + i + 1, (j + 1) * (n + 1) + i
+            fs += [(a, b, c), (a, c, d)] if r.random() < .5 else [(a, b, d), (b, c, d)]
+    malha('gelo', v, fs, m, liso=False); ar = material('bolha', '#f2fdff', .3, 0, emissao=.35)
+    for _ in range(46): esfera((r.uniform(-4, 4), -.34, r.uniform(-4, 4)), (r.uniform(.02, .07),) * 3, ar, seg=12)
+    s = bpy.context.scene; s.world.node_tree.nodes['Background'].inputs[0].default_value = cor('#a9d8f0'); s.world.node_tree.nodes['Background'].inputs[1].default_value = .42
+    luz('AREA', (-5, -6, 6), 330, '#ffffff', 2); luz('AREA', (6, -4, -3), 130, '#7fb4ff', 3); camara((0, -20, 0), (0, 0, 0), orto=8)
+
+def nevoa():
+    limpar(700, 460, 40); B.luzes_boneco(); nuvem((0, 0, -.2), 1, '#eef1f6', .16, 7); camara((0, -20, .15), (0, 0, .1), orto=4.9)
+
 CENAS = {'praia': praia, 'floresta': floresta, 'gruta': gruta, 'pico': pico, 'final': lambda w, h: pico(w, h, True)}
 if __name__ == '__main__':
     saida, nome = sys.argv[1], sys.argv[2]; rapido = len(sys.argv) > 4
-    if nome in ('trio', 'bau', 'bandeira'): globals()[nome](); 
+    if nome in ('trio', 'bau', 'bandeira', 'gelo', 'nevoa'): globals()[nome](); 
     else:
         w, h = (1920, 1080) if sys.argv[3] == 'l' else (900, 1600); limpar(w, h, 64, False); CENAS[nome](w, h)
     for o in bpy.data.objects:
-        if o.type == 'LIGHT' and nome not in ('trio', 'bau', 'bandeira'): o.visible_glossy = False
+        if o.type == 'LIGHT' and nome not in ('trio', 'bau', 'bandeira', 'gelo', 'nevoa'): o.visible_glossy = False
     s = bpy.context.scene
     if rapido: s.render.resolution_percentage = 45; s.cycles.samples = 16
     gravar(f'{saida}/{nome}-{sys.argv[3]}.png')

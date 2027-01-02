@@ -23,23 +23,41 @@ assert.deepStrictEqual([0, .5, .9].map(J.pontosPistas), [1000, 700, 400]);
 assert.strictEqual(J.tempoPiramide(1), 15); assert.strictEqual(J.tempoPiramide(30), 7);
 // cada boneco, acessório, humor e cenário tem a sua imagem
 const A = new Function('document', ler('arte.js') + 'return { CORES, ACESSORIOS, HUMORES, fonteMonstro }')({ getElementById() {} });
-const imagens = ['trio', 'bau', 'bandeira'].map(x => `arte/${x}.webp`);
+const imagens = ['trio', 'bau', 'bandeira', 'gelo', 'nevoa'].map(x => `arte/${x}.webp`);
 A.CORES.forEach((_, i) => A.ACESSORIOS.forEach((_, a) => Object.keys(A.HUMORES).forEach(h => imagens.push(A.fonteMonstro(i, a, h)))));
 for (const c of ['praia', 'floresta', 'gruta', 'pico', 'final']) imagens.push(`arte/${c}-l.webp`, `arte/${c}-r.webp`);
 assert.deepStrictEqual(imagens.filter(f => !fs.existsSync(f)), [], 'imagens em falta');
 // partida inteira só com o motor: em todas as paragens dá para votar e o tema votado é o que sai
 const motorTeste = new Function('document', 'location', ['p-escolha.js', 'p-outras.js', 'p-mais.js', 'arte.js', 'jogo.js', 'motor.js'].map(ler).join('\n').replace(/if \(typeof module[^\n]*/, '') + '\nreturn criarMotor')({ getElementById() {} }, { search: '?rapido=100' });
-const votos = [], conn = { send(m) {
-  const { fase, seq, temas, tema, ronda } = m.s, eu = m.s.jogadores[0];
-  if (fase === 'tema' && !votos.some(v => v.seq === seq)) {
-    assert(!eu.feito, 'já aparece como tendo votado, na paragem ' + (m.s.paragem + 1));
-    votos.push({ seq, tema: temas[1] }); setTimeout(() => motor.receber(conn, { t: 'acao', seq, v: 1 }));
+const votos = [], roubos = [];
+// a Ana vota e responde; o Rui vota igual e assalta a Ana, e o ecrã tem de dizer quem roubou a quem
+const ligar = jogar => { const conn = { send: m => jogar(m.s, m.s.jogadores.find(j => j.pid === m.eu), v => setTimeout(() => motor.receber(conn, { t: 'acao', seq: m.s.seq, v }))) }; return conn; };
+let pontosAntes;
+const ana = ligar((s, eu, agir) => {
+  if (s.fase === 'tema' && !votos.some(v => v.seq === s.seq)) {
+    assert(!eu.feito, 'já aparece como tendo votado, na paragem ' + (s.paragem + 1));
+    votos.push({ seq: s.seq, tema: s.temas[1] }); agir(1);
   }
-  if (fase === 'intro' && tema) assert.strictEqual(tema, votos.at(-1).tema);
-  if (fase === 'pergunta' && !eu.feito) setTimeout(() => motor.receber(conn, { t: 'acao', seq, v: ronda === 'ordem' ? [0, 1, 2, 3] : 0 }));
-  if (fase === 'fim') { assert.strictEqual(votos.length, 3); fimTeste(); }
-} };
+  if (s.fase === 'sabotagem') { pontosAntes = eu.pts; if (!eu.feito) agir({ alvo: 2, arma: 'gelo' }); }
+  if (s.fase === 'ataques') {
+    const x = Math.min(200, pontosAntes);
+    assert.deepStrictEqual(s.ataques, [{ de: 1, a: 2, arma: 'gelo', pontos: 0 }, { de: 2, a: 1, arma: 'assalto', pontos: x }]);
+    assert.strictEqual(eu.pts, pontosAntes - x); roubos.push(x);
+  }
+  if (s.fase === 'intro' && s.tema) assert.strictEqual(s.tema, votos.at(-1).tema);
+  if (s.fase === 'pergunta' && !eu.feito) agir(s.ronda === 'ordem' ? [0, 1, 2, 3] : 0);
+  if (s.fase === 'fim') { assert.strictEqual(votos.length, 3); assert.strictEqual(roubos.length, 3); assert(gelado >= 3, 'o gelo não chegou ao Rui'); fimTeste(); }
+});
+let gelado = 0, ultima;
+const rui = ligar((s, eu, agir) => {
+  if (s.fase === 'pergunta' && eu.efeito && ultima !== s.seq) { ultima = s.seq; assert.deepStrictEqual(eu.efeito, ['gelo']); gelado++; }
+  if (eu.feito) return;
+  if (s.fase === 'tema') agir(1);
+  if (s.fase === 'sabotagem') agir({ alvo: 1, arma: 'assalto' });
+  if (s.fase === 'pergunta') agir(s.ronda === 'ordem' ? [0, 1, 2, 3] : 0);
+});
 const motor = motorTeste({ code: 'AAAA', modo: 'tv', ecra() {} }, [], () => {});
-motor.receber(conn, { t: 'entrar', id: 'a', nome: 'Ana', monstro: 0, acess: 0 });
+motor.receber(ana, { t: 'entrar', id: 'a', nome: 'Ana', monstro: 0, acess: 0 });
+motor.receber(rui, { t: 'entrar', id: 'r', nome: 'Rui', monstro: 1, acess: 0 });
 const fimTeste = () => console.log('ok', Object.fromEntries(Object.entries(banco).map(([k, v]) => [k, v.length])), Object.values(banco).reduce((s, v) => s + v.length, 0));
 motor.jogar();
