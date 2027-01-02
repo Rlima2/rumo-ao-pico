@@ -24,6 +24,8 @@ function prepararArte(s) {
 const svg = (classe, caixa, dentro) => { const e = el('span', { className: classe }); e.innerHTML = `<svg viewBox="${caixa}" aria-hidden="true">${dentro}</svg>`; return e; };
 // imagem e não SVG: o modo escuro forçado de alguns telemóveis repinta o texto e o contorno do SVG
 const logo = () => el('img', { className: 'logo', src: 'arte/logo.webp', alt: 'Rumo ao Pico', width: 660, height: 570 });
+// desenhado em vez de emoji: sobre o amarelo, o emoji ficava desbotado
+const iconeSom = () => svg('icone-som', '0 0 24 24', '<path d="M3 9h4l6-5v16l-6-5H3z" fill="currentColor"/><path d="' + (SOM.on ? 'M16 8.500q2.500 3.500 0 7M18.800 5.500q5 6.500 0 13' : 'M16 9l6 6M22 9l-6 6') + '" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/>');
 const trio = () => el('img', { className: 'trio', src: 'arte/trio.webp', alt: '', width: 900, height: 1240 });
 const adereco = nome => el('img', { className: 'adereco ' + nome, src: `arte/${nome}.webp`, alt: '' });
 
@@ -57,7 +59,7 @@ const mare = s => s.ronda === 'vf' && s.fase === 'pergunta' ? el('div', { classN
 function topo(s, vista) {
   return el('header', {}, vista === 'tv' || s.fase === 'sala' ? logo() : null, s.fase === 'sala' ? null : percurso(s),
     el('div', { className: 'lado' }, s.modo === 'mesa' && s.fase === 'sala' && el('b', { className: 'modo-mesa' }, 'Modo Mesa'), cronometro(s),
-      botao(SOM.on ? '🔊' : '🔇', e => { SOM.on = !SOM.on; e.target.textContent = SOM.on ? '🔊' : '🔇'; }, { className: 'mudo', ariaLabel: 'Ligar ou desligar o som' })));
+      botao(iconeSom(), e => { SOM.on = !SOM.on; e.currentTarget.replaceChildren(iconeSom()); }, { className: 'mudo', ariaLabel: 'Ligar ou desligar o som' })));
 }
 
 /* ---------- PlayerCard ---------- */

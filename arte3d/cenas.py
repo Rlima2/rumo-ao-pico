@@ -276,18 +276,12 @@ def trio():
     limpar(900, 1240, 56); B.luzes_boneco()
     rs = material('rochaT', '#8f7464', .85, .7, 5, h2='#5d4a42')
     rocha((0, .7, -2.55), (2.05, 1.5, 1.75), rs, 3, facetas=.2); rocha((-1.75, .3, -3.2), (1.1, .9, .9), rs, 5); rocha((1.75, .2, -3.25), (1.15, .9, .85), rs, 8)
-    B.boneco(1, 0, 'feliz', vazio((-.95, 1.5, 1.25), (0, 0, -.12), .92), olhar=(.35, 0), esquerda='cima', direita='normal')
-    B.boneco(2, 1, 'normal', vazio((1.0, 1.35, .95), (0, 0, .22), .95), olhar=(-.5, .1))
+    # cada um dos de trás tem a sua pedra, que sobe até aos pés
+    rocha((-1.35, 1.75, -1.6), (1.05, .9, 1.9), rs, 11, facetas=.2); rocha((1.4, 1.6, -1.9), (1.05, .9, 1.9), rs, 14, facetas=.2)
+    rocha((-1.3, 1.5, -.22), (1.05, .85, .46), rs, 12, facetas=.14); rocha((1.33, 1.35, -.56), (1.08, .85, .46), rs, 15, facetas=.14)
+    B.boneco(1, 0, 'feliz', vazio((-1.25, 1.5, 1.25), (0, 0, -.12), .92), olhar=(.35, 0), esquerda='cima', direita='normal')
+    B.boneco(2, 1, 'normal', vazio((1.3, 1.35, .95), (0, 0, .22), .95), olhar=(-.5, .1))
     B.boneco(0, 2, 'feliz', vazio((0, -.1, -.35), (0, .04, 0), 1.0))
-    # marca do trilho pintada na pedra
-    bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); cam = Vector((0, -20, 1.0)); cr, vm = material('tinta', '#f5eddc', .9, .4, 14), material('tintav', '#d6352f', .9, .4, 14)
-    def pinta(x, z):
-        o = Vector((x, -8, z)); ok, l, *_ = bpy.context.scene.ray_cast(dg, o, Vector((0, 1, 0))); return l + Vector((0, -.012, 0))
-    def faixa(x0, x1, z0, z1, m):
-        n = 24; g = [[pinta(x0 + (x1 - x0) * i / n + .02 * noise.noise(Vector((j, i, 1))), z0 + (z1 - z0) * j / 8 + .02 * noise.noise(Vector((i * .7, j, 5)))) for i in range(n + 1)] for j in range(9)]
-        malha('p', [p for l in g for p in l], [(j * (n + 1) + i, j * (n + 1) + i + 1, (j + 1) * (n + 1) + i + 1, (j + 1) * (n + 1) + i) for j in range(8) for i in range(n)], m)
-    pts = [(-.6, -2.1), (-.3, -1.78), (-.12, -1.92), (.22, -1.52), (.75, -2.25)]; dens = [pinta(a[0] + (b[0] - a[0]) * t / 6, a[1] + (b[1] - a[1]) * t / 6) for a, b in zip(pts, pts[1:]) for t in range(6)] + [pinta(*pts[-1])]
-    faixa(-.62, .42, -2.42, -2.2, cr); faixa(-.62, .42, -2.66, -2.44, vm); tubo(dens, .035, cr)
     for x, t, n in [(-1.9, 1.0, 5), (1.9, 1.0, 5), (-1.0, .6, 3), (1.05, .55, 2)]: flores((x, -1.0, -4.0), t, n, int(x * 10))
     camara((0, -20, .6), (0, 0, -.62), orto=7.7)
 
