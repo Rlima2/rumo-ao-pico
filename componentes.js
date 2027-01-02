@@ -22,16 +22,8 @@ function prepararArte(s) {
 }
 
 const svg = (classe, caixa, dentro) => { const e = el('span', { className: classe }); e.innerHTML = `<svg viewBox="${caixa}" aria-hidden="true">${dentro}</svg>`; return e; };
-function logo() {
-  const l = svg('logo', '0 0 220 190', `
-    <g fill="none" stroke="#ffc743" stroke-width="5" stroke-linecap="round"><path d="M52 58 40 48M62 40l-7-14M168 58l12-10M158 40l7-14"/></g>
-    <path d="M62 84 98 42l12-12 14 15 34 39-18-12-13 9-16-14-16 15-13-11z" fill="#fff2da"/><path d="M98 42l12-12 14 15 34 39-18-12-13 9-9-30z" fill="#cbd9de"/>
-    <path d="M110 32V6" stroke="#fff2da" stroke-width="4" stroke-linecap="round"/><path d="M112 5c10-4 16 5 28 1l-6 9 5 8c-12 3-17-5-27-1z" fill="#e8504f"/>
-    <g transform="rotate(-5 110 120)" class="letras"><text x="110" y="118">RUMO</text><text x="110" y="162">AO PICO</text></g>
-    <path d="M42 183q68-16 142-14" fill="none" stroke="#ffc743" stroke-width="8" stroke-linecap="round"/>`);
-  l.setAttribute('role', 'img'); l.setAttribute('aria-label', 'Rumo ao Pico');
-  return l;
-}
+// imagem e não SVG: o modo escuro forçado de alguns telemóveis repinta o texto e o contorno do SVG
+const logo = () => el('img', { className: 'logo', src: 'arte/logo.webp', alt: 'Rumo ao Pico', width: 660, height: 570 });
 const trio = () => el('img', { className: 'trio', src: 'arte/trio.webp', alt: '', width: 900, height: 1240 });
 const adereco = nome => el('img', { className: 'adereco ' + nome, src: `arte/${nome}.webp`, alt: '' });
 

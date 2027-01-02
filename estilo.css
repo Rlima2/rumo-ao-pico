@@ -1,7 +1,7 @@
 /* ---------- tokens ---------- */
 @font-face { font-family:"Baloo 2"; src:url(fontes/baloo2.woff2) format("woff2"); font-weight:400 800; font-display:swap; }
 @font-face { font-family:Nunito; src:url(fontes/nunito.woff2) format("woff2"); font-weight:200 1000; font-display:swap; }
-:root {
+:root { color-scheme:dark;
   --fundo:#0b2a3c; --painel:rgba(12,38,54,.9); --painel-forte:#102f42; --linha:rgba(214,232,240,.34);
   --texto:#fff2da; --tinta:#1a2430; --acao:#ffc743; --acao-escura:#b87a0c;
   --op0:#7d58b3; --op1:#127f6f; --op2:#a9640c; --op3:#c8413f; --op-neutra:#3a5599; --certo:#12803f; --errado:#56616d; --alerta:#ff8f80; --ganho:#7fe3a0;
@@ -51,8 +51,7 @@ i { font-style:normal; }
 .palco.entra { animation:entra .4s cubic-bezier(.2,.9,.3,1.15) both; }
 header { display:flex; align-items:flex-start; justify-content:space-between; gap:var(--e2); min-height:3.4rem; }
 .lado { display:flex; align-items:center; gap:var(--e2); margin-left:auto; }
-.logo { display:block; width:9.6rem; flex:none; } .logo svg { display:block; width:100%; filter:drop-shadow(0 .25rem .1rem rgba(3,16,25,.55)); }
-.logo text { font:800 46px var(--titulo); text-anchor:middle; fill:#fff2da; stroke:#12303f; stroke-width:7; paint-order:stroke; stroke-linejoin:round; }
+.logo { display:block; width:9.6rem; height:auto; flex:none; filter:drop-shadow(0 .25rem .1rem rgba(3,16,25,.55)); }
 .trio { display:none; }
 
 /* ---------- botões e campos ---------- */
