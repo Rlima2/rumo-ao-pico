@@ -252,16 +252,6 @@ def pico(w, h, sol=False):
     for n, (f, z) in enumerate([(-.35, -.6), (.15, -1.0), (.5, -.3), (-.05, .3)]): nuvem((v.x(f, 30), 30, z), 1.5 * k, '#ffe3d6', .12, n)
     nuvem((v.x(-.95, 70), 70, 22 if not v.ret else 20), 5.2 * k, '#ffc6ae', .1, 11); nuvem((v.x(.98, 70), 70, 25 if not v.ret else 21), 5 * k, '#ffc6ae', .1, 12); nuvem((v.x(.55, 80), 80, 23), 2.2 * k, '#ffb3a6', .1, 13)
     p1, p2 = material('ped', '#d8a566', .85, .5, 5, h2='#a8733f'), material('ped2', '#b98650', .9, .55, 5, h2='#8a5c34'); ver = MUSGO()
-    if not sol:  # templo em degraus
-        y = 5.5; X = v.x(.76, y); e = k * .95; N = 6
-        for n in range(N):
-            L = (7.2 - n * .95) * e; H = .78 * e; z = -.4 + n * H
-            for j in range(max(2, int(L / (1.15 * e)))): q = int(L / (1.15 * e)); bw = L / q; bloco((X - L / 2 + bw * (j + .5), y - L * .36, z + H / 2), (bw * .97, 1.2 * e, H * .97), [p1, p2][(j + n) % 2])
-            bloco((X, y, z + H / 2), (L * .98, L * .7, H), p2)
-        for n in range(14): bloco((X, y - (7.2 * .36 + .95) * e + n * .215 * e, -.4 + n * .335 * e + .17 * e), (1.5 * e, .5 * e, .34 * e), p1)
-        for s_ in (-1, 1): tubo([(X + s_ * .92 * e, y - 3.65 * e, -.2), (X + s_ * .92 * e, y - .7 * e, 4.5 * e)], .2 * e, p2)
-        z = -.4 + N * .78 * e; bloco((X, y, z + .55 * e), (2.0 * e, 1.7 * e, 1.1 * e), p1); bloco((X, y - .84 * e, z + .42 * e), (.5 * e, .1, .8 * e), material('esc', '#2c1a14', .9, 0)); bloco((X, y, z + 1.2 * e), (2.4 * e, 2.0 * e, .26 * e), p2); bloco((X, y, z + 1.45 * e), (1.9 * e, 1.6 * e, .22 * e), p1)
-        for n in range(7): copa((X + (n - 3) * 1.15 * e, y - 3.6 * e, -.1 + .2 * (n % 2)), .55 * e, ver, 6, n)
     rq = ROCHA() if sol else p2; q = -6
     for n, (f, dy, t) in enumerate([(-1.02, .5, 1.9), (-.78, -.8, .95), (1.04, 0, 1.8), (.8, -1.3, .8), (-.6, -1.6, .5), (.6, -1.9, .42)]):
         rocha((v.x(f, q + dy), q + dy, -.5), (t * k, t * k, t * k * 1.05), rq, n + 11); t > .7 and copa((v.x(f, q + dy), q + dy + .3, t * k * .62 - .2), t * k * .5, ver, 6, n, .25)
@@ -324,14 +314,43 @@ def gelo():  # parede de gelo facetada: o jogo corta-a em cacos
 def nevoa():
     limpar(700, 460, 40); B.luzes_boneco(); nuvem((0, 0, -.2), 1, '#eef1f6', .16, 7); camara((0, -20, .15), (0, 0, .1), orto=4.9)
 
+def piramide():
+    # o jogo põe os bonecos por cima; as medidas do .piramide no estilo.css saem destas
+    limpar(1120, 1030, 56); B.luzes_boneco(); r = random.Random(5); P = math.radians(22)
+    ouro = [material('pir1', '#e0a43c', .8, .6, 4, h2='#b87a24'), material('pir2', '#d2932f', .82, .6, 5, h2='#a9691f'), material('pir3', '#e8b24c', .8, .55, 4, h2='#c58a2e')]
+    bordo, sulco = material('pirb', '#f0bd56', .75, .5, 6, h2='#d49a35'), material('pirs', '#9a5f1c', .85, .5, 6)
+    H = .72
+    for k in range(9):  # 9 níveis: a base e os 8 andares
+        W, D = 10.4 - .92 * k, 8 - .9 * k; n = max(3, round(W / 1.5)); ws = [r.uniform(.8, 1.2) for _ in range(n)]; x = -W / 2
+        for i, q in enumerate(ws):
+            bw = q / sum(ws) * W; caixa((x + bw / 2, r.uniform(-.04, .04), (k + .43) * H), (bw * .975, D, .86 * H), ouro[(i + k) % 3], chanfro=.1); x += bw
+        caixa((0, 0, (k + .92) * H), (W + .2, D + .2, .16 * H), bordo, chanfro=.05)
+    for s_ in (-1, 1):  # gregas na base
+        x0, z0, u = s_ * 3.55 - .9, .12, .12
+        pts = [(0, 0), (0, 4), (5, 4), (5, 1), (2, 1), (2, 2.5), (3.5, 2.5), (3.5, 0), (12, 0), (12, 4), (7, 4), (7, 1), (10, 1), (10, 2.5), (8.5, 2.5)]
+        for a, b in zip(pts, pts[1:]): caixa((x0 + (a[0] + b[0]) / 2 * u, -4.08, z0 + (a[1] + b[1]) / 2 * u), (abs(a[0] - b[0]) * u + .09, .1, abs(a[1] - b[1]) * u + .09), sulco, chanfro=.02)
+    for i in range(4): caixa((0, -4.15 - .38 * i, -.14 - .28 * i), (2.5 + .22 * i, .5, .28), bordo if i % 2 else ouro[2], chanfro=.06)
+    for s_ in (-1, 1): caixa((s_ * 1.75, -4.4, -.35), (.5, 1.5, 1.0), ouro[1], chanfro=.12)
+    caixa((0, 0, -.65), (10.0, 7.6, 1.3), ouro[1], chanfro=.15)
+    rg = material('pirrocha', '#8a6a58', .88, .6, 6, h2='#54423a')
+    for s_ in (-1, 1):
+        rocha((s_ * 4.6, -4.3, -.9), (1.15, 1.0, .85), rg, 3 + s_); rocha((s_ * 3.3, -4.6, -1.2), (.8, .7, .55), rg, 7 + s_)
+        flores((s_ * 4.1, -5.2, -1.3), .6, 2, 9 + s_)
+    ouro_c = material('coroa', '#ffc21f', .28, .12, 12, metal=.35)
+    torno([(.62, 0), (.68, .06), (.66, .32), (.56, .32), (.56, 0)], ouro_c, p=(0, -.1, 9 * H))
+    for i in range(7):
+        a = 2 * math.pi * i / 7 - math.pi / 2; q = (.61 * math.cos(a), -.1 + .61 * math.sin(a), 9 * H + .3)
+        torno([(.17, 0), (.001, .45)], ouro_c, p=q, seg=16); esfera((q[0], q[1], 9 * H + .77), .09, ouro_c)
+    alvo = (0, 0, 1.85 / math.cos(P)); camara((0, -30 * math.cos(P), alvo[2] + 30 * math.sin(P)), alvo, orto=10.3)
+
 CENAS = {'praia': praia, 'floresta': floresta, 'gruta': gruta, 'pico': pico, 'final': lambda w, h: pico(w, h, True)}
 if __name__ == '__main__':
     saida, nome = sys.argv[1], sys.argv[2]; rapido = len(sys.argv) > 4
-    if nome in ('trio', 'bau', 'bandeira', 'gelo', 'nevoa'): globals()[nome](); 
+    if nome in ('trio', 'bau', 'bandeira', 'gelo', 'nevoa', 'piramide'): globals()[nome](); 
     else:
         w, h = (1920, 1080) if sys.argv[3] == 'l' else (900, 1600); limpar(w, h, 64, False); CENAS[nome](w, h)
     for o in bpy.data.objects:
-        if o.type == 'LIGHT' and nome not in ('trio', 'bau', 'bandeira', 'gelo', 'nevoa'): o.visible_glossy = False
+        if o.type == 'LIGHT' and nome not in ('trio', 'bau', 'bandeira', 'gelo', 'nevoa', 'piramide'): o.visible_glossy = False
     s = bpy.context.scene
     if rapido: s.render.resolution_percentage = 45; s.cycles.samples = 16
     gravar(f'{saida}/{nome}-{sys.argv[3]}.png')

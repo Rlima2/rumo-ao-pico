@@ -10,7 +10,7 @@ const RONDAS = {
   ponte: ['Bónus: A Ponte', '🌉', 'Em equipa! Se pelo menos metade acertar, todos ganham 500.', 'mc', 15],
   quem: ['Bónus: Quem do Grupo?', '👀', 'Vota num jogador. Ganha quem votar com a maioria.', 'quem', 15],
   tesouro: ['Bónus: O Tesouro', '💰', 'Aposta pontos. Quem acerta leva ainda uma ajuda para a Pirâmide.', 'mc', 15],
-  piramide: ['A Pirâmide', '🔺', 'Cada resposta certa sobe um andar. O tempo vai encurtando!', 'mc', 15]
+  piramide: ['A Pirâmide', '🔺', 'Os pontos decidem de onde partes. Cada resposta certa sobe um andar.', 'mc', 15]
 };
 const PARAGENS = [['Praia', 'praia', ['rapido', 'vf']], ['Floresta', 'floresta', ['letras', 'emojis']], ['Gruta', 'gruta', ['pistas', 'ordem']]];
 // nome, perguntas por ronda, minutos de uma partida (estimativa pelos tempos de cada ecrã, com respostas a meio do tempo)
@@ -22,7 +22,7 @@ const DIFERENCAS = {
   familia: 'Alterna perguntas para crianças e para adultos, com mais 4 segundos.',
   amigos: 'Como o Geral, mas com o bónus "Quem do Grupo?" (a partir de 3 jogadores).'
 };
-const ANDARES = 5, MAX_PIRAMIDE = 15, MAX_JOGADORES = 8;
+const ANDARES = 8, MAX_PIRAMIDE = 15, MAX_JOGADORES = 8;
 
 const baralhar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -61,6 +61,8 @@ function tirar(lista, historico, { publico = 'geral', tema = null } = {}) {
 const pontosRapidez = f => Math.round(1000 - 500 * Math.min(1, Math.max(0, f)));
 const pontosPistas = f => f < 1 / 3 ? 1000 : f < 2 / 3 ? 700 : 400;
 const tempoPiramide = n => Math.max(7, 15 - Math.floor((n - 1) / 2));
+// os pontos decidem de onde se parte: o líder a meio da Pirâmide, os outros na proporção dos seus pontos
+const partida = (pts, maior) => maior > 0 ? Math.round(ANDARES / 2 * Math.max(0, pts) / maior) : 0;
 const classificar = js => [...js].sort((a, b) => b.andar - a.andar || (a.chegada || 99) - (b.chegada || 99) || b.pts - a.pts);
 
-if (typeof module !== 'undefined') module.exports = { TEMAS, RONDAS, PARAGENS, ANDARES, baralhar, montarBanco, chave, tirar, pontosRapidez, pontosPistas, tempoPiramide, classificar };
+if (typeof module !== 'undefined') module.exports = { TEMAS, RONDAS, PARAGENS, ANDARES, baralhar, montarBanco, chave, tirar, pontosRapidez, pontosPistas, tempoPiramide, classificar, partida };

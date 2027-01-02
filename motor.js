@@ -192,7 +192,8 @@ function criarMotor(sala, historico, guardarHistorico) {
       if (J.paragem === 1) await ronda('tesouro', 3);
     }
     J.paragem = PARAGENS.length;
-    [...J.jogadores].sort((a, b) => b.pts - a.pts).forEach((j, i) => { j.andar = i ? 0 : 1; }); // o líder parte do 1.º andar
+    const maior = Math.max(...J.jogadores.map(j => j.pts));
+    for (const j of J.jogadores) j.andar = partida(j.pts, maior);
     await ronda('piramide', MAX_PIRAMIDE);
     mudar('fim', 0);
   }

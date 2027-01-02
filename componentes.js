@@ -18,7 +18,7 @@ function cenario(nome) {
 function prepararArte(s) {
   for (const j of s.jogadores) antecipar(...Object.keys(HUMORES).map(h => fonteMonstro(j.monstro, j.acess, h)));
   if (s.paragem === 1) antecipar('arte/bau.webp');
-  if (s.ronda === 'piramide') antecipar('arte/bandeira.webp');
+  if (s.ronda === 'piramide') antecipar('arte/piramide.webp', 'arte/bandeira.webp');
 }
 
 const svg = (classe, caixa, dentro) => { const e = el('span', { className: classe }); e.innerHTML = `<svg viewBox="${caixa}" aria-hidden="true">${dentro}</svg>`; return e; };
@@ -84,12 +84,17 @@ function plantel(s, meu, vista) {
 const tabela = (js, primeiro, meuPid) => el('ol', { className: 'placar' + (js.length > 5 ? ' muitos' : ''), start: primeiro }, js.map((j, i) =>
   el('li', { className: (i + primeiro === 1 ? 'lider' : '') + (j.pid === meuPid ? ' eu' : ''), style: `animation-delay:${i * .12}s` }, el('b', {}, i + primeiro + '.º'), monstro(j.monstro, j.acess, i + primeiro === 1 ? 'feliz' : 'normal'), el('span', {}, j.nome), el('em', {}, j.pts))));
 let andarVisto = {};
-function piramide(s) {
-  if (s.fase === 'intro') andarVisto = {};
-  const p = el('div', { className: 'piramide' }, Array.from({ length: ANDARES + 1 }, (_, i) => ANDARES - i).map(a => {
+// a pedra é uma imagem; cada degrau é uma faixa por cima dela onde os bonecos se arrumam sem se tapar
+function piramide(s, meuPid) {
+  if (s.fase === 'intro') andarVisto = Object.fromEntries(s.jogadores.map(j => [j.pid, 0])); // na entrada sobem até ao ponto de partida
+  const p = el('div', { className: 'piramide' }, Array.from({ length: ANDARES + 1 }, (_, a) => {
     const aqui = s.jogadores.filter(j => j.andar === a);
-    return el('div', { className: 'andar' + (aqui.length > 4 ? ' cheio' : ''), style: `width:${100 - a * 11}%` }, el('small', {}, a === ANDARES ? '👑' : a || ''),
-      aqui.map(j => el('div', { title: j.nome, className: andarVisto[j.pid] !== undefined && andarVisto[j.pid] !== a ? 'subiu' : '' }, monstro(j.monstro, j.acess, s.fase === 'resposta' && j.ok ? 'feliz' : 'normal'), el('span', {}, j.nome))));
+    return el('div', { className: 'andar' + (a % 2 ? ' impar' : '') + (aqui.length > 4 ? ' cheio' : ''), style: `--a:${a};--n:${aqui.length}` }, a ? el('small', {}, a) : null,
+      el('div', { className: 'degrau' }, aqui.map(j => {
+        const de = a - (andarVisto[j.pid] ?? a);
+        return el('div', { title: j.nome, className: [j.pid === meuPid && 'eu', de && 'move'].filter(Boolean).join(' '), style: de ? `--de:${de}` : '' },
+          monstro(j.monstro, j.acess, s.fase === 'resposta' && j.ok ? 'feliz' : 'normal'), el('span', {}, j.nome));
+      })));
   }));
   s.jogadores.forEach(j => { andarVisto[j.pid] = j.andar; });
   return p;

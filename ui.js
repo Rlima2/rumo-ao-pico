@@ -69,7 +69,8 @@ function cartaoResultado(s, vista, meu, eu) {
   const veredito = !meu.resp && !eu.ok ? 'O tempo acabou.' : eu.ok ? (quem ? 'Com a maioria!' : 'Resposta certa!') : quem ? 'Fora da maioria.' : 'Desta vez não.';
   return el('aside', { className: 'resultado ' + (eu.ok ? 'bem' : 'mal') },
     el('div', { className: 'res-topo ' + (eu.ok ? 'salta' : 'treme') }, jaSeVe ? null : monstro(eu.monstro, eu.acess, eu.ok ? 'feliz' : 'triste'),
-      el('div', {}, el('strong', { className: 'veredito' }, veredito), eu.ganho ? el('b', { className: 'ganho ' + (eu.ganho > 0 ? 'mais' : 'menos') }, (eu.ganho > 0 ? '+' : '') + eu.ganho + ' pts') : null)),
+      el('div', {}, el('strong', { className: 'veredito' }, veredito), eu.ganho ? el('b', { className: 'ganho ' + (eu.ganho > 0 ? 'mais' : 'menos') }, (eu.ganho > 0 ? '+' : '') + eu.ganho + ' pts') : null,
+        s.ronda === 'piramide' ? el('b', { className: 'onde' }, eu.andar === ANDARES ? 'Chegaste ao topo!' : eu.andar ? 'Estás no ' + eu.andar + '.º andar' : 'Estás na base') : null)),
     el('p', { className: 'res-quem' }, el('b', {}, eu.nome), el('span', {}, 'Total: ' + eu.pts + ' pts')),
     el('p', { className: 'fala' }, fala(s, eu)), sabia);
 }
@@ -155,7 +156,7 @@ const CENAS = {
     return [t, alvos, zona];
   },
   ataques: (s, vista, meu, eu) => [el('h1', {}, 'Ataques!'), ataques(s), minhaFala(s, vista, eu)],
-  intro: s => [titulo(RONDAS[s.ronda][1], RONDAS[s.ronda][0], RONDAS[s.ronda][2]), s.ronda === 'piramide' ? piramide(s) : null],
+  intro: (s, vista, meu) => [titulo(RONDAS[s.ronda][1], RONDAS[s.ronda][0], RONDAS[s.ronda][2]), s.ronda === 'piramide' ? piramide(s, vista === 'tv' ? null : meu.eu) : null],
   aposta: (s, vista, meu, eu) => [el('p', { className: 'cab' }, '💰 Bónus: O Tesouro'), adereco('bau'), el('h1', {}, 'Quanto apostas?'), el('p', {}, 'Pergunta ' + s.n + ' de ' + s.total),
     !eu ? espera('Apostem no telemóvel!') : eu.feito ? espera('Aposta feita!') : el('div', { className: 'grelha apostas' }, [100, 300, 500].map(v => botao(v + ' pts', () => enviarAcao(s.seq, v))))],
   pergunta: (s, vista, meu, eu) => pergunta(s, vista, meu, eu),
@@ -206,11 +207,11 @@ function pergunta(s, vista, meu, eu) {
     }));
   }
 
-  const ajudas = s.ronda === 'piramide' && joga && el('div', { className: 'seg' },
-    botao('🔦 50/50 (' + eu.ajudas.lanterna + ')', () => enviarAcao(s.seq, 'lanterna'), { disabled: !eu.ajudas.lanterna || meu.cortar.length > 0 }),
-    botao('🪢 Corda: sobe 2 (' + eu.ajudas.corda + ')', e => { e.target.disabled = true; enviarAcao(s.seq, 'corda'); }, { disabled: !eu.ajudas.corda }));
+  const ajudas = s.ronda === 'piramide' && eu && !revela && el('div', { className: 'seg' },
+    botao('🔦 50/50 (' + eu.ajudas.lanterna + ')', () => enviarAcao(s.seq, 'lanterna'), { disabled: !joga || !eu.ajudas.lanterna || meu.cortar?.length > 0 }),
+    botao('🪢 Corda: sobe 2 (' + eu.ajudas.corda + ')', e => { e.target.disabled = true; enviarAcao(s.seq, 'corda'); }, { disabled: !joga || !eu.ajudas.corda }));
   const depois = revela && cartaoResultado(s, vista, meu, eu);
-  return [cab, texto, ajudas, opcoes, eu && eu.feito && !revela ? espera('Resposta enviada!') : null, depois, s.ronda === 'piramide' && vista !== 'comando' ? piramide(s) : null];
+  return [cab, texto, ajudas, opcoes, eu && eu.feito && !revela ? espera('Resposta enviada!') : null, depois, s.ronda === 'piramide' && vista !== 'comando' ? piramide(s, vista === 'tv' ? null : meu.eu) : null];
 }
 
 function revelarLetras(alvo, texto, s) {
