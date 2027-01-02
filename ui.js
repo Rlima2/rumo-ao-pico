@@ -22,7 +22,7 @@ function desenhar(s, vista, meu = {}) {
   if (s.fase === 'sala') estadoSala = s;
   cenario(s.fase === 'sala' ? 'praia' : s.fase === 'fim' ? 'final' : PARAGENS[s.paragem]?.[1] || 'pico');
   if (s.fase !== faseVista) { som(s, vista, eu); faseVista = s.fase; }
-  if (chave === chaveVista) return s.fase === 'sala' ? atualizarSala(s) : app.querySelector('.plantel')?.replaceWith(plantel(s, meu));
+  if (chave === chaveVista) return s.fase === 'sala' ? atualizarSala(s) : app.querySelector('.plantel')?.replaceWith(plantel(s, meu, vista));
   limpar(); chaveVista = chave;
   prepararArte(s);
   // a entrada só se anima num ecrã novo: responder, usar uma ajuda ou revelar mantém a mesma pergunta à vista
@@ -31,15 +31,14 @@ function desenhar(s, vista, meu = {}) {
   // na TV o trio acompanha a viagem, menos quando a Pirâmide ou o pódio precisam do espaço
   const comTrio = vista === 'tv' && s.fase !== 'fim' && s.ronda !== 'piramide';
   app.className = 'ecra ' + vista + (comTrio ? ' com-trio' : '');
-  app.replaceChildren(...[topo(s, vista), comTrio && trio(), mare(s), corpo, plantel(s, meu), eu && vista !== 'tv' && companheiro(s, eu), ...(meu.efeito && s.fase === 'pergunta' && !eu?.feito ? meu.efeito.map(x => x === 'gelo' ? gelo() : nevoeiro()) : [])].filter(Boolean));
+  app.replaceChildren(...[topo(s, vista), comTrio && trio(), mare(s), corpo, plantel(s, meu, vista), eu && vista !== 'tv' && barraJogador(s, vista, eu), ...(meu.efeito && s.fase === 'pergunta' && !eu?.feito ? meu.efeito.map(x => x === 'gelo' ? gelo() : nevoeiro()) : [])].filter(Boolean));
 }
 
-// o boneco de quem joga acompanha o telemóvel e reage ao que acontece
-function companheiro(s, eu) {
+// o que o boneco de quem joga diz em cada momento
+function fala(s, eu) {
   const um = lista => lista[Math.floor(Math.random() * lista.length)];
   const lugar = [...s.jogadores].sort((a, b) => b.pts - a.pts).findIndex(j => j.pid === eu.pid) + 1;
-  const falas = {
-    sala: 'Estou dentro! Vamos a isto?',
+  return {
     paragem: 'Chegámos a uma nova paragem!',
     intro: 'Atenção, que vem aí outra ronda.',
     tema: eu.feito ? 'Voto feito!' : 'Que tema te dá mais jeito?',
@@ -50,12 +49,29 @@ function companheiro(s, eu) {
     resposta: eu.ok ? um(['Boa!', 'Na mouche!', 'Somos os maiores!']) : um(['Ai…', 'Essa escapou.', 'À próxima é nossa!']),
     placar: lugar === 1 ? 'Vamos à frente!' : 'Estamos em ' + lugar + '.º. Ainda dá!',
     fim: classificar(s.jogadores)[0]?.pid === eu.pid ? 'Ganhámos!' : 'Que bela subida!'
-  };
-  const contente = s.fase === 'fim' || s.fase === 'resposta' && eu.ok, triste = s.fase === 'resposta' && !eu.ok;
-  const eco = el('div', { className: 'eco ' + (contente ? 'salta' : triste ? 'treme' : '') }, monstro(eu.monstro, eu.acess, contente ? 'feliz' : triste ? 'triste' : 'normal'),
-    el('div', {}, el('p', {}, falas[s.fase] || '…'), s.fase !== 'sala' && el('b', { className: 'meus' }, eu.nome + ' · ' + eu.pts + ' pts')));
-  eco.onclick = () => { eco.classList.remove('salta', 'treme'); void eco.offsetWidth; eco.classList.add('salta'); };
+  }[s.fase] || '…';
+}
+
+// cada jogador aparece uma só vez: a barra só existe quando o ecrã ainda não mostra o boneco dele
+function barraJogador(s, vista, eu) {
+  if (['sala', 'resposta', 'ataques', 'placar', 'fim'].includes(s.fase) || s.fase === 'pergunta' && s.ronda === 'quem' || vista === 'mesa' && s.ronda === 'piramide') return null;
+  const eco = el('div', { className: 'eco' }, monstro(eu.monstro, eu.acess),
+    el('div', {}, el('p', {}, fala(s, eu)), el('b', { className: 'meus' }, eu.nome + ' · ' + eu.pts + ' pts')));
+  eco.onclick = () => { eco.classList.remove('salta'); void eco.offsetWidth; eco.classList.add('salta'); };
   return eco;
+}
+
+// ResultCard: veredito, pontos, reação e curiosidade juntos; na TV (sem jogador) fica só a curiosidade
+function cartaoResultado(s, vista, meu, eu) {
+  const sabia = s.q.sabia && el('div', { className: 'res-sabia' }, el('b', {}, 'Sabias que…'), el('p', {}, s.q.sabia));
+  if (!eu) return sabia && el('aside', { className: 'resultado' }, sabia);
+  const quem = s.ronda === 'quem', jaSeVe = quem || s.ronda === 'piramide' && vista === 'mesa';
+  const veredito = !meu.resp && !eu.ok ? 'O tempo acabou.' : eu.ok ? (quem ? 'Com a maioria!' : 'Resposta certa!') : quem ? 'Fora da maioria.' : 'Desta vez não.';
+  return el('aside', { className: 'resultado ' + (eu.ok ? 'bem' : 'mal') },
+    el('div', { className: 'res-topo ' + (eu.ok ? 'salta' : 'treme') }, jaSeVe ? null : monstro(eu.monstro, eu.acess, eu.ok ? 'feliz' : 'triste'),
+      el('div', {}, el('strong', { className: 'veredito' }, veredito), eu.ganho ? el('b', { className: 'ganho ' + (eu.ganho > 0 ? 'mais' : 'menos') }, (eu.ganho > 0 ? '+' : '') + eu.ganho + ' pts') : null)),
+    el('p', { className: 'res-quem' }, el('b', {}, eu.nome), el('span', {}, 'Total: ' + eu.pts + ' pts')),
+    el('p', { className: 'fala' }, fala(s, eu)), sabia);
 }
 
 // na sala só muda o que mudou, para não recomeçar animações nem redesenhar o QR
@@ -138,19 +154,22 @@ const CENAS = {
     });
     return [t, alvos, zona];
   },
-  ataques: s => [el('h1', {}, 'Ataques!'), ataques(s)],
+  ataques: (s, vista, meu, eu) => [el('h1', {}, 'Ataques!'), ataques(s), minhaFala(s, vista, eu)],
   intro: s => [titulo(RONDAS[s.ronda][1], RONDAS[s.ronda][0], RONDAS[s.ronda][2]), s.ronda === 'piramide' ? piramide(s) : null],
   aposta: (s, vista, meu, eu) => [el('p', { className: 'cab' }, '💰 Bónus: O Tesouro'), adereco('bau'), el('h1', {}, 'Quanto apostas?'), el('p', {}, 'Pergunta ' + s.n + ' de ' + s.total),
     !eu ? espera('Apostem no telemóvel!') : eu.feito ? espera('Aposta feita!') : el('div', { className: 'grelha apostas' }, [100, 300, 500].map(v => botao(v + ' pts', () => enviarAcao(s.seq, v))))],
   pergunta: (s, vista, meu, eu) => pergunta(s, vista, meu, eu),
   resposta: (s, vista, meu, eu) => pergunta(s, vista, meu, eu),
-  placar: s => [el('h1', {}, 'Classificação'), tabela([...s.jogadores].sort((a, b) => b.pts - a.pts), 1)],
-  fim(s) {
+  placar: (s, vista, meu, eu) => [el('h1', {}, 'Classificação'), tabela([...s.jogadores].sort((a, b) => b.pts - a.pts), 1, eu?.pid), minhaFala(s, vista, eu)],
+  fim(s, vista, meu, eu) {
     const c = classificar(s.jogadores);
-    return [el('h1', {}, (c[0]?.nome || '') + ' chegou ao Pico!'), podio(c), c.length > 3 && tabela(c.slice(3), 4),
+    return [el('h1', {}, (c[0]?.nome || '') + ' chegou ao Pico!'), podio(c), c.length > 3 && tabela(c.slice(3), 4, eu?.pid), minhaFala(s, vista, eu),
       motor && botao('↻ Jogar outra vez', () => motor.jogar(), { className: 'grande' })];
   }
 };
+
+// nos ecrãs que já mostram todos os bonecos, a reação é só uma frase
+const minhaFala = (s, vista, eu) => eu && vista !== 'tv' ? el('p', { className: 'fala' }, fala(s, eu) + (s.fase === 'ataques' ? ' · ' + eu.pts + ' pts' : '')) : null;
 
 function pergunta(s, vista, meu, eu) {
   const r = RONDAS[s.ronda], tipo = r[3], q = s.q, revela = s.fase === 'resposta';
@@ -190,9 +209,7 @@ function pergunta(s, vista, meu, eu) {
   const ajudas = s.ronda === 'piramide' && joga && el('div', { className: 'seg' },
     botao('🔦 50/50 (' + eu.ajudas.lanterna + ')', () => enviarAcao(s.seq, 'lanterna'), { disabled: !eu.ajudas.lanterna || meu.cortar.length > 0 }),
     botao('🪢 Corda: sobe 2 (' + eu.ajudas.corda + ')', e => { e.target.disabled = true; enviarAcao(s.seq, 'corda'); }, { disabled: !eu.ajudas.corda }));
-  const depois = revela && el('aside', { className: eu ? (eu.ok ? 'bem' : 'mal') : '' },
-    eu ? el('strong', {}, eu.ok ? (eu.ganho ? '+' + eu.ganho + ' pts!' : 'Certo!') : eu.ganho ? eu.ganho + ' pts' : meu.resp ? 'Desta vez não.' : 'O tempo acabou.') : null,
-    q.sabia && el('p', {}, el('b', {}, 'Sabias que… '), q.sabia));
+  const depois = revela && cartaoResultado(s, vista, meu, eu);
   return [cab, texto, ajudas, opcoes, eu && eu.feito && !revela ? espera('Resposta enviada!') : null, depois, s.ronda === 'piramide' && vista !== 'comando' ? piramide(s) : null];
 }
 

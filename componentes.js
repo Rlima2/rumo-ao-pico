@@ -46,11 +46,12 @@ const percurso = s => el('nav', { ariaLabel: 'Percurso' }, ETAPAS.map(([n, d], i
 function cronometro(s) {
   if (s.fase === 'sala' || s.fase === 'fim') return null;
   const leitura = !['pergunta', 'tema', 'sabotagem', 'aposta'].includes(s.fase); // só conta até avançar: sem alarme
-  const c = svg('cronometro' + (s.ronda === 'vf' && s.fase === 'pergunta' ? ' agua' : leitura ? ' leitura' : ''), '0 0 100 100', `<circle class="pista" cx="50" cy="50" r="43"/><circle class="arco" cx="50" cy="50" r="43" pathLength="100" style="animation-duration:${s.dur}ms;animation-delay:${s.resto - s.dur}ms"/>`);
+  const anel = () => svg('cronometro' + (s.ronda === 'vf' && s.fase === 'pergunta' ? ' agua' : ''), '0 0 100 100', `<circle class="pista" cx="50" cy="50" r="43"/><circle class="arco" cx="50" cy="50" r="43" pathLength="100" style="animation-duration:${s.dur}ms;animation-delay:${s.resto - s.dur}ms"/>`);
+  const c = leitura ? el('span', { className: 'cronometro leitura' }, 'A seguir ·') : anel();
   const n = el('b', {}), ate = Date.now() + s.resto;
-  const contar = () => { const f = Math.max(0, Math.ceil((ate - Date.now()) / 1000)); n.textContent = f; c.classList.toggle('pouco', !leitura && f <= 5); };
+  const contar = () => { const f = Math.max(0, Math.ceil((ate - Date.now()) / 1000)); n.textContent = leitura ? f + 's' : f; c.classList.toggle('pouco', !leitura && f <= 5); };
   contar(); relogios.push(setInterval(contar, 200)); // limpar() também para intervalos
-  c.setAttribute('role', 'timer'); c.append(n, leitura ? el('small', {}, 'A seguir') : '');
+  c.setAttribute('role', 'timer'); c.append(n);
   return c;
 }
 // Verdadeiro ou Falso: a maré sobe no ecrã enquanto os pontos descem
@@ -64,20 +65,24 @@ function topo(s, vista) {
 
 /* ---------- PlayerCard ---------- */
 const contaJogadores = s => s.jogadores.length + (s.jogadores.length === 1 ? ' jogador' : ' jogadores');
-function plantel(s, meu) {
-  if (['sala', 'fim', 'placar', 'ataques'].includes(s.fase) || s.ronda === 'piramide' && s.fase !== 'intro') return el('div', { className: 'plantel' });
+// no telemóvel só entram os outros: o meu boneco está na barra ou no ResultCard
+function plantel(s, meu, vista) {
+  const eu = vista !== 'tv' && s.jogadores.find(j => j.pid === meu.eu);
+  const alvos = eu && s.fase === 'sabotagem' && !eu.feito, quem = eu && s.ronda === 'quem' && s.fase !== 'intro';
+  if (['sala', 'fim', 'placar', 'ataques'].includes(s.fase) || s.ronda === 'piramide' || alvos || quem) return el('div', { className: 'plantel' });
+  const outros = s.jogadores.filter(j => j !== eu);
   const responde = s.fase === 'pergunta' || s.fase === 'tema';
-  return el('div', { className: 'plantel' + (s.jogadores.length > 4 ? ' muitos' : '') }, s.jogadores.map(j => {
+  return el('div', { className: 'plantel' + (outros.length > 4 ? ' muitos' : '') }, outros.map(j => {
     const revela = s.fase === 'resposta';
-    return el('div', { className: ['ficha', j.pid === meu.eu && 'eu', !j.on && 'fora', responde && j.feito && 'pronta', revela && (j.ok ? 'salta' : 'treme')].filter(Boolean).join(' ') },
+    return el('div', { className: ['ficha', !j.on && 'fora', responde && j.feito && 'pronta', revela && (j.ok ? 'salta' : 'treme')].filter(Boolean).join(' ') },
       monstro(j.monstro, j.acess, revela ? (j.ok ? 'feliz' : 'triste') : 'normal'),
       el('div', {}, el('span', {}, j.nome), el('small', {}, !j.on ? 'sem ligação' : responde ? (j.feito ? '✔' : j.efeito ? j.efeito.map(x => ATAQUES[x][0]).join('') : '…') : [j.pts + ' pts', j.ganho ? el('em', { className: j.ganho > 0 ? 'mais' : 'menos' }, ` ${j.ganho > 0 ? '+' : ''}${j.ganho}`) : null])));
   }));
 }
 
 /* ---------- Leaderboard, PyramidBoard e pódio ---------- */
-const tabela = (js, primeiro) => el('ol', { className: 'placar' + (js.length > 5 ? ' muitos' : ''), start: primeiro }, js.map((j, i) =>
-  el('li', { className: i + primeiro === 1 ? 'lider' : '', style: `animation-delay:${i * .12}s` }, el('b', {}, i + primeiro + '.º'), monstro(j.monstro, j.acess, i + primeiro === 1 ? 'feliz' : 'normal'), el('span', {}, j.nome), el('em', {}, j.pts))));
+const tabela = (js, primeiro, meuPid) => el('ol', { className: 'placar' + (js.length > 5 ? ' muitos' : ''), start: primeiro }, js.map((j, i) =>
+  el('li', { className: (i + primeiro === 1 ? 'lider' : '') + (j.pid === meuPid ? ' eu' : ''), style: `animation-delay:${i * .12}s` }, el('b', {}, i + primeiro + '.º'), monstro(j.monstro, j.acess, i + primeiro === 1 ? 'feliz' : 'normal'), el('span', {}, j.nome), el('em', {}, j.pts))));
 let andarVisto = {};
 function piramide(s) {
   if (s.fase === 'intro') andarVisto = {};
