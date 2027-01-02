@@ -58,6 +58,15 @@ function criarMotor(sala, historico, guardarHistorico) {
   }
   function acao(j, v) {
     const indice = n => Number.isInteger(v) && v >= 0 && v < n;
+    // antes de começar, cada um pode mudar o nome e o boneco; o boneco de outro continua a ser dele
+    if (J.fase === 'sala') {
+      if (!v || typeof v !== 'object') return;
+      const nome = String(v.nome || '').trim().slice(0, 12);
+      if (nome) j.nome = nome;
+      if (Number.isInteger(v.monstro) && CORES[v.monstro] && !J.jogadores.some(x => x !== j && x.monstro === v.monstro)) j.monstro = v.monstro;
+      if (Number.isInteger(v.acess) && ACESSORIOS[v.acess]) j.acess = v.acess;
+      return enviar();
+    }
     if (J.fase === 'tema' && j.voto == null && indice(J.temas.length)) j.voto = v;
     else if (J.fase === 'sabotagem' && j.voto == null && v && ['nevoeiro', 'gelo', 'assalto'].includes(v.arma)) {
       const alvo = J.jogadores.find(x => x.pid === v.alvo && x !== j);

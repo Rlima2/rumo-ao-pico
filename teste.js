@@ -48,8 +48,10 @@ const ana = ligar((s, eu, agir) => {
   if (s.fase === 'pergunta' && !eu.feito) agir(s.ronda === 'ordem' ? [0, 1, 2, 3] : 0);
   if (s.fase === 'fim') { assert.strictEqual(votos.length, 3); assert.strictEqual(roubos.length, 3); assert(gelado >= 3, 'o gelo não chegou ao Rui'); fimTeste(); }
 });
-let gelado = 0, ultima;
+let gelado = 0, ultima, euRui;
 const rui = ligar((s, eu, agir) => {
+  euRui = eu;
+  if (s.fase === 'sala') return;
   if (s.fase === 'pergunta' && eu.efeito && ultima !== s.seq) { ultima = s.seq; assert.deepStrictEqual(eu.efeito, ['gelo']); gelado++; }
   if (eu.feito) return;
   if (s.fase === 'tema') agir(1);
@@ -59,5 +61,11 @@ const rui = ligar((s, eu, agir) => {
 const motor = motorTeste({ code: 'AAAA', modo: 'tv', ecra() {} }, [], () => {});
 motor.receber(ana, { t: 'entrar', id: 'a', nome: 'Ana', monstro: 0, acess: 0 });
 motor.receber(rui, { t: 'entrar', id: 'r', nome: 'Rui', monstro: 1, acess: 0 });
+// na sala pode mudar o nome e o boneco, mas não ficar com o boneco de outro
+const mudar = v => motor.receber(rui, { t: 'acao', seq: 0, v });
+mudar({ nome: ' Rui Pedro ', monstro: 3, acess: 2 });
+assert.deepStrictEqual([euRui.nome, euRui.monstro, euRui.acess], ['Rui Pedro', 3, 2]);
+mudar({ nome: '  ', monstro: 0, acess: 'length' });
+assert.deepStrictEqual([euRui.nome, euRui.monstro, euRui.acess], ['Rui Pedro', 3, 2]);
 const fimTeste = () => console.log('ok', Object.fromEntries(Object.entries(banco).map(([k, v]) => [k, v.length])), Object.values(banco).reduce((s, v) => s + v.length, 0));
 motor.jogar();

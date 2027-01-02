@@ -13,8 +13,15 @@ const RONDAS = {
   piramide: ['A Pirâmide', '🔺', 'Cada resposta certa sobe um andar. O tempo vai encurtando!', 'mc', 15]
 };
 const PARAGENS = [['Praia', 'praia', ['rapido', 'vf']], ['Floresta', 'floresta', ['letras', 'emojis']], ['Gruta', 'gruta', ['pistas', 'ordem']]];
-const DURACOES = { rapida: ['Rápida', 3], media: ['Média', 5], longa: ['Longa', 7] };
+// nome, perguntas por ronda, minutos de uma partida (estimativa pelos tempos de cada ecrã, com respostas a meio do tempo)
+const DURACOES = { rapida: ['Rápida', 3, 12], media: ['Média', 5, 16], longa: ['Longa', 7, 20] };
 const PUBLICOS = { geral: 'Geral', criancas: 'Crianças', familia: 'Família', amigos: 'Amigos' };
+const DIFERENCAS = {
+  geral: 'Perguntas de cultura geral, de todo o banco.',
+  criancas: 'Só perguntas para crianças, com mais 4 segundos para responder.',
+  familia: 'Alterna perguntas para crianças e para adultos, com mais 4 segundos.',
+  amigos: 'Como o Geral, mas com o bónus "Quem do Grupo?" (a partir de 3 jogadores).'
+};
 const ANDARES = 5, MAX_PIRAMIDE = 15, MAX_JOGADORES = 8;
 
 const baralhar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };

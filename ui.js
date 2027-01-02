@@ -4,7 +4,7 @@ const guarda = {
   ler(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   por(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* sem armazenamento */ } }
 };
-let motor = null, enviarAcao = null, relogios = [], chaveVista = '', faseVista = '', seqVista = 0;
+let motor = null, enviarAcao = null, estadoSala = null, relogios = [], chaveVista = '', faseVista = '', seqVista = 0;
 const limpar = () => { relogios.forEach(clearTimeout); relogios = []; };
 // ecrãs fora do jogo: logótipo, trio e um painel ao centro
 const mostrar = (...f) => {
@@ -18,7 +18,8 @@ const botao = (texto, onclick, extra = {}) => el('button', { onclick, ...extra }
 // vista: 'tv' (só mostra), 'comando' (só joga), 'mesa' (mostra e joga)
 function desenhar(s, vista, meu = {}) {
   const eu = s.jogadores.find(j => j.pid === meu.eu);
-  const chave = [s.fase, s.seq, meu.cortar?.length, eu?.feito, s.fase === 'tema' && eu?.feito && faltaVotar(s)].join();
+  const chave = [s.fase, s.seq, meu.cortar?.length, eu?.feito, s.fase === 'tema' && eu?.feito && faltaVotar(s), s.fase === 'sala' && eu && [eu.nome, eu.monstro, eu.acess]].join();
+  if (s.fase === 'sala') estadoSala = s;
   cenario(s.fase === 'sala' ? 'praia' : s.fase === 'fim' ? 'final' : PARAGENS[s.paragem]?.[1] || 'pico');
   if (s.fase !== faseVista) { som(s, vista, eu); faseVista = s.fase; }
   if (chave === chaveVista) return s.fase === 'sala' ? atualizarSala(s) : app.querySelector('.plantel')?.replaceWith(plantel(s, meu));
@@ -62,15 +63,25 @@ function atualizarSala(s) {
   app.querySelectorAll('[data-campo]').forEach(b => b.classList.toggle('sel', s[b.dataset.campo] === b.dataset.id));
   const lobby = app.querySelector('.lobby'), pids = s.jogadores.map(j => String(j.pid));
   [...lobby.children].forEach(f => pids.includes(f.dataset.pid) || f.remove());
-  const la = [...lobby.children].map(f => f.dataset.pid);
-  lobby.append(...s.jogadores.filter(j => !la.includes(String(j.pid))).map(fichaSala));
+  for (const j of s.jogadores) {
+    const velha = [...lobby.children].find(f => f.dataset.pid === String(j.pid)), nova = fichaSala(j);
+    if (!velha) lobby.append(nova);
+    else if (velha.dataset.ver !== nova.dataset.ver) velha.replaceWith(nova);
+  }
   app.querySelector('.conta').textContent = contaJogadores(s);
   const comecar = app.querySelector('.grande');
   if (comecar) comecar.disabled = !s.jogadores.length;
 }
+// o balão que explica o que muda em cada público; um toque nele fecha-o
+function ajudaPublico() {
+  const balao = el('dl', {}, Object.entries(PUBLICOS).map(([id, n]) => el('div', {}, el('dt', {}, n), el('dd', {}, DIFERENCAS[id]))));
+  const d = el('details', { className: 'balao' }, el('summary', { ariaLabel: 'O que muda em cada público' }, '?'), balao);
+  balao.onclick = () => { d.open = false; };
+  return d;
+}
 function fichaSala(j) {
   const f = el('div', { className: 'ficha salta' }, monstro(j.monstro, j.acess), el('span', {}, j.nome));
-  f.dataset.pid = j.pid;
+  f.dataset.pid = j.pid; f.dataset.ver = [j.nome, j.monstro, j.acess].join();
   return f;
 }
 
@@ -88,10 +99,10 @@ const faltaVotar = s => s.jogadores.filter(j => j.on && !j.feito).map(j => j.nom
 const espera = texto => el('p', { className: 'espera' }, texto);
 
 const CENAS = {
-  sala(s, vista, meu) {
+  sala(s, vista, meu, eu) {
     const link = location.href.split('?')[0] + '?sala=' + s.code;
     const opcoes = (campo, lista) => el('div', { className: 'seg' }, Object.entries(lista).map(([id, n]) => {
-      const b = botao(n, () => motor.opcao(campo, id), { className: s[campo] === id ? 'sel' : '', disabled: !motor });
+      const b = botao(campo === 'duracao' ? [DURACOES[id][0], el('small', {}, '≈ ' + DURACOES[id][2] + ' min')] : n, () => motor.opcao(campo, id), { className: s[campo] === id ? 'sel' : '', disabled: !motor });
       Object.assign(b.dataset, { campo, id });
       return b;
     }));
@@ -103,9 +114,10 @@ const CENAS = {
           motor ? el('div', { className: 'convite' }, qr, el('div', {}, el('p', {}, 'Lê o QR, abre o link ou escreve o código'), el('div', { className: 'codigo' }, s.code),
             botao('Copiar link', e => navigator.clipboard?.writeText(link).then(() => { e.target.textContent = 'Copiado!'; }), { className: 'pequeno' }))) : espera('Estás dentro! À espera que o jogo comece…'),
           el('p', { className: 'conta' }, contaJogadores(s)),
-          el('div', { className: 'lobby' }, s.jogadores.map(fichaSala))),
-        el('div', { className: 'sala-regras' },
-          el('h2', {}, 'Público'), opcoes('publico', PUBLICOS), el('h2', {}, 'Duração'), opcoes('duracao', Object.fromEntries(Object.entries(DURACOES).map(([k, v]) => [k, v[0]]))),
+          el('div', { className: 'lobby' }, s.jogadores.map(fichaSala)),
+          eu && vista !== 'tv' && botao('✏️ Mudar nome ou boneco', () => editarBoneco(eu.pid), { className: 'pequeno' })),
+        vista !== 'comando' && el('div', { className: 'sala-regras' },
+          el('div', { className: 'titulo-ajuda' }, el('h2', {}, 'Público'), ajudaPublico()), opcoes('publico', PUBLICOS), el('h2', {}, 'Duração'), opcoes('duracao', Object.fromEntries(Object.entries(DURACOES).map(([k, v]) => [k, v[0]]))),
           motor && botao('▶ Começar', () => motor.jogar(), { className: 'grande', disabled: !s.jogadores.length })))];
   },
   paragem: s => titulo(['🏖️', '🌲', '🕯️'][s.paragem], PARAGENS[s.paragem][0], 'Paragem ' + (s.paragem + 1) + ' de ' + PARAGENS.length),
@@ -188,6 +200,42 @@ function revelarLetras(alvo, texto, s) {
   const chars = [...texto], posicoes = baralhar(chars.map((_, i) => i).filter(i => /[\p{L}\p{N}]/u.test(chars[i])));
   const escondido = chars.map(c => (/[\p{L}\p{N}]/u.test(c) ? '_' : c));
   posicoes.forEach((p, n) => relogios.push(setTimeout(() => { escondido[p] = chars[p]; alvo.textContent = escondido.join(''); }, Math.max(0, (n + 1) / posicoes.length * s.dur * .75 - (s.dur - s.resto)))));
+}
+
+/* ---------- nome e boneco: na entrada e, antes de começar, na sala ---------- */
+function formBoneco(p, nome, ocupados, pronto) {
+  const previa = el('div', { className: 'previa salta' });
+  const input = el('input', { placeholder: 'O teu nome', maxLength: 12, value: nome, ariaLabel: 'O teu nome' });
+  const galeria = (chave, n, desenho, rotulo) => {
+    const g = el('div', { className: 'galeria g-' + chave }, Array.from({ length: n }, (_, i) =>
+      botao('', () => { p[chave] = i; pintar(); }, { type: 'button', ariaLabel: rotulo(i), disabled: chave === 'monstro' && ocupados.includes(i) })));
+    g.pintar = () => [...g.children].forEach((b, i) => { b.replaceChildren(desenho(i)); b.className = p[chave] === i ? 'sel' : ''; b.setAttribute('aria-pressed', p[chave] === i); });
+    return g;
+  };
+  const monstros = galeria('monstro', CORES.length, i => monstro(i), i => 'Monstro ' + (i + 1));
+  const acessorios = galeria('acess', ACESSORIOS.length, i => monstro(p.monstro, i), i => ACESSORIOS[i]);
+  const pintar = () => { monstros.pintar(); acessorios.pintar(); previa.replaceChildren(monstro(p.monstro, p.acess, 'feliz')); };
+  pintar();
+  const form = el('form', { className: 'form-boneco', onsubmit: e => {
+    e.preventDefault();
+    const n = input.value.trim();
+    if (!n) return input.focus();
+    pronto(n);
+  } }, el('div', { className: 'quem' }, previa, input), el('div', { className: 'roupa' }, el('h3', {}, 'Boneco'), monstros, el('h3', {}, 'Acessório'), acessorios), el('button', { className: 'pronto' }, 'Pronto!'));
+  return { form, input };
+}
+
+// o editor fica por cima da sala, que continua a atualizar-se por baixo; quando o jogo começa, desaparece com ela
+function editarBoneco(pid) {
+  const s = estadoSala, eu = s.jogadores.find(j => j.pid === pid), sala = app.querySelector('.sala-cols');
+  const p = { monstro: eu.monstro, acess: eu.acess };
+  const fechar = () => { caixa.remove(); sala.hidden = false; };
+  const { form } = formBoneco(p, eu.nome, s.jogadores.filter(j => j.pid !== pid).map(j => j.monstro), nome => {
+    guarda.por('pico_nome', nome); guarda.por('pico_monstro', p.monstro); guarda.por('pico_acess', p.acess);
+    fechar(); enviarAcao(s.seq, { nome, ...p });
+  });
+  const caixa = el('div', { className: 'cartao' }, el('h2', {}, 'O teu boneco'), form, botao('← Voltar', fechar, { className: 'discreto' }));
+  sala.hidden = true; sala.after(caixa);
 }
 
 /* ---------- ligação ---------- */
@@ -282,25 +330,8 @@ function inicio() {
   };
 
   const passoBoneco = (seguir, anterior) => {
-    const previa = el('div', { className: 'previa salta' });
-    const input = el('input', { placeholder: 'O teu nome', maxLength: 12, value: nome, ariaLabel: 'O teu nome' });
-    const galeria = (chave, n, desenho, rotulo) => {
-      const g = el('div', { className: 'galeria g-' + chave }, Array.from({ length: n }, (_, i) =>
-        botao('', () => { p[chave] = i; pintar(); }, { type: 'button', ariaLabel: rotulo(i) })));
-      g.pintar = () => [...g.children].forEach((b, i) => { b.replaceChildren(desenho(i)); b.className = p[chave] === i ? 'sel' : ''; b.setAttribute('aria-pressed', p[chave] === i); });
-      return g;
-    };
-    const monstros = galeria('monstro', CORES.length, i => monstro(i), i => 'Monstro ' + (i + 1));
-    const acessorios = galeria('acess', ACESSORIOS.length, i => monstro(p.monstro, i), i => ACESSORIOS[i]);
-    const pintar = () => { monstros.pintar(); acessorios.pintar(); previa.replaceChildren(monstro(p.monstro, p.acess, 'feliz')); };
-    pintar();
-    passo('Quem vai subir?', el('form', { className: 'form-boneco', onsubmit: e => {
-      e.preventDefault();
-      nome = input.value.trim();
-      if (!nome) return input.focus();
-      seguir();
-    } }, el('div', { className: 'quem' }, previa, input), el('div', { className: 'roupa' }, el('h3', {}, 'Boneco'), monstros, el('h3', {}, 'Acessório'), acessorios), el('button', { className: 'pronto' }, 'Pronto!')),
-      voltar(anterior));
+    const { form, input } = formBoneco(p, nome, [], n => { nome = n; seguir(); });
+    passo('Quem vai subir?', form, voltar(anterior));
     if (!nome) input.focus();
   };
 
